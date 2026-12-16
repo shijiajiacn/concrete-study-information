@@ -1,0 +1,13 @@
+{
+  "completed_repeats": {
+    "HGB": 20,
+    "RF": 20
+  },
+  "flagged_sources": 23,
+  "unknown_title_sources": 28,
+  "retained_sources": 218,
+  "delta_rho": -0.03907815149511107,
+  "prominent_change": false,
+  "full_refit": true,
+  "all_planned_primary_repeats_complete": true
+}

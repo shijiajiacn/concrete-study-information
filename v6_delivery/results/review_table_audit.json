@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "scalar_values": 1368,
+  "max_difference": 1.1368683772161603e-13,
+  "scope": "Independent scalar reaggregation of C1/C2, secondary, C3, C4 and leaf point estimates; not an independent refit or bootstrap implementation."
+}

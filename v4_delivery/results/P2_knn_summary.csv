@@ -1,0 +1,11 @@
+mode,target,meta_model,relative_error,naive_relative_error,meets_numeric_threshold
+BCCD_to_external,AAC,Ridge,0.873247859074322,0.4339956396756465,False
+BCCD_to_external,AAC,monotone_HGB,0.6366301725165934,0.4339956396756465,False
+BCCD_to_external,RAC,Ridge,0.5884140991577321,0.4004878952159789,False
+BCCD_to_external,RAC,monotone_HGB,1.040717459912928,0.4004878952159789,False
+leave_one_corpus_out,AAC,Ridge,0.4850656732492109,0.4339956396756465,False
+leave_one_corpus_out,AAC,monotone_HGB,0.4488544693674055,0.4339956396756465,False
+leave_one_corpus_out,BCCD,Ridge,0.4334489792982236,0.37077852518786386,False
+leave_one_corpus_out,BCCD,monotone_HGB,0.3811550945431081,0.37077852518786386,False
+leave_one_corpus_out,RAC,Ridge,0.4713314366642218,0.4004878952159789,False
+leave_one_corpus_out,RAC,monotone_HGB,0.8051004198748156,0.4004878952159789,False

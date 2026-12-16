@@ -1,0 +1,15 @@
+{
+  "cells": 600,
+  "calls": 11558322,
+  "maxima": {
+    "max_primal": 1.9761969838327786e-14,
+    "max_dual": 4.566423850160817e-09,
+    "max_stationarity": 1.9524071248611108e-10,
+    "max_complementarity": 1.9466220861523436e-10
+  },
+  "solver_calls": {
+    "quadprog": 11556453,
+    "OSQP": 1807,
+    "active_set": 62
+  }
+}

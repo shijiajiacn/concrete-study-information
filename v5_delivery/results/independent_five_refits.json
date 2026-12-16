@@ -1,0 +1,47 @@
+{
+  "utc": "2026-10-21T15:37:05.685721+00:00",
+  "checks": [
+    {
+      "cell": "BCCD_study_RF_r00_f0.npz",
+      "max_prediction_difference": 2.842170943040401e-14,
+      "selected": {
+        "group": 0,
+        "random": Infinity,
+        "reml": 2.2901788618820977
+      }
+    },
+    {
+      "cell": "BCCD_study_GBM_r00_f0.npz",
+      "max_prediction_difference": 2.842170943040401e-14,
+      "selected": {
+        "group": 0.03,
+        "random": 0.03,
+        "reml": 2.3042167017485724
+      }
+    },
+    {
+      "cell": "BCCD_study_kNN_r00_f0.npz",
+      "max_prediction_difference": 0.0,
+      "selected": {
+        "group": 1,
+        "random": 10
+      }
+    },
+    {
+      "cell": "BCCD_study_HGB_r00_f0.npz",
+      "max_prediction_difference": 0.0,
+      "selected": null
+    },
+    {
+      "cell": "BCCD_study_GPBoost_r00_f0.npz",
+      "max_prediction_difference": 0.0,
+      "selected": [
+        0.06,
+        500,
+        15
+      ]
+    }
+  ],
+  "passed": true,
+  "scope": "Final fits, not independent re-selection of nested hyperparameters; fixed first benchmark cells chosen prospectively by family."
+}

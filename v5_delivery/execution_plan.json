@@ -1,0 +1,43 @@
+{
+  "created": "2026-10-21T15:55:26.361323+00:00",
+  "jobs": [
+    {
+      "dataset": "BCCD",
+      "repeats": 20
+    },
+    {
+      "dataset": "AACclean",
+      "repeats": 20
+    },
+    {
+      "dataset": "RACclean",
+      "repeats": 20
+    },
+    {
+      "dataset": "SCM",
+      "repeats": 20
+    },
+    {
+      "dataset": "AAC",
+      "repeats": 20
+    },
+    {
+      "dataset": "RAC",
+      "repeats": 20
+    },
+    {
+      "dataset": "RACdedup",
+      "repeats": 20
+    }
+  ],
+  "families": [
+    "RF",
+    "GBM",
+    "kNN",
+    "HGB",
+    "GPBoost",
+    "MERF"
+  ],
+  "workers": 8,
+  "prereg_sha": "ea2374bb3313cf4dcfffdc79da250aff79b03be69f1666843ebff553f44f9424"
+}

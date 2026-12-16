@@ -1,0 +1,1831 @@
+[
+  {
+    "doi": "10.1016/j.advengsoft.2008.05.005",
+    "title": "Predicting the compressive strength of ground granulated blast furnace slag concrete using artificial neural network",
+    "author": "Bilim",
+    "year": "2009",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.advengsoft.2009.01.005",
+    "title": "Comparison of artificial neural network and fuzzy logic models for prediction of long-term compressive strength of silica fume concrete",
+    "author": "Özcan",
+    "year": "2009",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.apples.2023.100134",
+    "error": "<HTTPError 429: 'Too Many Requests'>",
+    "dataset": "BCCD",
+    "title": "",
+    "author": "",
+    "year": ""
+  },
+  {
+    "doi": "10.1016/j.autcon.2011.11.011",
+    "title": "Predicting properties of High Performance Concrete containing composite cementitious materials using Artificial Neural Networks",
+    "author": "Khan",
+    "year": "2012",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.buildenv.2005.08.027",
+    "title": "Thermo-mechanical properties of concrete containing high-volume mineral admixtures",
+    "author": "Demirboğa",
+    "year": "2007",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.buildenv.2006.06.010",
+    "title": "Thermal conductivity and compressive strength of concrete incorporation with mineral admixtures",
+    "author": "Demirboğa",
+    "year": "2007",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.buildenv.2007.02.002",
+    "title": "Utilization of treated spent liquor sludge with fly ash in cement and concrete",
+    "author": "Singhal",
+    "year": "2008",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.cemconcomp.2003.09.002",
+    "title": "The development of a new method for the proportioning of high-performance concrete mixtures",
+    "author": "Sobolev",
+    "year": "2004",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.cemconcomp.2006.10.003",
+    "title": "Effect of supplementary cementitious materials on shrinkage and crack development in concrete",
+    "author": "Akkaya",
+    "year": "2007",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.cemconcomp.2007.01.001",
+    "title": "An experimental study on optimum usage of GGBS for the compressive strength of concrete",
+    "author": "Oner",
+    "year": "2007",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.cemconcomp.2007.09.006",
+    "title": "Estimating long-term creep and shrinkage of high-strength concrete",
+    "author": "Mazloom",
+    "year": "2008",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.cemconcomp.2008.02.005",
+    "title": "Chloride penetration in binary and ternary blended cement concretes as measured by two different rapid methods",
+    "author": "Sharfuddin Ahmed",
+    "year": "2008",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.cemconcomp.2008.06.011",
+    "title": "Durability properties of high volume fly ash self compacting concretes",
+    "author": "Dinakar",
+    "year": "2008",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.cemconcomp.2008.11.001",
+    "title": "Exploitation of poor Greek kaolins: Durability of metakaolin concrete",
+    "author": "Badogiannis",
+    "year": "2009",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.cemconcomp.2008.12.003",
+    "title": "Transport and mechanical properties of self consolidating concrete with high volume fly ash",
+    "author": "Şahmaran",
+    "year": "2009",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.cemconcomp.2010.01.001",
+    "title": "Development of a modified concrete rheometer to measure the rheological behavior of conventional and self-consolidating concretes",
+    "author": "Jau",
+    "year": "2010",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.cemconcomp.2010.01.006",
+    "title": "Mix design of concrete with high content of mineral additions: Optimisation to improve early age strength",
+    "author": "Khokhar",
+    "year": "2010",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.cemconcomp.2010.04.002",
+    "title": "Moisture and ionic transport in concretes containing coarse limestone powder",
+    "author": "Cam",
+    "year": "2010",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.cemconcomp.2010.09.020",
+    "title": "Evaluation of sustainable high-volume fly ash concretes",
+    "author": "Durán-Herrera",
+    "year": "2011",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.cemconcomp.2011.03.004",
+    "title": "Relating ultrasonic measurements on fresh concrete with mineral additions to the microstructure development simulated by Cemhyd3D",
+    "author": "Robeyst",
+    "year": "2011",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.cemconcomp.2011.07.005",
+    "title": "Performance-based design and carbonation of concrete with high fly ash content",
+    "author": "Younsi",
+    "year": "2011",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.cemconcomp.2011.11.017",
+    "error": "<HTTPError 429: 'Too Many Requests'>",
+    "dataset": "BCCD",
+    "title": "",
+    "author": "",
+    "year": ""
+  },
+  {
+    "doi": "10.1016/j.cemconcomp.2012.02.011",
+    "title": "Durability of mortar and concretes containing slag with low hydraulic activity",
+    "author": "Hadjsadok",
+    "year": "2012",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.cemconcomp.2012.02.013",
+    "title": "Effect of metakaolin and silica fume on the durability of self-consolidating concrete",
+    "author": "Hassan",
+    "year": "2012",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.cemconcomp.2012.04.009",
+    "title": "The role of hydrotalcite in chloride binding and corrosion protection in concretes with ground granulated blast furnace slag",
+    "author": "Kayali",
+    "year": "2012",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.cemconcomp.2013.07.003",
+    "title": "Slurry of metakaolin combined with limestone addition for self-compacted concrete. Application for precast industry",
+    "author": "Perlot",
+    "year": "2013",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.cemconcomp.2013.10.012",
+    "error": "<HTTPError 429: 'Too Many Requests'>",
+    "dataset": "BCCD",
+    "title": "",
+    "author": "",
+    "year": ""
+  },
+  {
+    "doi": "10.1016/j.cemconcomp.2013.11.003",
+    "title": "Effect of chemical composition of slag on chloride penetration resistance of concrete",
+    "author": "Otieno",
+    "year": "2014",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.cemconcomp.2014.02.002",
+    "title": "Ternary blending of cement with fly ash microsphere and condensed silica fume to improve the performance of mortar",
+    "author": "Li",
+    "year": "2014",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.cemconcomp.2015.02.006",
+    "title": "Adding limestone fines as cementitious paste replacement to improve tensile strength, stiffness and durability of concrete",
+    "author": "Li",
+    "year": "2015",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.cemconcomp.2015.04.020",
+    "title": "Relation between carbonation resistance, mix design and exposure of mortar and concrete",
+    "author": "Leemann",
+    "year": "2015",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.cemconcomp.2016.02.004",
+    "title": "Creep and drying shrinkage of concrete containing GGBFS",
+    "author": "Shariq",
+    "year": "2016",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.cemconcomp.2019.03.019",
+    "error": "<HTTPError 429: 'Too Many Requests'>",
+    "dataset": "BCCD",
+    "title": "",
+    "author": "",
+    "year": ""
+  },
+  {
+    "doi": "10.1016/j.cemconcomp.2019.05.012",
+    "title": "Impact of silica fume, fly ash, and metakaolin on the thickness and strength of the ITZ in concrete",
+    "author": "Nežerka",
+    "year": "2019",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.cemconcomp.2021.104329",
+    "title": "Carbonation model for concretes with fly ash, slag, and limestone calcined clay - using accelerated and five - year natural exposure data",
+    "author": "Rathnarajan",
+    "year": "2022",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.cemconres.2003.09.002",
+    "title": "Performance characteristics of high-volume Class F fly ash concrete",
+    "author": "Siddique",
+    "year": "2004",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.cemconres.2003.12.022",
+    "title": "Medium strength self-compacting concrete containing fly ash: Modelling using factorial experimental plans",
+    "author": "Sonebi",
+    "year": "2004",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.cemconres.2004.04.017",
+    "title": "Relationship between ultrasonic velocity and compressive strength for high-volume mineral-admixtured concrete",
+    "author": "Demirboğa",
+    "year": "2004",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.cemconres.2004.05.051",
+    "title": "Efficiency of calcined kaolin and silica fume as cement replacement material for strength performance",
+    "author": "Wong",
+    "year": "2005",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.cemconres.2004.07.037",
+    "title": "Strength properties of high-volume fly ash roller compacted and workable concrete, and influence of curing condition",
+    "author": "Duran Atiş",
+    "year": "2005",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.cemconres.2004.09.031",
+    "title": "An experimental study on strength development of concrete containing fly ash and optimum usage of fly ash in concrete",
+    "author": "Oner",
+    "year": "2005",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.cemconres.2005.06.002",
+    "title": "Self-Compacting Concrete: Theoretical and experimental study",
+    "author": "Brouwers",
+    "year": "2005",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.cemconres.2006.01.005",
+    "title": "Autogenous shrinkage of concrete containing granulated blast-furnace slag",
+    "author": "Lee",
+    "year": "2006",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.cemconres.2006.10.005",
+    "title": "Formulating a low-alkalinity, high-resistance and low-heat concrete for radioactive waste repositories",
+    "author": "Cau Dit Coumes",
+    "year": "2006",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.cemconres.2008.12.006",
+    "title": "Integration approach of the Couette inverse problem of powder type self-compacting concrete in a wide-gap concentric cylinder rheometer",
+    "author": "Heirman",
+    "year": "2009",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.cemconres.2012.01.001",
+    "title": "Influence of limestone filler and viscosity-modifying admixture on the shrinkage of self-compacting concrete",
+    "author": "Valcuende",
+    "year": "2012",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.cemconres.2012.10.008",
+    "title": "Accelerated carbonation of concrete with high content of mineral additions: Effect of interactions between hydration and drying",
+    "author": "Younsi",
+    "year": "2013",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.cemconres.2013.03.008",
+    "title": "Characterization of physio-chemical processes and hydration kinetics in concretes containing supplementary cementitious materials using electrical property measurements",
+    "author": "McCarter",
+    "year": "2013",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.cemconres.2013.04.011",
+    "title": "Eco-friendly concretes with reduced water and cement contents — Mix design principles and laboratory tests",
+    "author": "Proske",
+    "year": "2013",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.clay.2015.06.043",
+    "title": "Effect of metakaolin addition and seawater mixing on the properties and hydration of concrete",
+    "author": "Li",
+    "year": "2015",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.clema.2022.100060",
+    "title": "Influence of retempering on properties of concrete made with manufactured sand and industrial waste",
+    "author": "Mane",
+    "year": "2022",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.clet.2021.100179",
+    "title": "Assessment of the properties of sustainable concrete produced from quaternary blend of portland cement, glass powder, metakaolin and silica fume",
+    "author": "Chand",
+    "year": "2021",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2005.06.051",
+    "title": "Influence of class F fly ash on the abrasion–erosion resistance of high-strength concrete",
+    "author": "Yen",
+    "year": "2007",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2005.07.001",
+    "title": "Compressive strength, chloride diffusivity and pore structure of high performance metakaolin and silica fume concrete",
+    "author": "Poon",
+    "year": "2006",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2005.08.009",
+    "title": "Appraisal of long-term effects of fly ash and silica fume on compressive strength of concrete by neural networks",
+    "author": "Pala",
+    "year": "2007",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2006.03.001",
+    "title": "Improving the abrasion resistance of hydraulic-concrete containing surface crack by adding silica fume",
+    "author": "Liu",
+    "year": "2007",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2007.03.014",
+    "title": "Compliance criteria for quality concrete",
+    "author": "Ahmad",
+    "year": "2008",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2007.03.016",
+    "title": "Hydric, thermal and mechanical properties of self-compacting concrete containing different fillers",
+    "author": "Mňahončáková",
+    "year": "2008",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2007.04.005",
+    "title": "Evaluation of strength at early ages of self-compacting concrete with high volume fly ash",
+    "author": "Sukumar",
+    "year": "2008",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2008.02.003",
+    "title": "A chemical analysis method for determining blast-furnace slag content in hardened concrete",
+    "author": "Sisomphon",
+    "year": "2009",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2008.09.015",
+    "title": "Properties of self-compacting concretes made with binary, ternary, and quaternary cementitious blends of fly ash, blast furnace slag, and silica fume",
+    "author": "Gesoğlu",
+    "year": "2009",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2009.01.006",
+    "title": "Influence of silica fume on the interfacial bond between aggregate and matrix in near-surface layer of concrete",
+    "author": "Xuan",
+    "year": "2009",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2009.06.039",
+    "title": "Influence of the use of rice husk ash on the electrical resistivity of concrete: A technical and economic feasibility study",
+    "author": "Gastaldini",
+    "year": "2009",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2009.12.012",
+    "title": "Self-compacting concrete with different levels of pulverized fuel ash",
+    "author": "Liu",
+    "year": "2010",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2010.01.007",
+    "title": "Effect of GGBFS on time dependent compressive strength of concrete",
+    "author": "Shariq",
+    "year": "2010",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2010.01.017",
+    "title": "High performance concrete with Czech metakaolin: Experimental analysis of strength, toughness and durability characteristics",
+    "author": "Vejmelková",
+    "year": "2010",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2010.02.002",
+    "title": "Effect of Metakaolin’s finesses and content in self-consolidating concrete",
+    "author": "Melo",
+    "year": "2010",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2010.04.015",
+    "title": "Strength and drying shrinkage properties of self-compacting concretes incorporating multi-system blended mineral admixtures",
+    "author": "Güneyisi",
+    "year": "2010",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2010.04.049",
+    "title": "Assessing the effectiveness of pozzolans in massive high-strength concrete",
+    "author": "Nili",
+    "year": "2010",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2010.06.037",
+    "title": "Splitting tensile strength and modulus of elasticity of self-compacting concrete",
+    "author": "Parra",
+    "year": "2011",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2010.07.015",
+    "title": "Mechanical and durability properties of concretes containing paper-mill residuals and fly ash",
+    "author": "Mohammed",
+    "year": "2011",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2010.09.012",
+    "title": "Properties of self-compacting concrete mixtures containing metakaolin and blast furnace slag",
+    "author": "Vejmelková",
+    "year": "2011",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2010.10.009",
+    "title": "Modulus of elasticity of substandard and normal concretes",
+    "author": "Yıldırım",
+    "year": "2011",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2010.11.016",
+    "title": "Effect of fly ash and repeated loading on diffusion coefficient in chloride migration test",
+    "author": "Zhang",
+    "year": "2011",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2010.11.077",
+    "title": "Early age deformations of concrete with high content of mineral additions",
+    "author": "Darquennes",
+    "year": "2011",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2010.11.108",
+    "title": "Predicting the core compressive strength of self-compacting concrete (SCC) mixtures with mineral additives using artificial neural network",
+    "author": "Uysal",
+    "year": "2011",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2010.12.009",
+    "title": "Comparison on efficiency factors of F and C types of fly ashes",
+    "author": "Yildirim",
+    "year": "2011",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2010.12.013",
+    "title": "Influence of supplementary cementitious materials on engineering properties of high strength concrete",
+    "author": "Megat Johari",
+    "year": "2011",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2011.03.014",
+    "title": "Silica fume admixture effect on the dynamic properties of concrete",
+    "author": "Giner",
+    "year": "2011",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2011.04.032",
+    "title": "Performance of self-compacting concrete containing different mineral admixtures",
+    "author": "Uysal",
+    "year": "2011",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2011.07.049",
+    "title": "The effect of mineral admixtures on mechanical properties, chloride ion permeability and impermeability of self-compacting concrete",
+    "author": "Uysal",
+    "year": "2012",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2011.08.066",
+    "title": "Shrinkage and cracking studies of high performance concrete for bridge decks",
+    "author": "Ray",
+    "year": "2012",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2011.12.025",
+    "title": "Development of high-strength, economical self-consolidating concrete",
+    "author": "Naik",
+    "year": "2012",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2012.02.023",
+    "title": "Compressive strength and sulfate resistance properties of concretes containing Class F and Class C fly ashes",
+    "author": "Sumer",
+    "year": "2012",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2012.04.019",
+    "title": "Using mathematical modeling for design of self compacting high strength concrete with metakaolin admixture",
+    "author": "Dvorkin",
+    "year": "2012",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2012.07.109",
+    "title": "Mechanical properties of high-volume fly ash roller compacted concrete designed by maximum density method",
+    "author": "Mardani-Aghabaglou",
+    "year": "2013",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2012.09.027",
+    "title": "Effect of water–binder ratio and fly ash on the homogeneity of concrete",
+    "author": "Wang",
+    "year": "2013",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2012.09.100",
+    "title": "Durability of similar self-compacting concrete batches produced in two different EU laboratories",
+    "author": "Sfikas",
+    "year": "2013",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2012.11.094",
+    "title": "Effect of composition variations on bond properties of Self-Compacting Concrete specimens",
+    "author": "Sfikas",
+    "year": "2013",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2013.01.002",
+    "title": "Composite modeling to predict shrinkage of concretes containing supplementary cementitious materials from paste volumes",
+    "author": "Kar",
+    "year": "2013",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2013.01.015",
+    "title": "Effects of fly ash microsphere on rheology, adhesiveness and strength of mortar",
+    "author": "Kwan",
+    "year": "2013",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2013.03.041",
+    "title": "Influence of fly ash and curing on cracking behavior of concrete by acoustic emission technique",
+    "author": "Haneef",
+    "year": "2013",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2013.04.016",
+    "title": "Mix proportions and mechanical properties of concrete containing very high-volume of Class F fly ash",
+    "author": "Huang",
+    "year": "2013",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2013.05.006",
+    "title": "Performance of BFS concrete: k-Value concept versus equivalent performance concept",
+    "author": "Gruyaert",
+    "year": "2013",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2013.05.010",
+    "title": "Electrochemical impedance behavior and transport properties of silica fume contained concrete",
+    "author": "Sobhani",
+    "year": "2013",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2013.06.015",
+    "title": "Mechanical and fresh properties of high-strength self-compacting concrete containing class C fly ash",
+    "author": "Soleymani Ashtiani",
+    "year": "2013",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2013.07.107",
+    "title": "Production, microstructure and hydration of sustainable self-compacting concrete with different types of filler",
+    "author": "Mohammed",
+    "year": "2013",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2013.08.091",
+    "title": "Effect of silica fume and ground pumice on compressive strength and modulus of elasticity of high strength concrete",
+    "author": "Sarıdemir",
+    "year": "2013",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2013.10.044",
+    "title": "An analysis of shear fracture toughness KIIc and microstructure in concretes containing fly-ash",
+    "author": "Golewski",
+    "year": "2014",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2013.10.075",
+    "title": "The use of silica-breccia as a supplementary cementing material in mortar and concrete",
+    "author": "Hassan",
+    "year": "2014",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2013.11.076",
+    "title": "Effects of particle packing density on the stability and rheology of self-consolidating concrete containing mineral admixtures",
+    "author": "Ghoddousi",
+    "year": "2014",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2013.12.012",
+    "title": "Potential use of binary and composite limestone cements in concrete production",
+    "author": "Meddah",
+    "year": "2014",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2013.12.066",
+    "title": "Eco-friendly concretes with reduced water and cement content – Mix design principles and application in practice",
+    "author": "Proske",
+    "year": "2014",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2014.01.066",
+    "title": "Adding limestone fines as cement paste replacement to reduce water permeability and sorptivity of concrete",
+    "author": "Chen",
+    "year": "2014",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2014.08.047",
+    "title": "Airfield self-consolidating concrete pavements (ASCCP): Mechanical and durability properties",
+    "author": "Ziari",
+    "year": "2014",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2015.02.023",
+    "title": "Durability of metakaolin Self-Compacting Concrete",
+    "author": "Badogiannis",
+    "year": "2015",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2015.02.050",
+    "title": "Calcined kaolin as cement replacing material and its use in high strength concrete",
+    "author": "Shafiq",
+    "year": "2015",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2015.03.061",
+    "title": "Influence of silica fume and viscosity modifying agent on the mechanical and rheological behavior of self compacting concrete",
+    "author": "Benaicha",
+    "year": "2015",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2015.03.082",
+    "title": "Design and performance of ternary blend high-volume fly ash concretes of moderate slump",
+    "author": "Bentz",
+    "year": "2015",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2015.03.110",
+    "title": "Experimental study of the porosity and microstructure of self-compacting concrete (SCC) with binary and ternary mixes of fly ash and limestone filler",
+    "author": "da Silva",
+    "year": "2015",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2015.04.015",
+    "title": "Time-dependent rheological characteristics of self-consolidating concrete containing various mineral admixtures",
+    "author": "Saleh Ahari",
+    "year": "2015",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2016.02.019",
+    "title": "Monitoring the setting process of eco-binders by ultrasonic P-wave and S-wave transmission velocity measurement: Mortar vs concrete",
+    "author": "Carette",
+    "year": "2016",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2016.02.072",
+    "title": "Adding limestone fines as cementitious paste replacement to lower carbon footprint of SCC",
+    "author": "Ling",
+    "year": "2016",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2016.02.116",
+    "title": "Mechanical properties of roller compacted concrete pavement containing coal waste and limestone powder as partial replacements of cement",
+    "author": "Hesami",
+    "year": "2016",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2016.03.071",
+    "title": "Sorptivity of self-compacting concrete containing fly ash and silica fume",
+    "author": "Leung",
+    "year": "2016",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2016.03.187",
+    "title": "Refined statistical modeling for chloride permeability and strength of concrete containing metakaolin",
+    "author": "Al-alaily",
+    "year": "2016",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2016.04.004",
+    "title": "Abrasion resistance and mechanical properties of Roller Compacted Concrete with GGBS",
+    "author": "Rao",
+    "year": "2016",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2016.05.017",
+    "title": "Investigating the effect of M-sand on abrasion resistance of Fly Ash Roller Compacted Concrete (FRCC)",
+    "author": "Rao",
+    "year": "2016",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2016.05.087",
+    "title": "Cracking potential and temperature sensitivity of metakaolin concrete",
+    "author": "Williams",
+    "year": "2016",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2016.06.054",
+    "title": "Investigating the effect of M-sand on abrasion resistance of Roller Compacted Concrete containing GGBS",
+    "author": "Rao",
+    "year": "2016",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2016.06.145",
+    "title": "Relationship between tensile Young’s modulus and strength of fly ash high strength concrete at early age",
+    "author": "Shen",
+    "year": "2016",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2016.07.025",
+    "title": "Fracture toughness and fracture surfaces morphology of metakaolinite-modified concrete",
+    "author": "Konkol",
+    "year": "2016",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2016.09.117",
+    "title": "Abrasion erosion characteristics of concrete made with moderate heat Portland cement, fly ash and silica fume using sandblasting test",
+    "author": "Cai",
+    "year": "2016",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2016.10.115",
+    "title": "Restrained shrinkage behavior of Self-Compacting Concrete containing ground-granulated blast-furnace slag",
+    "author": "Altoubat",
+    "year": "2016",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2016.12.042",
+    "title": "The performance of high fluidity concrete for normal strength structures",
+    "author": "Wasserman",
+    "year": "2017",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2016.12.189",
+    "title": "Effects of the fineness of limestone powder and cement on the hydration and strength development of PLC concrete",
+    "author": "Moon",
+    "year": "2017",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2017.03.021",
+    "title": "Packing density and surface finishing condition effects on the mechanical properties of various concrete pavements containing cement replacement admixtures",
+    "author": "Shirzadi Javid",
+    "year": "2017",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2017.04.063",
+    "title": "Durability characteristics of binary blend high strength SCC",
+    "author": "Vivek",
+    "year": "2017",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2017.07.020",
+    "title": "Experimental study on shrinkage of HPC containing fly ash and ground granulated blast-furnace slag",
+    "author": "Zhao",
+    "year": "2017",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2017.08.072",
+    "title": "Synergistic effect of metakaolin and fly ash on properties of concrete",
+    "author": "Sujjavanich",
+    "year": "2017",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2017.08.183",
+    "title": "Experimental study on the mechanical and durability properties of concrete with waste glass powder and ground granulated blast furnace slag as supplementary cementitious materials",
+    "author": "Ramakrishnan",
+    "year": "2017",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2017.11.043",
+    "title": "Strength and durability performance of self compacting concrete containing self-combusted rice husk ash and metakaolin",
+    "author": "Kannan",
+    "year": "2018",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2017.12.083",
+    "title": "Filler technology for low-carbon high-dimensional stability concrete",
+    "author": "Ling",
+    "year": "2018",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2018.01.138",
+    "title": "Performances evaluation of binary concrete designed with silica fume and metakaolin",
+    "author": "Meddah",
+    "year": "2018",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2018.04.206",
+    "title": "Performance of concrete exposed to natural carbonation: Use of the k-value concept",
+    "author": "Ribeiro",
+    "year": "2018",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2018.05.054",
+    "title": "Durability properties of self-compacting concrete incorporating metakaolin and rice husk ash",
+    "author": "Gill",
+    "year": "2018",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2018.06.096",
+    "title": "Ultrafine GGBS and calcium nitrate as concrete admixtures for improved mechanical properties and corrosion resistance",
+    "author": "Kumar",
+    "year": "2018",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2018.08.056",
+    "title": "Mechanical properties, long-term hydration heat, shinkage behavior and crack resistance of dam concrete designed with low heat Portland (LHP) cement and fly ash",
+    "author": "Wang",
+    "year": "2018",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2018.12.179",
+    "title": "Assessing the effect of GGBS content and aggregate characteristics on drying shrinkage of roller compacted concrete",
+    "author": "Saluja",
+    "year": "2019",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2019.01.075",
+    "title": "The engineering performance of concrete containing high volume of ground granulated blast furnace slag and pulverized fly ash with polycarboxylate-based superplasticizer",
+    "author": "Cheah",
+    "year": "2019",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2019.07.254",
+    "title": "Eco-efficient low binder high-performance self-compacting concretes",
+    "author": "Matos",
+    "year": "2019",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2019.116858",
+    "title": "Monitoring early age strength gain of SCC with different supplementary cementitious materials using acoustic emission sensors",
+    "author": "Abouhussien",
+    "year": "2019",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2020.118781",
+    "title": "Optimizing fresh properties and compressive strength of self-consolidating concrete",
+    "author": "Elemam",
+    "year": "2020",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2020.119031",
+    "title": "Ternary blending with metakaolin and silica fume to improve packing density and performance of binder paste",
+    "author": "Chen",
+    "year": "2020",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2020.120157",
+    "title": "Applicability of fib model code’s maturity function for estimating the strength development of GGBS concretes",
+    "author": "Soutsos",
+    "year": "2020",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2020.121077",
+    "title": "Efficiency of cement content and of compactness on mechanical performance of low cement concrete designed with packing optimization",
+    "author": "Robalo",
+    "year": "2021",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2020.121282",
+    "title": "Mechanical and abrasion resistance performance of silica fume, marble slurry powder, and fly ash amalgamated high strength self-consolidating concrete",
+    "author": "Choudhary",
+    "year": "2021",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2020.121553",
+    "title": "Effect of fly ash and slag on properties of normal and high strength concrete including fracture energy by wedge splitting test: Experimental and numerical investigations",
+    "author": "Al-Yousuf",
+    "year": "2021",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2020.121858",
+    "title": "Evaluation of the cementing efficiency factor of low-calcium fly ash for the chloride-penetration resistance of concretes: A simple approach",
+    "author": "Huynh",
+    "year": "2021",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2021.125045",
+    "title": "Microstructure and shrinkage behavior of high-performance concrete containing supplementary cementitious materials",
+    "author": "Weng",
+    "year": "2021",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2021.125060",
+    "title": "Durability of mortar matrices of low-cement concrete with specific additions",
+    "author": "Soldado",
+    "year": "2021",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2021.125664",
+    "title": "Physical and mechanical properties of high volume fly ash roller compacted concrete pavement (A laboratory and case study)",
+    "author": "Husein Bayqra",
+    "year": "2022",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2021.125720",
+    "title": "Autogenous and total shrinkage of limestone calcined clay cement (LC3) concretes",
+    "author": "Nguyen",
+    "year": "2022",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2022.126694",
+    "title": "High-performance concrete strength prediction based on ensemble learning",
+    "author": "Li",
+    "year": "2022",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2022.126949",
+    "title": "Effect of limestone in General Purpose cement on autogenous shrinkage of high strength GGBFS concrete and pastes",
+    "author": "Afroz",
+    "year": "2022",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2022.127165",
+    "title": "Effects of silica fume on the abrasion resistance of low-heat Portland cement concrete",
+    "author": "Wang",
+    "year": "2022",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2022.128330",
+    "title": "A comparative study of natural pozzolan and fly ash: Investigation on abrasion resistance and transport properties of self-consolidating concrete",
+    "author": "Sharbaf",
+    "year": "2022",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2023.131838",
+    "title": "Strength, durability and appearance of low-carbon fair-faced concrete containing multiple mineral admixtures",
+    "author": "Fu",
+    "year": "2023",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2023.133997",
+    "title": "Experimental study and simulation of workability and compressive performance of SCC with high-volume mineral admixtures",
+    "author": "Liang",
+    "year": "2023",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2023.134010",
+    "title": "Natural carbonation of uncracked and cracked concrete: Sensitivity of regional geographical variations on the CO2 uptake-to-emissions ratio compared to global estimates",
+    "author": "Oyinkanola",
+    "year": "2023",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2024.135731",
+    "error": "<HTTPError 429: 'Too Many Requests'>",
+    "dataset": "BCCD",
+    "title": "",
+    "author": "",
+    "year": ""
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2024.137043",
+    "title": "Experimental study and prediction of the long-term strength development of high-flowability concrete made of mixed sand and high-content fly ash",
+    "author": "Zhao",
+    "year": "2024",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2024.139470",
+    "title": "Use of high-energy milling for reducing CO2 emissions in quaternary blends of Portland cement",
+    "author": "Christófolli",
+    "year": "2025",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.cscm.2021.e00568",
+    "title": "Effects of calcined clay, sawdust ash and chemical admixtures on Strength and Properties of concrete for pavement and flooring applications using Taguchi approach",
+    "author": "Awolusi",
+    "year": "2021",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.cscm.2022.e00958",
+    "title": "Optimal design of sustainable slag concrete considering sustained stress and carbonation resistance",
+    "author": "Wang",
+    "year": "2022",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.cscm.2022.e01354",
+    "title": "Shear strength of eco-friendly self-compacting concrete beams containing ground granulated blast furnace slag and fly ash as cement replacement",
+    "author": "Elsayed",
+    "year": "2022",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.cscm.2022.e01404",
+    "title": "Engineering properties and environmental impact assessment of green concrete prepared with PVC waste powder: A step towards sustainable approach",
+    "author": "Manjunatha",
+    "year": "2022",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.cscm.2023.e01916",
+    "title": "Changes in the chemical composition of silica fume in the concrete composite system",
+    "author": "Frýbort",
+    "year": "2023",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.cscm.2023.e02623",
+    "title": "Optimum design of the quaternary composite binder considering strength, cost, and electrical resistivity",
+    "author": "Han",
+    "year": "2023",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.cscm.2023.e02832",
+    "title": "Quantifying the global warming potential of low carbon concrete mixes: Comparison of existing life cycle analysis tools",
+    "author": "Witte",
+    "year": "2024",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.cscm.2024.e03868",
+    "title": "Multimodal optimization of concrete mix design for sustainable load bearing wall panels: Mean-mix − Artificial Intelligence − experimentation fusion",
+    "author": "Khalid",
+    "year": "2024",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.enbuild.2017.12.011",
+    "title": "Effect of fly ash on the service life, carbon footprint and embodied energy of high strength concrete in the marine environment",
+    "author": "Nath",
+    "year": "2018",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.engfracmech.2021.108094",
+    "title": "Experimental study of the effect of silica fume and coarse aggregate type on the fracture characteristics of high-strength concrete",
+    "author": "Mousavi",
+    "year": "2021",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.fuel.2009.10.003",
+    "title": "Utilization of fly ash with silica fume and properties of Portland cement–fly ash–silica fume concrete",
+    "author": "Nochaiya",
+    "year": "2010",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.istruc.2023.04.009",
+    "title": "Predicting the behaviour of self-compacting concrete incorporating agro-industrial waste using experimental investigations and comparative machine learning modelling",
+    "author": "Shah",
+    "year": "2023",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.jclepro.2015.06.022",
+    "title": "Implementing ternary supplementary cementing binder for reduction of the heat of hydration of concrete",
+    "author": "Yang",
+    "year": "2016",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.jclepro.2015.08.070",
+    "title": "Portland slag and composites cement concretes: engineering and durability properties",
+    "author": "Bostancı",
+    "year": "2016",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.jclepro.2017.04.103",
+    "title": "Utilization of industrial waste perlite powder in self-compacting concrete",
+    "author": "El Mir",
+    "year": "2017",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.jclepro.2017.06.087",
+    "title": "Performance of sustainable concretes containing very high volume Class-F fly ash and ground granulated blast furnace slag",
+    "author": "Gholampour",
+    "year": "2017",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.jclepro.2017.10.065",
+    "title": "Green concrete composite incorporating fly ash with high strength and fracture toughness",
+    "author": "Golewski",
+    "year": "2018",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.jclepro.2018.08.254",
+    "title": "A unified approach for mix design of concrete containing supplementary cementitious materials based on reactivity moduli",
+    "author": "Xie",
+    "year": "2018",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.jclepro.2019.01.335",
+    "title": "Effect of compressive strength and chloride diffusion on life cycle CO2 assessment of concrete containing supplementary cementitious materials",
+    "author": "Zhang",
+    "year": "2019",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.jclepro.2020.122675",
+    "error": "<HTTPError 429: 'Too Many Requests'>",
+    "dataset": "BCCD",
+    "title": "",
+    "author": "",
+    "year": ""
+  },
+  {
+    "doi": "10.1016/j.jclepro.2021.130315",
+    "title": "Developing a sustainable concrete incorporating bentonite clay and silica fume: Mechanical and durability performance",
+    "author": "Ashraf",
+    "year": "2022",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.jclepro.2022.130847",
+    "title": "Impact of service life and system boundaries on life cycle assessment of sustainable concrete mixes",
+    "author": "Pradhan",
+    "year": "2022",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.jenvrad.2016.06.021",
+    "title": "Radiological and material characterization of high volume fly ash concrete",
+    "author": "Ignjatović",
+    "year": "2017",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.jmrt.2023.02.170",
+    "title": "Force-electric characteristics of cement-based materials with silica fume and fly ash during uniaxial compression",
+    "author": "Yin",
+    "year": "2023",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.jobe.2020.101394",
+    "title": "Effect of fly ash and sustained uniaxial compressive loading on chloride diffusion in concrete",
+    "author": "Zhou",
+    "year": "2020",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.jobe.2020.101786",
+    "title": "Relationship between workability and rheological parameters of self-compacting concrete used for vertical pump up to supertall buildings",
+    "author": "Cu",
+    "year": "2020",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.jobe.2021.102758",
+    "title": "Evaluation of the elastic modulus of concrete based on indentation test and multi-scale homogenization method",
+    "author": "Li",
+    "year": "2021",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.jobe.2024.108737",
+    "title": "Durability, mechanical, workability, and environmental assessment of self-consolidating concrete containing blast furnace slag and natural zeolite",
+    "author": "Bayat",
+    "year": "2024",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.matchemphys.2017.05.011",
+    "title": "Understanding the effect of curing age on the chloride resistance of fly ash blended concrete by rapid chloride migration test",
+    "author": "Liu",
+    "year": "2017",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.matdes.2010.08.043",
+    "title": "Properties of self-compacting concrete containing class F fly ash",
+    "author": "Siddique",
+    "year": "2011",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.matdes.2012.06.049",
+    "title": "Design of self-compacting concrete with ground granulated blast furnace slag",
+    "author": "Dinakar",
+    "year": "2013",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.matdes.2012.11.015",
+    "title": "Behaviour of self compacting concrete using Portland pozzolana cement with different levels of fly ash",
+    "author": "Dinakar",
+    "year": "2013",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.matdes.2012.11.027",
+    "title": "Micro and macrolevel properties of fly ash blended self compacting concrete",
+    "author": "Guru Jawahar",
+    "year": "2013",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.matdes.2013.01.078",
+    "title": "Design of cost-effective M 25 grade of self compacting concrete",
+    "author": "Guru Jawahar",
+    "year": "2013",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.matdes.2014.03.053",
+    "title": "Concrete mix design for high strength self-compacting concrete using metakaolin",
+    "author": "Dinakar",
+    "year": "2014",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.matdes.2014.07.042",
+    "title": "Compressive strength and chloride resistance of self-compacting concrete containing high level fly ash and silica fume",
+    "author": "Wongkeo",
+    "year": "2014",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.matdes.2014.08.022",
+    "title": "Microconcrete with partial replacement of Portland cement by fly ash and hydrated lime addition",
+    "author": "Lorca",
+    "year": "2014",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.matdes.2015.07.079",
+    "title": "Valorization of co-combustion fly ash in concrete production",
+    "author": "Faleschini",
+    "year": "2015",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.matlet.2003.10.007",
+    "title": "Strength properties of roller compacted concrete containing a non-standard high calcium fly ash",
+    "author": "Atiş",
+    "year": "2004",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.measurement.2020.108951",
+    "title": "An intelligent model for the prediction of the compressive strength of cementitious composites with ground granulated blast furnace slag based on ultrasonic pulse velocity measurements",
+    "author": "Czarnecki",
+    "year": "2021",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.powtec.2014.04.027",
+    "title": "Effects of limestone fines on water film thickness, paste film thickness and performance of mortar",
+    "author": "Kwan",
+    "year": "2014",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.powtec.2021.04.029",
+    "title": "Roles of packing density and slurry film thickness in synergistic effects of metakaolin and silica fume",
+    "author": "Chu",
+    "year": "2021",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.renene.2015.05.002",
+    "title": "Influence of concrete mix design on CO2 emissions for large wind turbine foundations",
+    "author": "Berndt",
+    "year": "2015",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/j.wear.2021.203791",
+    "title": "Neural modelling of the depth of wear determined using the rotating-cutter method for concrete with a high volume of high-calcium fly ash",
+    "author": "Malazdrewicz",
+    "year": "2021",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/s0008-8846(00)00364-1",
+    "title": "A NORDTEST method for verification of self-desiccation in concrete",
+    "author": "Persson",
+    "year": "2001",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/s0008-8846(00)00372-0",
+    "title": "Properties and behavior of limestone cement concrete and mortar",
+    "author": "Tsivilis",
+    "year": "2000",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/s0008-8846(00)00504-4",
+    "title": "Self-compacting concrete incorporating high volumes of class F fly ash",
+    "author": "Bouzoubaâ",
+    "year": "2001",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/s0008-8846(01)00539-7",
+    "title": "A study on creep and drying shrinkage of high performance concrete",
+    "author": "Li",
+    "year": "2001",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/s0008-8846(01)00592-0",
+    "title": "Mechanical properties and durability of concrete made with high-volume fly ash blended cements using a coarse fly ash",
+    "author": "Bouzoubaâ",
+    "year": "2001",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/s0008-8846(01)00708-6",
+    "title": "Optimum mix parameters of high-strength self-compacting concrete with ultrapulverized fly ash",
+    "author": "Xie",
+    "year": "2002",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/s0008-8846(02)00764-0",
+    "title": "Eight-year exploration of shrinkage in high-performance concrete",
+    "author": "Persson",
+    "year": "2002",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/s0008-8846(02)00907-9",
+    "title": "Properties of concrete produced from multicomponent blended cements",
+    "author": "Wu",
+    "year": "2002",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/s0008-8846(03)00004-8",
+    "title": "Optimization of fly ash content in concrete",
+    "author": "Bouzoubaâ",
+    "year": "2003",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/s0008-8846(03)00007-3",
+    "title": "Prediction of compressive strength of fly ash concrete by new apparent activation energy function",
+    "author": "Han",
+    "year": "2003",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/s0008-8846(03)00092-9",
+    "title": "The permeability of Portland limestone cement concrete",
+    "author": "Tsivilis",
+    "year": "2003",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/s0008-8846(03)00149-2",
+    "title": "Effect of water-to-cementitious materials ratio and silica fume on the autogenous shrinkage of concrete",
+    "author": "Zhang",
+    "year": "2003",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/s0008-8846(99)00271-9",
+    "title": "A study on high strength concrete prepared with large volumes of low calcium fly ash",
+    "author": "Poon",
+    "year": "2000",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/s0029-5493(01)00484-8",
+    "title": "Development of high-performance concrete having high resistance to chloride penetration",
+    "author": "Oh",
+    "year": "2002",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/s0040-6031(03)00286-7",
+    "title": "Quantification of hydrated cement products of blended cements in low and medium strength concrete using TG and DTA technique",
+    "author": "Vedalakshmi",
+    "year": "2003",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/s0167-577x(02)01136-9",
+    "title": "Influence of mineral admixtures on the mechanical properties and corrosion of steel embedded in high strength concrete",
+    "author": "Türkmen",
+    "year": "2003",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/s0958-9465(00)00095-0",
+    "title": "Effect of metakaolin on creep and shrinkage of concrete",
+    "author": "Brooks",
+    "year": "2001",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/s0958-9465(01)00057-9",
+    "title": "Physical and pozzolanic action of mineral additions on the mechanical strength of high-performance concrete",
+    "author": "Isaia",
+    "year": "2003",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/s0958-9465(01)00073-7",
+    "title": "Depth-related variation in conductivity to study cover-zone concrete during wetting and drying",
+    "author": "Chrisp",
+    "year": "2002",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/s0958-9465(01)00089-0",
+    "title": "An analysis of the properties of Portland limestone cements and concrete",
+    "author": "Tsivilis",
+    "year": "2002",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1016/s0958-9465(02)00058-6",
+    "error": "<HTTPError 429: 'Too Many Requests'>",
+    "dataset": "BCCD",
+    "title": "",
+    "author": "",
+    "year": ""
+  },
+  {
+    "doi": "10.1016/s0958-9465(02)00120-8",
+    "title": "Influence of silica fume addition on concretes physical properties and on corrosion behaviour of reinforcement bars",
+    "author": "Dotto",
+    "year": "2004",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1080/10298436.2021.2013481",
+    "error": "<HTTPError 429: 'Too Many Requests'>",
+    "dataset": "BCCD",
+    "title": "",
+    "author": "",
+    "year": ""
+  },
+  {
+    "doi": "10.1080/14680629.2015.1026381",
+    "title": "Mix design approach for high 28 days’ strength, high-volume, low-lime fly ash concrete",
+    "author": "Deo",
+    "year": "2015",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1080/19648189.2019.1663268",
+    "title": "Fresh and hardened properties of self-compacting concrete using metakaolin and GGBS as cement replacement",
+    "author": "Al-Oran",
+    "year": "2019",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1080/19648189.2023.2279563",
+    "title": "Designing sustainable high-strength self-compacting concrete with high content of supplementary cementitious materials",
+    "author": "Alshahrani",
+    "year": "2023",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1080/21650373.2015.1024297",
+    "title": "Performance of sustainable SCC mixes with mineral additions for use in precast concrete industry",
+    "author": "García-Taengua",
+    "year": "2015",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1080/21650373.2021.2015006",
+    "title": "Embodied CO<sub>2</sub>-based optimal design of concrete with fly ash considering stress and carbonation",
+    "author": "Wang",
+    "year": "2022",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1080/23311916.2024.2374947",
+    "title": "Sustainability-driven model for predicting compressive strength in concrete structures",
+    "author": "Moutassem",
+    "year": "2024",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1080/23789689.2022.2033938",
+    "title": "Engineering properties of very high volume fly ash composite",
+    "author": "Myadaraboina",
+    "year": "2022",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.1080/24705314.2020.1765269",
+    "title": "Effect of cementing efficiency factor on the mechanical properties of concrete incorporating silica fume",
+    "author": "Biswas",
+    "year": "2020",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.3390/app10103572",
+    "title": "The Influence and Application of Slag, Fly Ash, and Limestone Flour on Compressive Strength of Concrete Based on the Concrete Compressive Strength Development over Time (CCSDOT) Model",
+    "author": "Zheng",
+    "year": "2020",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.3390/app11114851",
+    "title": "Pore Size Distribution and Surface Multifractal Dimension by Multicycle Mercury Intrusion Porosimetry of GGBFS and Limestone Powder Blended Concrete",
+    "author": "Villagrán-Zaccardi",
+    "year": "2021",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.3390/app12042211",
+    "title": "Factors Influencing the Capillary Water Absorption Characteristics of Concrete and Their Relationship to Pore Structure",
+    "author": "Wang",
+    "year": "2022",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.3390/app9061039",
+    "title": "Prediction Model of Compressive Strength Development in Concrete Containing Four Kinds of Gelled Materials with the Artificial Intelligence Method",
+    "author": "Liu",
+    "year": "2019",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.3390/app9112266",
+    "title": "Effects of Fineness and Dosage of Fly Ash on the Fracture Properties and Strength of Concrete",
+    "author": "Wu",
+    "year": "2019",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.3390/buildings11020044",
+    "title": "Use of Nondestructive Testing of Ultrasound and Artificial Neural Networks to Estimate Compressive Strength of Concrete",
+    "author": "Silva",
+    "year": "2021",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.3390/buildings14092762",
+    "title": "Long-Term Performance of Mortars with Combined Incorporation of Ladle Furnace Slag and Metakaolin",
+    "author": "Silva",
+    "year": "2024",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.3390/buildings8110153",
+    "title": "Durability and Compressive Strength of High Cement Replacement Ratio Self-Consolidating Concrete",
+    "author": "Mohamed",
+    "year": "2018",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.3390/cryst10100892",
+    "title": "Capillary Water Absorption and Micro Pore Connectivity of Concrete with Fractal Analysis",
+    "author": "Ding",
+    "year": "2020",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.3390/en12112187",
+    "title": "Mechanical and Ultrasonic Testing of Self-Compacting Concrete",
+    "author": "Li",
+    "year": "2019",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.3390/infrastructures3030017",
+    "title": "Sustainable Materials for Transportation Infrastructures: Comparison of Three Commercially-Available Metakaolin Products in Binary Cementitious Systems",
+    "author": "Sullivan",
+    "year": "2018",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.3390/ma13071646",
+    "title": "Cement Equivalence of Metakaolin for Workability, Cohesiveness, Strength and Sorptivity of Concrete",
+    "author": "Chen",
+    "year": "2020",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.3390/ma13163583",
+    "title": "Durability and Time-Dependent Properties of Low-Cement Concrete",
+    "author": "Robalo",
+    "year": "2020",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.3390/ma14040985",
+    "title": "Assessment of High Performance Self-Consolidating Concrete through an Experimental and Analytical Multi-Parameter Approach",
+    "author": "Ahmed",
+    "year": "2021",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.3390/ma14174934",
+    "title": "A Comparative Study for the Prediction of the Compressive Strength of Self-Compacting Concrete Modified with Fly Ash",
+    "author": "Farooq",
+    "year": "2021",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.3390/ma15155336",
+    "title": "Predicting the Compressive Strength of Concrete Containing Binary Supplementary Cementitious Material Using Machine Learning Approach",
+    "author": "Moradi",
+    "year": "2022",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.3390/ma16041337",
+    "title": "The Influence of Fly Ash on the Tensile Creep Prediction of High-Strength Concrete at Early Ages",
+    "author": "Yao",
+    "year": "2023",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.3390/ma16165711",
+    "error": "<HTTPError 429: 'Too Many Requests'>",
+    "dataset": "BCCD",
+    "title": "",
+    "author": "",
+    "year": ""
+  },
+  {
+    "doi": "10.3390/min11070753",
+    "title": "Predicting the Compressive Strength of Portland Cement Concretes with the Addition of Fluidized Bed Combustion Fly Ashes from Bituminous Coal and Lignite",
+    "author": "Śliwiński",
+    "year": "2021",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.3390/s23073627",
+    "title": "A PCA-Based Approach for Very Early-Age Hydration Monitoring of Self-Compacting Concrete Using Embedded PZT Sensors",
+    "author": "Liu",
+    "year": "2023",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.3390/su10020550",
+    "title": "Evaluation of the Efficiency of Limestone Powder in Concrete and the Effects on the Environment",
+    "author": "Kim",
+    "year": "2018",
+    "dataset": "BCCD"
+  },
+  {
+    "doi": "10.3390/su11247194",
+    "title": "Strength, Carbon Footprint and Cost Considerations of Mortar Blends with High Volume Ground Granulated Blast Furnace Slag",
+    "author": "Onn",
+    "year": "2019",
+    "dataset": "BCCD"
+  }
+]

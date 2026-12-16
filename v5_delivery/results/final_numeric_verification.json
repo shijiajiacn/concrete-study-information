@@ -1,0 +1,9 @@
+{
+  "utc": "2026-10-22T15:37:12.757804+00:00",
+  "summary_branches": 77,
+  "numeric_metrics": 392,
+  "maximum_difference": 1.8476886687324168e-13,
+  "bad": [],
+  "passed": true,
+  "scope": "All scalar point estimates independently reaggregated from complete protocols. Bootstrap intervals come from the separate independent aggregator; not a second bootstrap implementation."
+}

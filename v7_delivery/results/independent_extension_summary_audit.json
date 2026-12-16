@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "scalar_checks": 284,
+  "max_difference": 1.2789769243681803e-13,
+  "scope": "Second independent arithmetic check of N4 matched points, N5 points, N3 conversion and metadata/permutation p, and size-matched A/B/B1/C. Fitting and bootstrap intervals are not independently reimplemented."
+}

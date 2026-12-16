@@ -1,0 +1,242 @@
+group,title,title_available,matched_keywords,flagged,records,year
+10.1016/S0008-8846(00)00364-1,,False,,False,24,
+10.1016/S0008-8846(00)00372-0,,False,,False,2,
+10.1016/S0008-8846(00)00504-4,,False,,False,10,
+10.1016/S0008-8846(01)00539-7,,False,,False,3,
+10.1016/S0008-8846(01)00592-0,,False,,False,8,
+10.1016/S0008-8846(01)00708-6,,False,,False,3,
+10.1016/S0008-8846(02)00764-0,,False,,False,14,
+10.1016/S0008-8846(02)00907-9,,False,,False,1,
+10.1016/S0008-8846(03)00004-8,,False,,False,17,
+10.1016/S0008-8846(03)00007-3,,False,,False,24,
+10.1016/S0008-8846(03)00092-9,,False,,False,7,
+10.1016/S0008-8846(99)00271-9,,False,,False,6,
+10.1016/S0029-5493(01)00484-8,,False,,False,22,
+10.1016/S0040-6031(03)00286-7,,False,,False,9,
+10.1016/S0167-577X(02)01136-9,,False,,False,12,
+10.1016/S0958-9465(00)00095-0,,False,,False,3,
+10.1016/S0958-9465(01)00073-7,,False,,False,3,
+10.1016/S0958-9465(01)00089-0,,False,,False,5,
+10.1016/S0958-9465(02)00058-6,,False,,False,3,
+10.1016/S0958-9465(02)00120-8,,False,,False,9,
+10.1016/j.advengsoft.2008.05.005,Predicting the compressive strength of ground granulated blast furnace slag concrete using artificial neural network,True,neural|network|predict|artificial,True,45,2009
+10.1016/j.advengsoft.2009.01.005,Comparison of artificial neural network and fuzzy logic models for prediction of long-term compressive strength of silica fume concrete,True,neural|network|predict|prediction|model|fuzzy|artificial,True,48,2009
+10.1016/j.apples.2023.100134,,False,,False,4,
+10.1016/j.buildenv.2005.08.027,Thermo-mechanical properties of concrete containing high-volume mineral admixtures,True,,False,10,2007
+10.1016/j.buildenv.2006.06.010,Thermal conductivity and compressive strength of concrete incorporation with mineral admixtures,True,,False,10,2007
+10.1016/j.buildenv.2007.02.002,Utilization of treated spent liquor sludge with fly ash in cement and concrete,True,,False,1,2008
+10.1016/j.cemconcomp.2003.09.002,The development of a new method for the proportioning of high-performance concrete mixtures,True,,False,4,2004
+10.1016/j.cemconcomp.2006.10.003,Effect of supplementary cementitious materials on shrinkage and crack development in concrete,True,,False,3,2007
+10.1016/j.cemconcomp.2007.01.001,An experimental study on optimum usage of GGBS for the compressive strength of concrete,True,,False,29,2007
+10.1016/j.cemconcomp.2007.09.006,Estimating long-term creep and shrinkage of high-strength concrete,True,,False,5,2008
+10.1016/j.cemconcomp.2008.11.001,Exploitation of poor Greek kaolins: Durability of metakaolin concrete,True,,False,9,2009
+10.1016/j.cemconcomp.2008.12.003,Transport and mechanical properties of self consolidating concrete with high volume fly ash,True,,False,11,2009
+10.1016/j.cemconcomp.2010.01.001,Development of a modified concrete rheometer to measure the rheological behavior of conventional and self-consolidating concretes,True,,False,37,2010
+10.1016/j.cemconcomp.2010.01.006,Mix design of concrete with high content of mineral additions: Optimisation to improve early age strength,True,,False,8,2010
+10.1016/j.cemconcomp.2010.04.002,Moisture and ionic transport in concretes containing coarse limestone powder,True,,False,7,2010
+10.1016/j.cemconcomp.2010.09.020,Evaluation of sustainable high-volume fly ash concretes,True,,False,18,2011
+10.1016/j.cemconcomp.2011.03.004,Relating ultrasonic measurements on fresh concrete with mineral additions to the microstructure development simulated by Cemhyd3D,True,,False,10,2011
+10.1016/j.cemconcomp.2011.07.005,Performance-based design and carbonation of concrete with high fly ash content,True,,False,5,2011
+10.1016/j.cemconcomp.2011.11.017,,False,,False,13,
+10.1016/j.cemconcomp.2012.02.011,Durability of mortar and concretes containing slag with low hydraulic activity,True,,False,8,2012
+10.1016/j.cemconcomp.2012.02.013,Effect of metakaolin and silica fume on the durability of self-consolidating concrete,True,,False,5,2012
+10.1016/j.cemconcomp.2013.07.003,Slurry of metakaolin combined with limestone addition for self-compacted concrete. Application for precast industry,True,,False,4,2013
+10.1016/j.cemconcomp.2013.10.012,,False,,False,1,
+10.1016/j.cemconcomp.2013.11.003,Effect of chemical composition of slag on chloride penetration resistance of concrete,True,,False,8,2014
+10.1016/j.cemconcomp.2014.02.002,Ternary blending of cement with fly ash microsphere and condensed silica fume to improve the performance of mortar,True,,False,37,2014
+10.1016/j.cemconcomp.2015.02.006,"Adding limestone fines as cementitious paste replacement to improve tensile strength, stiffness and durability of concrete",True,,False,20,2015
+10.1016/j.cemconcomp.2015.04.020,"Relation between carbonation resistance, mix design and exposure of mortar and concrete",True,,False,28,2015
+10.1016/j.cemconcomp.2016.02.004,Creep and drying shrinkage of concrete containing GGBFS,True,,False,23,2016
+10.1016/j.cemconcomp.2019.03.019,,False,,False,4,
+10.1016/j.cemconcomp.2019.05.012,"Impact of silica fume, fly ash, and metakaolin on the thickness and strength of the ITZ in concrete",True,,False,10,2019
+10.1016/j.cemconcomp.2021.104329,"Carbonation model for concretes with fly ash, slag, and limestone calcined clay - using accelerated and five - year natural exposure data",True,model,True,34,2022
+10.1016/j.cemconres.2003.09.002,Performance characteristics of high-volume Class F fly ash concrete,True,,False,4,2004
+10.1016/j.cemconres.2003.12.022,Medium strength self-compacting concrete containing fly ash: Modelling using factorial experimental plans,True,model|modelling,True,20,2004
+10.1016/j.cemconres.2004.04.017,Relationship between ultrasonic velocity and compressive strength for high-volume mineral-admixtured concrete,True,,False,8,2004
+10.1016/j.cemconres.2004.05.051,Efficiency of calcined kaolin and silica fume as cement replacement material for strength performance,True,,False,21,2005
+10.1016/j.cemconres.2004.07.037,"Strength properties of high-volume fly ash roller compacted and workable concrete, and influence of curing condition",True,,False,20,2005
+10.1016/j.cemconres.2004.09.031,An experimental study on strength development of concrete containing fly ash and optimum usage of fly ash in concrete,True,,False,28,2005
+10.1016/j.cemconres.2005.06.002,Self-Compacting Concrete: Theoretical and experimental study,True,,False,3,2005
+10.1016/j.cemconres.2006.01.005,Autogenous shrinkage of concrete containing granulated blast-furnace slag,True,,False,12,2006
+10.1016/j.cemconres.2006.10.005,"Formulating a low-alkalinity, high-resistance and low-heat concrete for radioactive waste repositories",True,,False,3,2006
+10.1016/j.cemconres.2008.12.006,Integration approach of the Couette inverse problem of powder type self-compacting concrete in a wide-gap concentric cylinder rheometer,True,,False,8,2009
+10.1016/j.cemconres.2012.01.001,Influence of limestone filler and viscosity-modifying admixture on the shrinkage of self-compacting concrete,True,,False,6,2012
+10.1016/j.cemconres.2012.10.008,Accelerated carbonation of concrete with high content of mineral additions: Effect of interactions between hydration and drying,True,,False,7,2013
+10.1016/j.cemconres.2013.03.008,Characterization of physio-chemical processes and hydration kinetics in concretes containing supplementary cementitious materials using electrical property measurements,True,,False,12,2013
+10.1016/j.cemconres.2013.04.011,Eco-friendly concretes with reduced water and cement contents — Mix design principles and laboratory tests,True,,False,19,2013
+10.1016/j.clay.2015.06.043,Effect of metakaolin addition and seawater mixing on the properties and hydration of concrete,True,,False,12,2015
+10.1016/j.clema.2022.100060,Influence of retempering on properties of concrete made with manufactured sand and industrial waste,True,,False,60,2022
+10.1016/j.clet.2021.100179,"Assessment of the properties of sustainable concrete produced from quaternary blend of portland cement, glass powder, metakaolin and silica fume",True,,False,1,2021
+10.1016/j.conbuildmat.2005.06.051,Influence of class F fly ash on the abrasion–erosion resistance of high-strength concrete,True,,False,20,2007
+10.1016/j.conbuildmat.2005.07.001,"Compressive strength, chloride diffusivity and pore structure of high performance metakaolin and silica fume concrete",True,,False,12,2006
+10.1016/j.conbuildmat.2005.08.009,Appraisal of long-term effects of fly ash and silica fume on compressive strength of concrete by neural networks,True,neural|network,True,24,2007
+10.1016/j.conbuildmat.2006.03.001,Improving the abrasion resistance of hydraulic-concrete containing surface crack by adding silica fume,True,,False,3,2007
+10.1016/j.conbuildmat.2007.03.014,Compliance criteria for quality concrete,True,,False,16,2008
+10.1016/j.conbuildmat.2007.03.016,"Hydric, thermal and mechanical properties of self-compacting concrete containing different fillers",True,,False,2,2008
+10.1016/j.conbuildmat.2007.04.005,Evaluation of strength at early ages of self-compacting concrete with high volume fly ash,True,,False,5,2008
+10.1016/j.conbuildmat.2008.02.003,A chemical analysis method for determining blast-furnace slag content in hardened concrete,True,,False,3,2009
+10.1016/j.conbuildmat.2009.01.006,Influence of silica fume on the interfacial bond between aggregate and matrix in near-surface layer of concrete,True,,False,5,2009
+10.1016/j.conbuildmat.2009.12.012,Self-compacting concrete with different levels of pulverized fuel ash,True,,False,5,2010
+10.1016/j.conbuildmat.2010.01.007,Effect of GGBFS on time dependent compressive strength of concrete,True,,False,24,2010
+10.1016/j.conbuildmat.2010.01.017,"High performance concrete with Czech metakaolin: Experimental analysis of strength, toughness and durability characteristics",True,,False,2,2010
+10.1016/j.conbuildmat.2010.04.015,Strength and drying shrinkage properties of self-compacting concretes incorporating multi-system blended mineral admixtures,True,,False,65,2010
+10.1016/j.conbuildmat.2010.06.037,Splitting tensile strength and modulus of elasticity of self-compacting concrete,True,,False,8,2011
+10.1016/j.conbuildmat.2010.07.015,Mechanical and durability properties of concretes containing paper-mill residuals and fly ash,True,,False,19,2011
+10.1016/j.conbuildmat.2010.09.012,Properties of self-compacting concrete mixtures containing metakaolin and blast furnace slag,True,,False,2,2011
+10.1016/j.conbuildmat.2010.10.009,Modulus of elasticity of substandard and normal concretes,True,,False,46,2011
+10.1016/j.conbuildmat.2010.11.016,Effect of fly ash and repeated loading on diffusion coefficient in chloride migration test,True,,False,12,2011
+10.1016/j.conbuildmat.2010.11.077,Early age deformations of concrete with high content of mineral additions,True,,False,7,2011
+10.1016/j.conbuildmat.2010.11.108,Predicting the core compressive strength of self-compacting concrete (SCC) mixtures with mineral additives using artificial neural network,True,neural|network|predict|artificial,True,144,2011
+10.1016/j.conbuildmat.2010.12.013,Influence of supplementary cementitious materials on engineering properties of high strength concrete,True,,False,13,2011
+10.1016/j.conbuildmat.2011.03.014,Silica fume admixture effect on the dynamic properties of concrete,True,,False,7,2011
+10.1016/j.conbuildmat.2011.04.032,Performance of self-compacting concrete containing different mineral admixtures,True,,False,10,2011
+10.1016/j.conbuildmat.2011.07.049,"The effect of mineral admixtures on mechanical properties, chloride ion permeability and impermeability of self-compacting concrete",True,,False,9,2012
+10.1016/j.conbuildmat.2011.08.066,Shrinkage and cracking studies of high performance concrete for bridge decks,True,,False,18,2012
+10.1016/j.conbuildmat.2011.12.025,"Development of high-strength, economical self-consolidating concrete",True,,False,3,2012
+10.1016/j.conbuildmat.2012.04.019,Using mathematical modeling for design of self compacting high strength concrete with metakaolin admixture,True,model,True,7,2012
+10.1016/j.conbuildmat.2012.07.109,Mechanical properties of high-volume fly ash roller compacted concrete designed by maximum density method,True,,False,7,2013
+10.1016/j.conbuildmat.2012.09.027,Effect of water–binder ratio and fly ash on the homogeneity of concrete,True,,False,20,2013
+10.1016/j.conbuildmat.2012.09.100,Durability of similar self-compacting concrete batches produced in two different EU laboratories,True,,False,16,2013
+10.1016/j.conbuildmat.2012.11.094,Effect of composition variations on bond properties of Self-Compacting Concrete specimens,True,,False,14,2013
+10.1016/j.conbuildmat.2013.01.002,Composite modeling to predict shrinkage of concretes containing supplementary cementitious materials from paste volumes,True,predict|model,True,14,2013
+10.1016/j.conbuildmat.2013.01.015,"Effects of fly ash microsphere on rheology, adhesiveness and strength of mortar",True,,False,22,2013
+10.1016/j.conbuildmat.2013.04.016,Mix proportions and mechanical properties of concrete containing very high-volume of Class F fly ash,True,,False,15,2013
+10.1016/j.conbuildmat.2013.05.006,Performance of BFS concrete: k-Value concept versus equivalent performance concept,True,,False,2,2013
+10.1016/j.conbuildmat.2013.05.010,Electrochemical impedance behavior and transport properties of silica fume contained concrete,True,,False,4,2013
+10.1016/j.conbuildmat.2013.06.015,Mechanical and fresh properties of high-strength self-compacting concrete containing class C fly ash,True,,False,3,2013
+10.1016/j.conbuildmat.2013.07.107,"Production, microstructure and hydration of sustainable self-compacting concrete with different types of filler",True,,False,2,2013
+10.1016/j.conbuildmat.2013.08.091,Effect of silica fume and ground pumice on compressive strength and modulus of elasticity of high strength concrete,True,,False,6,2013
+10.1016/j.conbuildmat.2013.10.044,An analysis of shear fracture toughness KIIc and microstructure in concretes containing fly-ash,True,,False,1,2014
+10.1016/j.conbuildmat.2013.10.075,The use of silica-breccia as a supplementary cementing material in mortar and concrete,True,,False,4,2014
+10.1016/j.conbuildmat.2013.11.076,Effects of particle packing density on the stability and rheology of self-consolidating concrete containing mineral admixtures,True,,False,7,2014
+10.1016/j.conbuildmat.2013.12.012,Potential use of binary and composite limestone cements in concrete production,True,,False,25,2014
+10.1016/j.conbuildmat.2013.12.066,Eco-friendly concretes with reduced water and cement content – Mix design principles and application in practice,True,,False,8,2014
+10.1016/j.conbuildmat.2014.01.066,Adding limestone fines as cement paste replacement to reduce water permeability and sorptivity of concrete,True,,False,9,2014
+10.1016/j.conbuildmat.2014.08.047,Airfield self-consolidating concrete pavements (ASCCP): Mechanical and durability properties,True,,False,12,2014
+10.1016/j.conbuildmat.2015.02.023,Durability of metakaolin Self-Compacting Concrete,True,,False,9,2015
+10.1016/j.conbuildmat.2015.02.050,Calcined kaolin as cement replacing material and its use in high strength concrete,True,,False,6,2015
+10.1016/j.conbuildmat.2015.03.061,Influence of silica fume and viscosity modifying agent on the mechanical and rheological behavior of self compacting concrete,True,,False,65,2015
+10.1016/j.conbuildmat.2015.03.082,Design and performance of ternary blend high-volume fly ash concretes of moderate slump,True,,False,11,2015
+10.1016/j.conbuildmat.2015.03.110,Experimental study of the porosity and microstructure of self-compacting concrete (SCC) with binary and ternary mixes of fly ash and limestone filler,True,,False,11,2015
+10.1016/j.conbuildmat.2015.04.015,Time-dependent rheological characteristics of self-consolidating concrete containing various mineral admixtures,True,,False,17,2015
+10.1016/j.conbuildmat.2016.02.019,Monitoring the setting process of eco-binders by ultrasonic P-wave and S-wave transmission velocity measurement: Mortar vs concrete,True,,False,2,2016
+10.1016/j.conbuildmat.2016.02.072,Adding limestone fines as cementitious paste replacement to lower carbon footprint of SCC,True,,False,25,2016
+10.1016/j.conbuildmat.2016.02.116,Mechanical properties of roller compacted concrete pavement containing coal waste and limestone powder as partial replacements of cement,True,,False,1,2016
+10.1016/j.conbuildmat.2016.03.071,Sorptivity of self-compacting concrete containing fly ash and silica fume,True,,False,10,2016
+10.1016/j.conbuildmat.2016.03.187,Refined statistical modeling for chloride permeability and strength of concrete containing metakaolin,True,model,True,53,2016
+10.1016/j.conbuildmat.2016.04.004,Abrasion resistance and mechanical properties of Roller Compacted Concrete with GGBS,True,,False,6,2016
+10.1016/j.conbuildmat.2016.05.017,Investigating the effect of M-sand on abrasion resistance of Fly Ash Roller Compacted Concrete (FRCC),True,,False,12,2016
+10.1016/j.conbuildmat.2016.06.054,Investigating the effect of M-sand on abrasion resistance of Roller Compacted Concrete containing GGBS,True,,False,12,2016
+10.1016/j.conbuildmat.2016.07.025,Fracture toughness and fracture surfaces morphology of metakaolinite-modified concrete,True,,False,11,2016
+10.1016/j.conbuildmat.2016.09.117,"Abrasion erosion characteristics of concrete made with moderate heat Portland cement, fly ash and silica fume using sandblasting test",True,,False,6,2016
+10.1016/j.conbuildmat.2016.10.115,Restrained shrinkage behavior of Self-Compacting Concrete containing ground-granulated blast-furnace slag,True,,False,5,2016
+10.1016/j.conbuildmat.2016.12.042,The performance of high fluidity concrete for normal strength structures,True,,False,12,2017
+10.1016/j.conbuildmat.2017.03.021,Packing density and surface finishing condition effects on the mechanical properties of various concrete pavements containing cement replacement admixtures,True,,False,5,2017
+10.1016/j.conbuildmat.2017.04.063,Durability characteristics of binary blend high strength SCC,True,,False,11,2017
+10.1016/j.conbuildmat.2017.07.020,Experimental study on shrinkage of HPC containing fly ash and ground granulated blast-furnace slag,True,,False,10,2017
+10.1016/j.conbuildmat.2017.08.072,Synergistic effect of metakaolin and fly ash on properties of concrete,True,,False,6,2017
+10.1016/j.conbuildmat.2017.08.183,Experimental study on the mechanical and durability properties of concrete with waste glass powder and ground granulated blast furnace slag as supplementary cementitious materials,True,,False,1,2017
+10.1016/j.conbuildmat.2017.11.043,Strength and durability performance of self compacting concrete containing self-combusted rice husk ash and metakaolin,True,,False,6,2018
+10.1016/j.conbuildmat.2017.12.083,Filler technology for low-carbon high-dimensional stability concrete,True,,False,32,2018
+10.1016/j.conbuildmat.2018.01.138,Performances evaluation of binary concrete designed with silica fume and metakaolin,True,,False,21,2018
+10.1016/j.conbuildmat.2018.04.206,Performance of concrete exposed to natural carbonation: Use of the k-value concept,True,,False,33,2018
+10.1016/j.conbuildmat.2018.05.054,Durability properties of self-compacting concrete incorporating metakaolin and rice husk ash,True,,False,1,2018
+10.1016/j.conbuildmat.2018.06.096,Ultrafine GGBS and calcium nitrate as concrete admixtures for improved mechanical properties and corrosion resistance,True,,False,1,2018
+10.1016/j.conbuildmat.2018.08.056,"Mechanical properties, long-term hydration heat, shinkage behavior and crack resistance of dam concrete designed with low heat Portland (LHP) cement and fly ash",True,,False,8,2018
+10.1016/j.conbuildmat.2018.12.179,Assessing the effect of GGBS content and aggregate characteristics on drying shrinkage of roller compacted concrete,True,,False,8,2019
+10.1016/j.conbuildmat.2019.01.075,The engineering performance of concrete containing high volume of ground granulated blast furnace slag and pulverized fly ash with polycarboxylate-based superplasticizer,True,,False,6,2019
+10.1016/j.conbuildmat.2019.07.254,Eco-efficient low binder high-performance self-compacting concretes,True,,False,4,2019
+10.1016/j.conbuildmat.2020.118781,Optimizing fresh properties and compressive strength of self-consolidating concrete,True,,False,90,2020
+10.1016/j.conbuildmat.2020.119031,Ternary blending with metakaolin and silica fume to improve packing density and performance of binder paste,True,,False,21,2020
+10.1016/j.conbuildmat.2020.120157,Applicability of fib model code’s maturity function for estimating the strength development of GGBS concretes,True,model,True,20,2020
+10.1016/j.conbuildmat.2020.121077,Efficiency of cement content and of compactness on mechanical performance of low cement concrete designed with packing optimization,True,,False,13,2021
+10.1016/j.conbuildmat.2020.121282,"Mechanical and abrasion resistance performance of silica fume, marble slurry powder, and fly ash amalgamated high strength self-consolidating concrete",True,,False,5,2021
+10.1016/j.conbuildmat.2020.121553,Effect of fly ash and slag on properties of normal and high strength concrete including fracture energy by wedge splitting test: Experimental and numerical investigations,True,,False,6,2021
+10.1016/j.conbuildmat.2020.121858,Evaluation of the cementing efficiency factor of low-calcium fly ash for the chloride-penetration resistance of concretes: A simple approach,True,,False,6,2021
+10.1016/j.conbuildmat.2021.125045,Microstructure and shrinkage behavior of high-performance concrete containing supplementary cementitious materials,True,,False,13,2021
+10.1016/j.conbuildmat.2021.125060,Durability of mortar matrices of low-cement concrete with specific additions,True,,False,6,2021
+10.1016/j.conbuildmat.2021.125664,Physical and mechanical properties of high volume fly ash roller compacted concrete pavement (A laboratory and case study),True,,False,6,2022
+10.1016/j.conbuildmat.2021.125720,Autogenous and total shrinkage of limestone calcined clay cement (LC3) concretes,True,,False,3,2022
+10.1016/j.conbuildmat.2022.126694,High-performance concrete strength prediction based on ensemble learning,True,predict|prediction,True,17,2022
+10.1016/j.conbuildmat.2022.126949,Effect of limestone in General Purpose cement on autogenous shrinkage of high strength GGBFS concrete and pastes,True,,False,6,2022
+10.1016/j.conbuildmat.2022.127165,Effects of silica fume on the abrasion resistance of low-heat Portland cement concrete,True,,False,5,2022
+10.1016/j.conbuildmat.2022.128330,A comparative study of natural pozzolan and fly ash: Investigation on abrasion resistance and transport properties of self-consolidating concrete,True,,False,5,2022
+10.1016/j.conbuildmat.2023.131838,"Strength, durability and appearance of low-carbon fair-faced concrete containing multiple mineral admixtures",True,,False,1,2023
+10.1016/j.conbuildmat.2023.133997,Experimental study and simulation of workability and compressive performance of SCC with high-volume mineral admixtures,True,,False,10,2023
+10.1016/j.conbuildmat.2023.134010,Natural carbonation of uncracked and cracked concrete: Sensitivity of regional geographical variations on the CO2 uptake-to-emissions ratio compared to global estimates,True,,False,5,2023
+10.1016/j.conbuildmat.2024.135731,,False,,False,2,
+10.1016/j.conbuildmat.2024.137043,Experimental study and prediction of the long-term strength development of high-flowability concrete made of mixed sand and high-content fly ash,True,predict|prediction,True,4,2024
+10.1016/j.conbuildmat.2024.139470,Use of high-energy milling for reducing CO2 emissions in quaternary blends of Portland cement,True,,False,1,2025
+10.1016/j.cscm.2021.e00568,"Effects of calcined clay, sawdust ash and chemical admixtures on Strength and Properties of concrete for pavement and flooring applications using Taguchi approach",True,,False,1,2021
+10.1016/j.cscm.2022.e00958,Optimal design of sustainable slag concrete considering sustained stress and carbonation resistance,True,,False,9,2022
+10.1016/j.cscm.2022.e01354,Shear strength of eco-friendly self-compacting concrete beams containing ground granulated blast furnace slag and fly ash as cement replacement,True,,False,12,2022
+10.1016/j.cscm.2022.e01404,Engineering properties and environmental impact assessment of green concrete prepared with PVC waste powder: A step towards sustainable approach,True,,False,7,2022
+10.1016/j.cscm.2023.e01916,Changes in the chemical composition of silica fume in the concrete composite system,True,,False,4,2023
+10.1016/j.cscm.2023.e02832,Quantifying the global warming potential of low carbon concrete mixes: Comparison of existing life cycle analysis tools,True,,False,5,2024
+10.1016/j.cscm.2024.e03868,Multimodal optimization of concrete mix design for sustainable load bearing wall panels: Mean-mix − Artificial Intelligence − experimentation fusion,True,artificial,True,156,2024
+10.1016/j.enbuild.2017.12.011,"Effect of fly ash on the service life, carbon footprint and embodied energy of high strength concrete in the marine environment",True,,False,3,2018
+10.1016/j.engfracmech.2021.108094,Experimental study of the effect of silica fume and coarse aggregate type on the fracture characteristics of high-strength concrete,True,,False,10,2021
+10.1016/j.fuel.2009.10.003,Utilization of fly ash with silica fume and properties of Portland cement–fly ash–silica fume concrete,True,,False,6,2010
+10.1016/j.istruc.2023.04.009,Predicting the behaviour of self-compacting concrete incorporating agro-industrial waste using experimental investigations and comparative machine learning modelling,True,machine learning|predict|model|modelling,True,10,2023
+10.1016/j.jclepro.2015.06.022,Implementing ternary supplementary cementing binder for reduction of the heat of hydration of concrete,True,,False,8,2016
+10.1016/j.jclepro.2017.04.103,Utilization of industrial waste perlite powder in self-compacting concrete,True,,False,8,2017
+10.1016/j.jclepro.2017.06.087,Performance of sustainable concretes containing very high volume Class-F fly ash and ground granulated blast furnace slag,True,,False,15,2017
+10.1016/j.jclepro.2017.10.065,Green concrete composite incorporating fly ash with high strength and fracture toughness,True,,False,3,2018
+10.1016/j.jclepro.2018.08.254,A unified approach for mix design of concrete containing supplementary cementitious materials based on reactivity moduli,True,,False,5,2018
+10.1016/j.jclepro.2019.01.335,Effect of compressive strength and chloride diffusion on life cycle CO2 assessment of concrete containing supplementary cementitious materials,True,,False,4,2019
+10.1016/j.jclepro.2020.122675,,False,,False,12,
+10.1016/j.jclepro.2021.130315,Developing a sustainable concrete incorporating bentonite clay and silica fume: Mechanical and durability performance,True,,False,2,2022
+10.1016/j.jclepro.2022.130847,Impact of service life and system boundaries on life cycle assessment of sustainable concrete mixes,True,,False,3,2022
+10.1016/j.jenvrad.2016.06.021,Radiological and material characterization of high volume fly ash concrete,True,,False,10,2017
+10.1016/j.jmrt.2023.02.170,Force-electric characteristics of cement-based materials with silica fume and fly ash during uniaxial compression,True,,False,4,2023
+10.1016/j.jobe.2020.101394,Effect of fly ash and sustained uniaxial compressive loading on chloride diffusion in concrete,True,,False,3,2020
+10.1016/j.jobe.2020.101786,Relationship between workability and rheological parameters of self-compacting concrete used for vertical pump up to supertall buildings,True,,False,55,2020
+10.1016/j.jobe.2021.102758,Evaluation of the elastic modulus of concrete based on indentation test and multi-scale homogenization method,True,,False,6,2021
+10.1016/j.jobe.2024.108737,"Durability, mechanical, workability, and environmental assessment of self-consolidating concrete containing blast furnace slag and natural zeolite",True,,False,4,2024
+10.1016/j.matchemphys.2017.05.011,Understanding the effect of curing age on the chloride resistance of fly ash blended concrete by rapid chloride migration test,True,,False,5,2017
+10.1016/j.matdes.2010.08.043,Properties of self-compacting concrete containing class F fly ash,True,,False,5,2011
+10.1016/j.matdes.2012.06.049,Design of self-compacting concrete with ground granulated blast furnace slag,True,,False,8,2013
+10.1016/j.matdes.2012.11.015,Behaviour of self compacting concrete using Portland pozzolana cement with different levels of fly ash,True,,False,4,2013
+10.1016/j.matdes.2012.11.027,Micro and macrolevel properties of fly ash blended self compacting concrete,True,,False,1,2013
+10.1016/j.matdes.2013.01.078,Design of cost-effective M 25 grade of self compacting concrete,True,,False,2,2013
+10.1016/j.matdes.2014.03.053,Concrete mix design for high strength self-compacting concrete using metakaolin,True,,False,6,2014
+10.1016/j.matdes.2014.07.042,Compressive strength and chloride resistance of self-compacting concrete containing high level fly ash and silica fume,True,,False,36,2014
+10.1016/j.matdes.2014.08.022,Microconcrete with partial replacement of Portland cement by fly ash and hydrated lime addition,True,,False,7,2014
+10.1016/j.matdes.2015.07.079,Valorization of co-combustion fly ash in concrete production,True,,False,3,2015
+10.1016/j.matlet.2003.10.007,Strength properties of roller compacted concrete containing a non-standard high calcium fly ash,True,,False,12,2004
+10.1016/j.measurement.2020.108951,An intelligent model for the prediction of the compressive strength of cementitious composites with ground granulated blast furnace slag based on ultrasonic pulse velocity measurements,True,predict|prediction|model,True,8,2021
+10.1016/j.powtec.2014.04.027,"Effects of limestone fines on water film thickness, paste film thickness and performance of mortar",True,,False,20,2014
+10.1016/j.powtec.2021.04.029,Roles of packing density and slurry film thickness in synergistic effects of metakaolin and silica fume,True,,False,16,2021
+10.1016/j.renene.2015.05.002,Influence of concrete mix design on CO2 emissions for large wind turbine foundations,True,,False,22,2015
+10.1016/j.wear.2021.203791,Neural modelling of the depth of wear determined using the rotating-cutter method for concrete with a high volume of high-calcium fly ash,True,neural|model|modelling,True,6,2021
+10.1016/s0008-8846(03)00149-2,Effect of water-to-cementitious materials ratio and silica fume on the autogenous shrinkage of concrete,True,,False,9,2003
+10.1080/10298436.2021.2013481,,False,,False,10,
+10.1080/14680629.2015.1026381,"Mix design approach for high 28 days’ strength, high-volume, low-lime fly ash concrete",True,,False,10,2015
+10.1080/19648189.2019.1663268,Fresh and hardened properties of self-compacting concrete using metakaolin and GGBS as cement replacement,True,,False,6,2019
+10.1080/19648189.2023.2279563,Designing sustainable high-strength self-compacting concrete with high content of supplementary cementitious materials,True,,False,16,2023
+10.1080/21650373.2015.1024297,Performance of sustainable SCC mixes with mineral additions for use in precast concrete industry,True,,False,10,2015
+10.1080/21650373.2021.2015006,Embodied CO<sub>2</sub>-based optimal design of concrete with fly ash considering stress and carbonation,True,,False,9,2022
+10.1080/23311916.2024.2374947,Sustainability-driven model for predicting compressive strength in concrete structures,True,predict|model,True,10,2024
+10.1080/23789689.2022.2033938,Engineering properties of very high volume fly ash composite,True,,False,3,2022
+10.1080/24705314.2020.1765269,Effect of cementing efficiency factor on the mechanical properties of concrete incorporating silica fume,True,,False,24,2020
+10.3390/app10103572,"The Influence and Application of Slag, Fly Ash, and Limestone Flour on Compressive Strength of Concrete Based on the Concrete Compressive Strength Development over Time (CCSDOT) Model",True,model,True,11,2020
+10.3390/app11114851,Pore Size Distribution and Surface Multifractal Dimension by Multicycle Mercury Intrusion Porosimetry of GGBFS and Limestone Powder Blended Concrete,True,,False,6,2021
+10.3390/app12042211,Factors Influencing the Capillary Water Absorption Characteristics of Concrete and Their Relationship to Pore Structure,True,,False,6,2022
+10.3390/app9061039,Prediction Model of Compressive Strength Development in Concrete Containing Four Kinds of Gelled Materials with the Artificial Intelligence Method,True,predict|prediction|model|artificial,True,11,2019
+10.3390/app9112266,Effects of Fineness and Dosage of Fly Ash on the Fracture Properties and Strength of Concrete,True,,False,7,2019
+10.3390/buildings11020044,Use of Nondestructive Testing of Ultrasound and Artificial Neural Networks to Estimate Compressive Strength of Concrete,True,neural|network|artificial,True,9,2021
+10.3390/buildings14092762,Long-Term Performance of Mortars with Combined Incorporation of Ladle Furnace Slag and Metakaolin,True,,False,2,2024
+10.3390/buildings8110153,Durability and Compressive Strength of High Cement Replacement Ratio Self-Consolidating Concrete,True,,False,26,2018
+10.3390/cryst10100892,Capillary Water Absorption and Micro Pore Connectivity of Concrete with Fractal Analysis,True,,False,4,2020
+10.3390/en12112187,Mechanical and Ultrasonic Testing of Self-Compacting Concrete,True,,False,5,2019
+10.3390/infrastructures3030017,Sustainable Materials for Transportation Infrastructures: Comparison of Three Commercially-Available Metakaolin Products in Binary Cementitious Systems,True,,False,10,2018
+10.3390/ma13071646,"Cement Equivalence of Metakaolin for Workability, Cohesiveness, Strength and Sorptivity of Concrete",True,,False,20,2020
+10.3390/ma13163583,Durability and Time-Dependent Properties of Low-Cement Concrete,True,,False,6,2020
+10.3390/ma14040985,Assessment of High Performance Self-Consolidating Concrete through an Experimental and Analytical Multi-Parameter Approach,True,,False,2,2021
+10.3390/ma14174934,A Comparative Study for the Prediction of the Compressive Strength of Self-Compacting Concrete Modified with Fly Ash,True,predict|prediction,True,294,2021
+10.3390/ma15155336,Predicting the Compressive Strength of Concrete Containing Binary Supplementary Cementitious Material Using Machine Learning Approach,True,machine learning|predict,True,7,2022
+10.3390/ma16165711,,False,,False,1,
+10.3390/min11070753,Predicting the Compressive Strength of Portland Cement Concretes with the Addition of Fluidized Bed Combustion Fly Ashes from Bituminous Coal and Lignite,True,predict,True,18,2021
+10.3390/s23073627,A PCA-Based Approach for Very Early-Age Hydration Monitoring of Self-Compacting Concrete Using Embedded PZT Sensors,True,,False,5,2023
+10.3390/su10020550,Evaluation of the Efficiency of Limestone Powder in Concrete and the Effects on the Environment,True,,False,10,2018
+10.3390/su11247194,"Strength, Carbon Footprint and Cost Considerations of Mortar Blends with High Volume Ground Granulated Blast Furnace Slag",True,,False,16,2019

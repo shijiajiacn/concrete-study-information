@@ -1,0 +1,74 @@
+[
+  {
+    "coefficient": 0.78,
+    "study_equal_MSE": 209.25101178036806,
+    "record_weighted_MSE": 203.8111208536279,
+    "offset_gap": 3.714925221573221,
+    "gap_CI": [
+      0.3446308984147461,
+      7.029714349282315
+    ],
+    "studies": 241,
+    "repeats": 20
+  },
+  {
+    "coefficient": 0.8,
+    "study_equal_MSE": 204.4540316936707,
+    "record_weighted_MSE": 198.95088482291783,
+    "offset_gap": 3.641032551893457,
+    "gap_CI": [
+      0.3299410275607931,
+      6.9402639523591825
+    ],
+    "studies": 241,
+    "repeats": 20
+  },
+  {
+    "coefficient": 0.82,
+    "study_equal_MSE": 200.02966581308098,
+    "record_weighted_MSE": 192.41071288714076,
+    "offset_gap": 3.5642090329194387,
+    "gap_CI": [
+      0.34440363928726014,
+      6.824795187569424
+    ],
+    "studies": 241,
+    "repeats": 20
+  },
+  {
+    "coefficient": 0.84,
+    "study_equal_MSE": 196.8349774333839,
+    "record_weighted_MSE": 187.72803726010613,
+    "offset_gap": 3.397748307151042,
+    "gap_CI": [
+      0.2668602263212873,
+      6.327774448880148
+    ],
+    "studies": 241,
+    "repeats": 20
+  },
+  {
+    "coefficient": 0.86,
+    "study_equal_MSE": 193.03284885769276,
+    "record_weighted_MSE": 184.12121184150635,
+    "offset_gap": 3.201309299137031,
+    "gap_CI": [
+      0.10543828490670894,
+      6.185628896377796
+    ],
+    "studies": 241,
+    "repeats": 20
+  },
+  {
+    "coefficient": 0.88,
+    "study_equal_MSE": 188.88196781609187,
+    "record_weighted_MSE": 179.43606066650452,
+    "offset_gap": 2.9066084612020298,
+    "gap_CI": [
+      -0.2192502182596396,
+      5.913311345814579
+    ],
+    "studies": 241,
+    "repeats": 20
+  }
+]

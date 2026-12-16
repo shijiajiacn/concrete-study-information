@@ -1,0 +1,180 @@
+{
+  "checks": [
+    {
+      "table": "P2_knn",
+      "difference": 1.1102230246251565e-16
+    },
+    {
+      "table": "P2_RF",
+      "difference": 2.220446049250313e-16
+    },
+    {
+      "table": "P2_HGB",
+      "difference": 5.551115123125783e-17
+    },
+    {
+      "table": "P3",
+      "dataset": "BCCD",
+      "method": "HGB_record_calibrated_scaled",
+      "difference": 1.1102230246251565e-16
+    },
+    {
+      "table": "P3",
+      "dataset": "BCCD",
+      "method": "HGB_source_max_scaled",
+      "difference": 1.4210854715202004e-14
+    },
+    {
+      "table": "P3",
+      "dataset": "BCCD",
+      "method": "HGB_source_sample_scaled",
+      "difference": 1.1102230246251565e-16
+    },
+    {
+      "table": "P3",
+      "dataset": "BCCD",
+      "method": "HGB_source_sample_unscaled",
+      "difference": 2.220446049250313e-16
+    },
+    {
+      "table": "P3",
+      "dataset": "BCCD",
+      "method": "SA_record_calibrated_scaled",
+      "difference": 1.1102230246251565e-16
+    },
+    {
+      "table": "P3",
+      "dataset": "BCCD",
+      "method": "SA_source_max_scaled",
+      "difference": 1.1102230246251565e-16
+    },
+    {
+      "table": "P3",
+      "dataset": "BCCD",
+      "method": "SA_source_sample_scaled",
+      "difference": 1.1102230246251565e-16
+    },
+    {
+      "table": "P3",
+      "dataset": "BCCD",
+      "method": "SA_source_sample_unscaled",
+      "difference": 1.1102230246251565e-16
+    },
+    {
+      "table": "P3",
+      "dataset": "BCCD",
+      "method": "original_LGBM_record_weighted_group_CVplus",
+      "difference": 7.105427357601002e-15
+    },
+    {
+      "table": "P3",
+      "dataset": "AAC",
+      "method": "HGB_record_calibrated_scaled",
+      "difference": 1.1102230246251565e-16
+    },
+    {
+      "table": "P3",
+      "dataset": "AAC",
+      "method": "HGB_source_max_scaled",
+      "difference": 1.1102230246251565e-16
+    },
+    {
+      "table": "P3",
+      "dataset": "AAC",
+      "method": "HGB_source_sample_scaled",
+      "difference": 1.1102230246251565e-16
+    },
+    {
+      "table": "P3",
+      "dataset": "AAC",
+      "method": "HGB_source_sample_unscaled",
+      "difference": 1.1102230246251565e-16
+    },
+    {
+      "table": "P3",
+      "dataset": "AAC",
+      "method": "SA_record_calibrated_scaled",
+      "difference": 5.684341886080802e-14
+    },
+    {
+      "table": "P3",
+      "dataset": "AAC",
+      "method": "SA_source_max_scaled",
+      "difference": 1.1102230246251565e-16
+    },
+    {
+      "table": "P3",
+      "dataset": "AAC",
+      "method": "SA_source_sample_scaled",
+      "difference": 2.2737367544323206e-13
+    },
+    {
+      "table": "P3",
+      "dataset": "AAC",
+      "method": "SA_source_sample_unscaled",
+      "difference": 1.1102230246251565e-16
+    },
+    {
+      "table": "P3",
+      "dataset": "AAC",
+      "method": "original_LGBM_record_weighted_group_CVplus",
+      "difference": 1.1102230246251565e-16
+    },
+    {
+      "table": "P3",
+      "dataset": "RAC",
+      "method": "HGB_record_calibrated_scaled",
+      "difference": 1.1102230246251565e-16
+    },
+    {
+      "table": "P3",
+      "dataset": "RAC",
+      "method": "HGB_source_max_scaled",
+      "difference": 1.1102230246251565e-16
+    },
+    {
+      "table": "P3",
+      "dataset": "RAC",
+      "method": "HGB_source_sample_scaled",
+      "difference": 0.0
+    },
+    {
+      "table": "P3",
+      "dataset": "RAC",
+      "method": "HGB_source_sample_unscaled",
+      "difference": 1.1102230246251565e-16
+    },
+    {
+      "table": "P3",
+      "dataset": "RAC",
+      "method": "SA_record_calibrated_scaled",
+      "difference": 1.1102230246251565e-16
+    },
+    {
+      "table": "P3",
+      "dataset": "RAC",
+      "method": "SA_source_max_scaled",
+      "difference": 1.1102230246251565e-16
+    },
+    {
+      "table": "P3",
+      "dataset": "RAC",
+      "method": "SA_source_sample_scaled",
+      "difference": 1.1102230246251565e-16
+    },
+    {
+      "table": "P3",
+      "dataset": "RAC",
+      "method": "SA_source_sample_unscaled",
+      "difference": 1.1102230246251565e-16
+    },
+    {
+      "table": "P3",
+      "dataset": "RAC",
+      "method": "original_LGBM_record_weighted_group_CVplus",
+      "difference": 1.1102230246251565e-16
+    }
+  ],
+  "passed": true,
+  "scope": "P2 prediction files and complete P3 interval cells; no production imports."
+}

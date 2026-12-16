@@ -1,0 +1,22 @@
+{
+  "utc": "2026-10-20T17:16:24.610621+00:00",
+  "synthetic_cases": 360,
+  "stats": {
+    "calls": 840,
+    "solvers": {
+      "quadprog": 796,
+      "OSQP": 29,
+      "active_set": 15
+    },
+    "max_primal": 4.461764291363579e-12,
+    "max_dual": 1.2278433825230195e-10,
+    "max_stationarity": 1.2278433825230195e-10,
+    "max_complementarity": 1.1036846103065322e-10,
+    "jitter": 1e-10
+  },
+  "benchmark_queries": 40,
+  "benchmark_seconds": 0.10937879999983124,
+  "conservative_serial_hours": 0.8791321049986436,
+  "note": "12 configurations on all queries; final folds normally need only selected/control.",
+  "decision": "Keep 20 repeats. No repeat-count amendment."
+}

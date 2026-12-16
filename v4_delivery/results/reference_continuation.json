@@ -1,0 +1,1980 @@
+{
+  "verified_frontiers": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          8,
+          24
+        ]
+      ],
+      "date-time": "2026-08-24T11:26:04Z",
+      "timestamp": 1787570764263,
+      "version": "build-2736575974"
+    },
+    "reference-count": 68,
+    "publisher": "Frontiers Media SA",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              8,
+              24
+            ]
+          ],
+          "date-time": "2026-08-24T00:00:00Z",
+          "timestamp": 1787529600000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "frontiersin.org"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "Front. Mater."
+    ],
+    "abstract": "<jats:p>Accurate prediction of concrete compressive strength is essential for mixture design, quality control, and the broader use of supplementary cementitious materials in low-carbon construction. Fly ash concrete is particularly challenging to model because its strength development is affected by nonlinear interactions among binder composition, water\u2013binder relationships, admixture dosage, and material characteristics. To address this problem, this study proposes a Dominant Learner with Adaptive Mixing (DLAM) framework for data-driven strength prediction. DLAM uses inner cross-validation to identify the most reliable learner from a pool of machine learning models and introduces a validation-controlled Ridge calibration step to exploit complementary information among candidate predictions. The calibration branch is adopted only when it improves the inner-validation root mean squared error (RMSE), thereby reducing the risk of unnecessary model combination and performance degradation. The framework is evaluated using a leakage-free repeated outer/inner validation protocol on a fly ash concrete dataset and is further examined on an independent public concrete strength dataset. DLAM is compared with individual learners, adaptive model-averaging baselines, and Stacking. The results show that DLAM achieves the lowest mean RMSE among the focused comparators on both datasets, with a clear improvement on the external dataset and a more modest gain on the fly ash dataset. These findings demonstrate that validation-controlled calibration provides a transparent and robust way to enhance machine-learning-based concrete strength prediction, especially when different learners capture complementary aspects of the mixture\u2013strength relationship.</jats:p>",
+    "DOI": "10.3389/fmats.2026.1883946",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2026,
+          8,
+          24
+        ]
+      ],
+      "date-time": "2026-08-24T11:05:26Z",
+      "timestamp": 1787569526000
+    },
+    "update-policy": "https://doi.org/10.3389/crossmark-policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "title": [
+      "Dominant-learner adaptive mixing for concrete compressive strength prediction"
+    ],
+    "prefix": "10.3389",
+    "volume": "13",
+    "author": [
+      {
+        "given": "Jinjin",
+        "family": "Wang",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Renmin University of China",
+            "place": [
+              "Beijing, China"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Zhihao",
+        "family": "Zhao",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "School of Statistics and Data Science, Capital University of Economics and Business",
+            "place": [
+              "Beijing, China"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Mingjie",
+        "family": "Han",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Beijing Building Construction Research Institute Co., Ltd.",
+            "place": [
+              "Beijing, China"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "1965",
+    "published-online": {
+      "date-parts": [
+        [
+          2026,
+          8,
+          24
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "B1",
+        "volume-title": "Design of Concrete Mixtures",
+        "author": "Abrams",
+        "year": "1919"
+      },
+      {
+        "key": "B2",
+        "doi-asserted-by": "publisher",
+        "first-page": "254",
+        "DOI": "10.1080/01621459.2013.838168",
+        "article-title": "A model-averaging approach for high-dimensional regression",
+        "volume": "109",
+        "author": "Ando",
+        "year": "2014",
+        "journal-title": "J. Am. Stat. Assoc."
+      },
+      {
+        "key": "B3",
+        "doi-asserted-by": "publisher",
+        "first-page": "1675",
+        "DOI": "10.5194/essd-11-1675-2019",
+        "article-title": "Global co2 emissions from cement production, 1928\u20132018",
+        "volume": "11",
+        "author": "Andrew",
+        "year": "2019",
+        "journal-title": "Earth Syst. Sci. Data"
+      },
+      {
+        "key": "B4",
+        "doi-asserted-by": "publisher",
+        "first-page": "106449",
+        "DOI": "10.1016/j.cemconres.2021.106449",
+        "article-title": "Predicting concrete compressive strength using hybrid ensembling of surrogate machine learning models",
+        "volume": "145",
+        "author": "Asteris",
+        "year": "2021",
+        "journal-title": "Cem. Concr. Res."
+      },
+      {
+        "key": "B5",
+        "doi-asserted-by": "publisher",
+        "first-page": "11",
+        "DOI": "10.1023/A:1006559212014",
+        "article-title": "Locally weighted learning",
+        "volume": "11",
+        "author": "Atkeson",
+        "year": "1997",
+        "journal-title": "Artif. Intell. Rev."
+      },
+      {
+        "key": "B6",
+        "doi-asserted-by": "publisher",
+        "first-page": "451",
+        "DOI": "10.1057/jors.1969.103",
+        "article-title": "The combination of forecasts",
+        "volume": "20",
+        "author": "Bates",
+        "year": "1969",
+        "journal-title": "J. Operational Res. Soc."
+      },
+      {
+        "key": "B7",
+        "doi-asserted-by": "publisher",
+        "first-page": "49",
+        "DOI": "10.1007/BF00117832",
+        "article-title": "Stacked regressions",
+        "volume": "24",
+        "author": "Breiman",
+        "year": "1996",
+        "journal-title": "Mach. Learn."
+      },
+      {
+        "key": "B8",
+        "doi-asserted-by": "publisher",
+        "first-page": "5",
+        "DOI": "10.1023/A:1010933404324",
+        "article-title": "Random forests",
+        "volume": "45",
+        "author": "Breiman",
+        "year": "2001",
+        "journal-title": "Mach. Learn."
+      },
+      {
+        "key": "B9",
+        "doi-asserted-by": "publisher",
+        "first-page": "1115",
+        "DOI": "10.1080/01621459.2024.2398164",
+        "article-title": "Improving tensor regression by optimal model averaging",
+        "volume": "120",
+        "author": "Bu",
+        "year": "2025",
+        "journal-title": "J. Am. Stat. Assoc."
+      },
+      {
+        "key": "B10",
+        "doi-asserted-by": "publisher",
+        "first-page": "1649",
+        "DOI": "10.1080/10618600.2023.2174127",
+        "article-title": "Multifold cross-validation model averaging for generalized additive partial linear models",
+        "volume": "32",
+        "author": "Chen",
+        "year": "2023",
+        "journal-title": "J. Comput. Graph. Statistics"
+      },
+      {
+        "key": "B11",
+        "doi-asserted-by": "publisher",
+        "first-page": "559",
+        "DOI": "10.1016/0169-2070(89)90012-5",
+        "article-title": "Combining forecasts: a review and annotated bibliography",
+        "volume": "5",
+        "author": "Clemen",
+        "year": "1989",
+        "journal-title": "Int. J. Forecast."
+      },
+      {
+        "key": "B12",
+        "doi-asserted-by": "publisher",
+        "first-page": "21",
+        "DOI": "10.1109/TIT.1967.1053964",
+        "article-title": "Nearest neighbor pattern classification",
+        "volume": "13",
+        "author": "Cover",
+        "year": "1967",
+        "journal-title": "IEEE Trans. Inf. Theory"
+      },
+      {
+        "key": "B13",
+        "doi-asserted-by": "publisher",
+        "first-page": "195",
+        "DOI": "10.1016/j.inffus.2017.09.010",
+        "article-title": "Dynamic classifier selection: recent advances and perspectives",
+        "volume": "41",
+        "author": "Cruz",
+        "year": "2018",
+        "journal-title": "Inf. Fusion"
+      },
+      {
+        "key": "B14",
+        "doi-asserted-by": "publisher",
+        "first-page": "1",
+        "DOI": "10.1145/3459665",
+        "article-title": "k-nearest neighbour classifiers-a tutorial",
+        "volume": "54",
+        "author": "Cunningham",
+        "year": "2021",
+        "journal-title": "ACM Comput. Surv."
+      },
+      {
+        "key": "B15",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1201/9781482272055",
+        "volume-title": "Concrete Mixture Proportioning: A Scientific Approach",
+        "author": "De Larrard",
+        "year": "1999"
+      },
+      {
+        "key": "B16",
+        "doi-asserted-by": "publisher",
+        "first-page": "100347",
+        "DOI": "10.1016/j.rinma.2022.100347",
+        "article-title": "Compressive strength analysis of fly ash-based geopolymer concrete using machine learning approaches",
+        "volume": "16",
+        "author": "Emarah",
+        "year": "2022",
+        "journal-title": "Results Mater."
+      },
+      {
+        "key": "B17",
+        "doi-asserted-by": "publisher",
+        "first-page": "1327",
+        "DOI": "10.1007/s10967-025-10418-2",
+        "article-title": "Using artificial neural networks and non-destructive tests to predict the compressive strength of geopolymer concrete",
+        "volume": "335",
+        "author": "Emarah",
+        "year": "2026",
+        "journal-title": "J. Radioanalytical Nucl. Chem."
+      },
+      {
+        "key": "B18",
+        "doi-asserted-by": "publisher",
+        "first-page": "517",
+        "DOI": "10.1080/07350015.2017.1383263",
+        "article-title": "Model averaging for prediction with fragmentary data",
+        "volume": "37",
+        "author": "Fang",
+        "year": "2019",
+        "journal-title": "J. Bus. and Econ. Statistics"
+      },
+      {
+        "key": "B19",
+        "volume-title": "Sur La Compacit\u00e9 Des Mortiers Hydrauliques",
+        "author": "Feret",
+        "year": "1892"
+      },
+      {
+        "key": "B20",
+        "doi-asserted-by": "publisher",
+        "first-page": "1189",
+        "DOI": "10.1214/aos/1013203451",
+        "article-title": "Greedy function approximation: a gradient boosting machine",
+        "volume": "29",
+        "author": "Friedman",
+        "year": "2001",
+        "journal-title": "Ann. Statistics"
+      },
+      {
+        "key": "B21",
+        "doi-asserted-by": "publisher",
+        "first-page": "412",
+        "DOI": "10.1007/s11424-023-1172-6",
+        "article-title": "Least squares model averaging for two non-nested linear models",
+        "volume": "36",
+        "author": "Gao",
+        "year": "2023",
+        "journal-title": "J. Syst. Sci. Complex."
+      },
+      {
+        "key": "B22",
+        "doi-asserted-by": "publisher",
+        "first-page": "3",
+        "DOI": "10.1007/s10994-006-6226-1",
+        "article-title": "Extremely randomized trees",
+        "volume": "63",
+        "author": "Geurts",
+        "year": "2006",
+        "journal-title": "Mach. Learn."
+      },
+      {
+        "key": "B23",
+        "doi-asserted-by": "publisher",
+        "first-page": "113",
+        "DOI": "10.1186/s40537-024-00973-y",
+        "article-title": "Enhancing k-nearest neighbor algorithm: a comprehensive review and performance analysis of modifications",
+        "volume": "11",
+        "author": "Halder",
+        "year": "2024",
+        "journal-title": "J. Big Data"
+      },
+      {
+        "key": "B24",
+        "doi-asserted-by": "publisher",
+        "first-page": "1175",
+        "DOI": "10.1111/j.1468-0262.2007.00785.x",
+        "article-title": "Least squares model averaging",
+        "volume": "75",
+        "author": "Hansen",
+        "year": "2007",
+        "journal-title": "Econometrica"
+      },
+      {
+        "key": "B25",
+        "doi-asserted-by": "publisher",
+        "first-page": "38",
+        "DOI": "10.1016/j.jeconom.2011.06.019",
+        "article-title": "Jackknife model averaging",
+        "volume": "167",
+        "author": "Hansen",
+        "year": "2012",
+        "journal-title": "J. Econ."
+      },
+      {
+        "key": "B26",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1007/978-0-387-84858-7",
+        "volume-title": "The Elements of Statistical Learning: Data Mining, Inference, and Prediction",
+        "author": "Hastie",
+        "year": "2009"
+      },
+      {
+        "key": "B27",
+        "volume-title": "Climate Change 2022: Mitigation of Climate Change",
+        "year": "2022"
+      },
+      {
+        "key": "B28",
+        "volume-title": "Cement",
+        "year": "2025"
+      },
+      {
+        "key": "B29",
+        "doi-asserted-by": "publisher",
+        "first-page": "690",
+        "DOI": "10.3390/buildings12050690",
+        "article-title": "Compressive strength prediction of fly ash concrete using machine learning techniques",
+        "volume": "12",
+        "author": "Jiang",
+        "year": "2022",
+        "journal-title": "Buildings"
+      },
+      {
+        "key": "B30",
+        "doi-asserted-by": "publisher",
+        "first-page": "4889",
+        "DOI": "10.1007/s13369-023-08283-w",
+        "article-title": "Prediction of compressive strength of fly ash-based geopolymer concrete using supervised machine learning methods",
+        "volume": "49",
+        "author": "Khan",
+        "year": "2024",
+        "journal-title": "Arabian J. Sci. Eng."
+      },
+      {
+        "key": "B31",
+        "doi-asserted-by": "publisher",
+        "first-page": "1341",
+        "DOI": "10.1109/TNN.2011.2162110",
+        "article-title": "Comprehensive review of neural network-based prediction intervals and new advances",
+        "volume": "22",
+        "author": "Khosravi",
+        "year": "2011",
+        "journal-title": "IEEE Trans. Neural Netw."
+      },
+      {
+        "key": "B32",
+        "doi-asserted-by": "publisher",
+        "first-page": "1429",
+        "DOI": "10.1007/s42107-024-01256-w",
+        "article-title": "Support vector machine-based prediction model for the compressive strength for concrete reinforced with waste plastic and fly ash",
+        "volume": "26",
+        "author": "Kumar",
+        "year": "2025",
+        "journal-title": "Asian J. Civ. Eng."
+      },
+      {
+        "key": "B33",
+        "doi-asserted-by": "publisher",
+        "first-page": "1",
+        "DOI": "10.1080/01621459.2025.2576188",
+        "article-title": "Factor-adjusted model averaging",
+        "author": "Li",
+        "year": "2026",
+        "journal-title": "J. Am. Stat. Assoc."
+      },
+      {
+        "key": "B34",
+        "doi-asserted-by": "publisher",
+        "first-page": "1053",
+        "DOI": "10.1198/jasa.2011.tm09478",
+        "article-title": "Optimal weight choice for frequentist model average estimators",
+        "volume": "106",
+        "author": "Liang",
+        "year": "2011",
+        "journal-title": "J. Am. Stat. Assoc."
+      },
+      {
+        "key": "B35",
+        "doi-asserted-by": "publisher",
+        "first-page": "105994",
+        "DOI": "10.1016/j.jeconom.2025.105994",
+        "article-title": "Model averaging prediction for possibly nonstationary autoregressions",
+        "volume": "249",
+        "author": "Lin",
+        "year": "2025",
+        "journal-title": "J. Econ."
+      },
+      {
+        "key": "B36",
+        "doi-asserted-by": "publisher",
+        "first-page": "3251",
+        "DOI": "10.1080/02664763.2022.2107187",
+        "article-title": "Estimation for volunteer web survey samples using a model-averaging approach",
+        "volume": "50",
+        "author": "Liu",
+        "year": "2023",
+        "journal-title": "J. Appl. Statistics"
+      },
+      {
+        "key": "B37",
+        "doi-asserted-by": "publisher",
+        "first-page": "128",
+        "DOI": "10.3390/mca30060128",
+        "article-title": "Comparative performance analysis of machine learning models for compressive strength prediction in concrete mix design",
+        "volume": "30",
+        "author": "Liu",
+        "year": "2025",
+        "journal-title": "Math. Comput. Appl."
+      },
+      {
+        "key": "B38",
+        "first-page": "61",
+        "article-title": "Reducing the environmental impact of concrete",
+        "volume": "23",
+        "author": "Mehta",
+        "year": "2001",
+        "journal-title": "ACI Concr. Int."
+      },
+      {
+        "key": "B39",
+        "volume-title": "Specification for Mix Proportion Design of Ordinary Concrete (JGJ 55-2011)",
+        "year": "2011"
+      },
+      {
+        "key": "B40",
+        "doi-asserted-by": "publisher",
+        "first-page": "012018",
+        "DOI": "10.1088/1742-6596/1625/1/012018",
+        "article-title": "Prediction of concrete compressive strength using artificial intelligence methods",
+        "volume": "1625",
+        "author": "Muliauwan",
+        "year": "2020",
+        "journal-title": "J. Phys. Conf. Ser."
+      },
+      {
+        "key": "B41",
+        "doi-asserted-by": "publisher",
+        "first-page": "26",
+        "DOI": "10.1186/s40069-026-00896-3",
+        "article-title": "Evaluation of foamed concrete properties containing engineered pozzolans and compressive strength prediction through artificial neural networks",
+        "volume": "20",
+        "author": "Mydin",
+        "year": "2026",
+        "journal-title": "Int. J. Concr. Struct. Mater."
+      },
+      {
+        "key": "B42",
+        "doi-asserted-by": "publisher",
+        "first-page": "30820",
+        "DOI": "10.1038/s41598-025-16678-y",
+        "article-title": "Optimization and predictive performance of fly ash-based sustainable concrete using integrated multitask deep learning framework with interpretable machine learning techniques",
+        "volume": "15",
+        "author": "Nandurkar",
+        "year": "2025",
+        "journal-title": "Sci. Rep."
+      },
+      {
+        "key": "B43",
+        "volume-title": "Properties of Concrete",
+        "author": "Neville",
+        "year": "2011"
+      },
+      {
+        "key": "B44",
+        "doi-asserted-by": "publisher",
+        "first-page": "119757",
+        "DOI": "10.1016/j.conbuildmat.2020.119757",
+        "article-title": "Predicting the compressive strength of concrete from its compositions and age using the extreme gradient boosting method",
+        "volume": "260",
+        "author": "Nguyen-Sy",
+        "year": "2020",
+        "journal-title": "Constr. Build. Mater."
+      },
+      {
+        "key": "B45",
+        "doi-asserted-by": "publisher",
+        "first-page": "12845",
+        "DOI": "10.1038/s41598-026-43052-3",
+        "article-title": "Integrated experimental, machine learning, and life-cycle assessment of fly ash\u2013silica fume based self-compacting geopolymer concrete",
+        "volume": "16",
+        "author": "Padavala",
+        "year": "2026",
+        "journal-title": "Sci. Rep."
+      },
+      {
+        "key": "B46",
+        "doi-asserted-by": "publisher",
+        "first-page": "100661",
+        "DOI": "10.1016/j.clet.2023.100661",
+        "article-title": "Compressive strength of concrete material using machine learning techniques",
+        "volume": "15",
+        "author": "Paudel",
+        "year": "2023",
+        "journal-title": "Clean. Eng. Technol."
+      },
+      {
+        "key": "B47",
+        "doi-asserted-by": "publisher",
+        "first-page": "246",
+        "DOI": "10.1016/j.jeconom.2020.12.003",
+        "article-title": "On improvability of model selection by model averaging",
+        "volume": "229",
+        "author": "Peng",
+        "year": "2022",
+        "journal-title": "J. Econ."
+      },
+      {
+        "key": "B48",
+        "article-title": "Catboost: unbiased boosting with categorical features",
+        "volume-title": "Advances in Neural Information Processing Systems",
+        "author": "Prokhorenkova",
+        "year": "2018"
+      },
+      {
+        "key": "B49",
+        "doi-asserted-by": "publisher",
+        "first-page": "44785",
+        "DOI": "10.1038/s41598-025-29088-x",
+        "article-title": "Machine learning based optimization of fly ash content for improving geopolymer concrete compressive strength",
+        "volume": "15",
+        "author": "Sichani",
+        "year": "2025",
+        "journal-title": "Sci. Rep."
+      },
+      {
+        "key": "B50",
+        "doi-asserted-by": "publisher",
+        "first-page": "335",
+        "DOI": "10.1016/j.proeng.2014.12.192",
+        "article-title": "Utilization of industrial by-products in concrete",
+        "volume": "95",
+        "author": "Siddique",
+        "year": "2014",
+        "journal-title": "Procedia Eng."
+      },
+      {
+        "key": "B51",
+        "doi-asserted-by": "publisher",
+        "first-page": "199",
+        "DOI": "10.1023/B:STCO.0000035301.49549.88",
+        "article-title": "A tutorial on support vector regression",
+        "volume": "14",
+        "author": "Smola",
+        "year": "2004",
+        "journal-title": "Statistics Comput."
+      },
+      {
+        "key": "B52",
+        "doi-asserted-by": "publisher",
+        "first-page": "405",
+        "DOI": "10.1002/for.928",
+        "article-title": "Combination forecasts of output growth in a seven-country data set",
+        "volume": "23",
+        "author": "Stock",
+        "year": "2004",
+        "journal-title": "J. Forecast."
+      },
+      {
+        "key": "B53",
+        "doi-asserted-by": "crossref",
+        "first-page": "135",
+        "DOI": "10.1016/S1574-0706(05)01004-9",
+        "article-title": "Forecast combinations",
+        "volume-title": "Handbook of Economic Forecasting",
+        "author": "Timmermann",
+        "year": "2006"
+      },
+      {
+        "key": "B54",
+        "volume-title": "Concrete Compressive Strength",
+        "year": "2007"
+      },
+      {
+        "key": "B55",
+        "doi-asserted-by": "publisher",
+        "first-page": "134365",
+        "DOI": "10.1016/j.conbuildmat.2023.134365",
+        "article-title": "Strength-based life cycle co2 of fly ash concrete: variation with common mix parameters",
+        "volume": "411",
+        "author": "Wang",
+        "year": "2024",
+        "journal-title": "Constr. Build. Mater."
+      },
+      {
+        "key": "B56",
+        "doi-asserted-by": "publisher",
+        "first-page": "241",
+        "DOI": "10.1016/S0893-6080(05)80023-1",
+        "article-title": "Stacked generalization",
+        "volume": "5",
+        "author": "Wolpert",
+        "year": "1992",
+        "journal-title": "Neural Netw."
+      },
+      {
+        "key": "B57",
+        "doi-asserted-by": "publisher",
+        "first-page": "75",
+        "DOI": "10.1214/aos/1016120365",
+        "article-title": "Mixing strategies for density estimation",
+        "volume": "28",
+        "author": "Yang",
+        "year": "2000",
+        "journal-title": "Ann. Statistics"
+      },
+      {
+        "key": "B58",
+        "doi-asserted-by": "publisher",
+        "first-page": "574",
+        "DOI": "10.1198/016214501753168262",
+        "article-title": "Adaptive regression by mixing",
+        "volume": "96",
+        "author": "Yang",
+        "year": "2001",
+        "journal-title": "J. Am. Stat. Assoc."
+      },
+      {
+        "key": "B59",
+        "doi-asserted-by": "publisher",
+        "first-page": "112",
+        "DOI": "10.1016/j.advengsoft.2017.09.004",
+        "article-title": "Predicting compressive strength of lightweight foamed concrete using extreme learning machine model",
+        "volume": "115",
+        "author": "Yaseen",
+        "year": "2018",
+        "journal-title": "Adv. Eng. Softw."
+      },
+      {
+        "key": "B60",
+        "doi-asserted-by": "publisher",
+        "first-page": "1797",
+        "DOI": "10.1016/S0008-8846(98)00165-3",
+        "article-title": "Modeling of strength of high-performance concrete using artificial neural networks",
+        "volume": "28",
+        "author": "Yeh",
+        "year": "1998",
+        "journal-title": "Cem. Concr. Res."
+      },
+      {
+        "key": "B61",
+        "doi-asserted-by": "publisher",
+        "first-page": "1202",
+        "DOI": "10.1198/016214505000000088",
+        "article-title": "Combining linear regression models: when and how?",
+        "volume": "100",
+        "author": "Yuan",
+        "year": "2005",
+        "journal-title": "J. Am. Stat. Assoc."
+      },
+      {
+        "key": "B62",
+        "doi-asserted-by": "publisher",
+        "first-page": "1775",
+        "DOI": "10.1080/01621459.2015.1115762",
+        "article-title": "Optimal model averaging estimation for generalized linear models and generalized linear mixed-effects models",
+        "volume": "111",
+        "author": "Zhang",
+        "year": "2016",
+        "journal-title": "J. Am. Stat. Assoc."
+      },
+      {
+        "key": "B63",
+        "doi-asserted-by": "publisher",
+        "first-page": "972",
+        "DOI": "10.1080/01621459.2019.1604363",
+        "article-title": "Parsimonious model averaging with a diverging number of parameters",
+        "volume": "115",
+        "author": "Zhang",
+        "year": "2020",
+        "journal-title": "J. Am. Stat. Assoc."
+      },
+      {
+        "key": "B64",
+        "doi-asserted-by": "publisher",
+        "first-page": "e03416",
+        "DOI": "10.1016/j.cscm.2024.e03416",
+        "article-title": "Prediction of concrete compressive strength using support vector machine regression and non-destructive testing",
+        "volume": "21",
+        "author": "Zhang",
+        "year": "2024",
+        "journal-title": "Case Stud. Constr. Mater."
+      },
+      {
+        "key": "B65",
+        "doi-asserted-by": "publisher",
+        "first-page": "1100",
+        "DOI": "10.1080/07474938.2020.1770995",
+        "article-title": "Model averaging in a multiplicative heteroscedastic model",
+        "volume": "39",
+        "author": "Zhao",
+        "year": "2020",
+        "journal-title": "Econ. Rev."
+      },
+      {
+        "key": "B66",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1201/9781003587774",
+        "volume-title": "Ensemble Methods: Foundations and Algorithms",
+        "author": "Zhou",
+        "year": "2025"
+      },
+      {
+        "key": "B67",
+        "doi-asserted-by": "publisher",
+        "first-page": "882",
+        "DOI": "10.1080/01621459.2018.1456936",
+        "article-title": "A mallows-type model averaging estimator for the varying-coefficient partially linear model",
+        "volume": "114",
+        "author": "Zhu",
+        "year": "2019",
+        "journal-title": "J. Am. Stat. Assoc."
+      },
+      {
+        "key": "B68",
+        "doi-asserted-by": "publisher",
+        "first-page": "117",
+        "DOI": "10.1007/s11222-023-10284-6",
+        "article-title": "Model averaging for support vector classifier by cross-validation",
+        "volume": "33",
+        "author": "Zou",
+        "year": "2023",
+        "journal-title": "Statistics Comput."
+      }
+    ],
+    "container-title": [
+      "Frontiers in Materials"
+    ],
+    "original-title": [],
+    "link": [
+      {
+        "URL": "https://www.frontiersin.org/articles/10.3389/fmats.2026.1883946/full",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2026,
+          8,
+          24
+        ]
+      ],
+      "date-time": "2026-08-24T11:05:29Z",
+      "timestamp": 1787569529000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://www.frontiersin.org/articles/10.3389/fmats.2026.1883946/full"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          8,
+          24
+        ]
+      ]
+    },
+    "references-count": 68,
+    "alternative-id": [
+      "10.3389/fmats.2026.1883946"
+    ],
+    "URL": "https://doi.org/10.3389/fmats.2026.1883946",
+    "relation": {},
+    "ISSN": [
+      "2296-8016"
+    ],
+    "issn-type": [
+      {
+        "value": "2296-8016",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          8,
+          24
+        ]
+      ]
+    },
+    "article-number": "1883946"
+  },
+  "study_disjoint_query": "Study-Disjoint Machine Learning for Concrete Compressive Strength",
+  "candidates": [
+    {
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            24
+          ]
+        ],
+        "date-time": "2026-09-24T06:03:09Z",
+        "timestamp": 1790229789580,
+        "version": "4.1.0"
+      },
+      "reference-count": 0,
+      "publisher": "Genesis Global Publication",
+      "issue": "9",
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "short-container-title": [
+        "Int. J. Res. Publ. Rev."
+      ],
+      "abstract": "<jats:p>This study developed and evaluated machine-learning models for predicting 28-day cylinder compressive strength of concrete using a literature-derived dataset of 1,456 mixtures collected from 136 source studies. Eight recorded mixture quantities were used as the original inputs. Source-study identity and cross-study duplicate relationships were incorporated into the validation design to prevent linked observations from appearing on both sides of a train-test split. Seven prediction approaches were assessed using repeated nested grouped cross-validation, with model selection and hyperparameter tuning performed only within the training partitions. ExtraTrees gave the lowest mean outer-fold error among the evaluated model families, with an MAE of 9.758 MPa, RMSE of 12.884 MPa, and study-macro-MAE of 10.392 MPa. Conventional random validation produced substantially more optimistic performance than study-disjoint validation; for ExtraTrees, R\u00b2 decreased from 0.844 to 0.471 and MAE increased from 4.783 to 9.807 MPa. Applicability-domain assessment showed higher errors for observations classified outside the represented training domain. Permutation importance identified the water-to-binder ratio as the strongest model-specific predictor. Group-aware prediction intervals achieved approximately 91% empirical coverage for a nominal 90% level. The results show that study-disjoint validation provides a more rigorous estimate of model transferability across literature-derived concrete datasets than conventional random splitting.</jats:p>",
+      "DOI": "10.55248/gengpi.07.0926.2923",
+      "type": "journal-article",
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            24
+          ]
+        ],
+        "date-time": "2026-09-24T05:29:52Z",
+        "timestamp": 1790227792000
+      },
+      "page": "2679-2687",
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "Study-Disjoint Machine Learning for Concrete Compressive Strength"
+      ],
+      "prefix": "10.55248",
+      "volume": "7",
+      "author": [
+        {
+          "given": "Muhammad Safi",
+          "family": "Ullah",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Laiba",
+          "family": "Qamar",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "34006",
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            20
+          ]
+        ]
+      },
+      "container-title": [
+        "International Journal of Research Publication and Reviews"
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            24
+          ]
+        ],
+        "date-time": "2026-09-24T05:29:56Z",
+        "timestamp": 1790227796000
+      },
+      "score": 50.757538,
+      "resource": {
+        "primary": {
+          "URL": "https://ijrpr.com/uploads/V7ISSUE9/IJRPR70337.pdf"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            20
+          ]
+        ]
+      },
+      "references-count": 0,
+      "journal-issue": {
+        "issue": "9",
+        "published-online": {
+          "date-parts": [
+            [
+              2026,
+              9
+            ]
+          ]
+        }
+      },
+      "URL": "https://doi.org/10.55248/gengpi.07.0926.2923",
+      "ISSN": [
+        "2582-7421"
+      ],
+      "issn-type": [
+        {
+          "value": "2582-7421",
+          "type": "electronic"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            20
+          ]
+        ]
+      }
+    },
+    {
+      "indexed": {
+        "date-parts": [
+          [
+            2025,
+            6,
+            19
+          ]
+        ],
+        "date-time": "2025-06-19T13:06:56Z",
+        "timestamp": 1750338416278,
+        "version": "3.40.3"
+      },
+      "publisher-location": "Singapore",
+      "reference-count": 8,
+      "publisher": "Springer Singapore",
+      "isbn-type": [
+        {
+          "type": "print",
+          "value": "9789811905711"
+        },
+        {
+          "type": "electronic",
+          "value": "9789811905728"
+        }
+      ],
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2022-01-01T00:00:00Z",
+            "timestamp": 1640995200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springer.com/tdm"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2022-01-01T00:00:00Z",
+            "timestamp": 1640995200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springer.com/tdm"
+        }
+      ],
+      "content-domain": {
+        "domain": [
+          "link.springer.com"
+        ],
+        "crossmark-restriction": false
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2022
+          ]
+        ]
+      },
+      "DOI": "10.1007/978-981-19-0572-8_57",
+      "type": "book-chapter",
+      "created": {
+        "date-parts": [
+          [
+            2022,
+            3,
+            7
+          ]
+        ],
+        "date-time": "2022-03-07T13:03:36Z",
+        "timestamp": 1646658216000
+      },
+      "page": "450-457",
+      "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+      "source": "Crossref",
+      "is-referenced-by-count": 2,
+      "title": [
+        "Predicting Concrete Compressive Strength Using Machine Learning"
+      ],
+      "prefix": "10.1007",
+      "author": [
+        {
+          "given": "Polina",
+          "family": "Ladygina",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Alexander",
+          "family": "Samochadin",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Nikita",
+          "family": "Voinov",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Pavel",
+          "family": "Drobintsev",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Ilya",
+          "family": "Fedorov",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "member": "297",
+      "published-online": {
+        "date-parts": [
+          [
+            2022,
+            3,
+            8
+          ]
+        ]
+      },
+      "reference": [
+        {
+          "key": "57_CR1",
+          "unstructured": "Koval, S.B., Molodtsov, M.V.: Methods for calculating and predicting the concrete strength. Bulletin SUSU Series Construct. Eng. Architect. 16(233), 25\u201329 (2011)"
+        },
+        {
+          "key": "57_CR2",
+          "doi-asserted-by": "publisher",
+          "first-page": "1797",
+          "DOI": "10.1016/S0008-8846(98)00165-3",
+          "volume": "28",
+          "author": "I-C Yeh",
+          "year": "1998",
+          "unstructured": "Yeh, I.-C.: Modeling of strength of high performance concrete using artificial neural networks. Cem. Concr. Res. 28, 1797\u20131808 (1998)",
+          "journal-title": "Cem. Concr. Res."
+        },
+        {
+          "key": "57_CR3",
+          "doi-asserted-by": "publisher",
+          "first-page": "849",
+          "DOI": "10.1016/S0141-0296(03)00004-X",
+          "volume": "25",
+          "author": "SC Lee",
+          "year": "2003",
+          "unstructured": "Lee, S.C.: Prediction of concrete strength using artificial neural networks. Eng. Struct. 25, 849\u2013857 (2003)",
+          "journal-title": "Eng. Struct."
+        },
+        {
+          "issue": "3",
+          "key": "57_CR4",
+          "doi-asserted-by": "publisher",
+          "first-page": "462",
+          "DOI": "10.1061/(ASCE)0899-1561(2006)18:3(462)",
+          "volume": "18",
+          "author": "R Gupta",
+          "year": "2006",
+          "unstructured": "Gupta, R., Kewalramani, M., Goel, A.: Prediction of concrete strength using neural-expert system. J. Mater. Civ. Eng. 18(3), 462\u2013466 (2006)",
+          "journal-title": "J. Mater. Civ. Eng."
+        },
+        {
+          "key": "57_CR5",
+          "doi-asserted-by": "publisher",
+          "first-page": "320",
+          "DOI": "10.1016/j.conbuildmat.2018.05.201",
+          "volume": "180",
+          "author": "D-K Bui",
+          "year": "2018",
+          "unstructured": "Bui, D.-K., Nguyen, T., Chou, J.-S., Nguyen-Xuan, H., Ngo, T.D.: A modified firefly algorithm-artificial neural network expert system for predicting compressive and tensile strength of high-performance concrete. Constr. Build. Mater. 180, 320\u2013333 (2018)",
+          "journal-title": "Constr. Build. Mater."
+        },
+        {
+          "key": "57_CR6",
+          "doi-asserted-by": "publisher",
+          "first-page": "562",
+          "DOI": "10.1016/j.conbuildmat.2018.04.169",
+          "volume": "175",
+          "author": "F Deng",
+          "year": "2018",
+          "unstructured": "Deng, F., He, Y., Zhou, S., Yu, Y., Cheng, H., Wu, X.: Compressive strength prediction of recycled concrete based on deep learning. Constr. Build. Mater. 175, 562\u2013569 (2018)",
+          "journal-title": "Constr. Build. Mater."
+        },
+        {
+          "key": "57_CR7",
+          "doi-asserted-by": "publisher",
+          "first-page": "1256",
+          "DOI": "10.3390/ma12081256",
+          "volume": "12",
+          "author": "P Zi\u00f3\u0142kowski",
+          "year": "2019",
+          "unstructured": "Zi\u00f3\u0142kowski, P., Niedostatkiewicz, M.: Machine learning techniques in concrete mix design. Materials 12, 1256 (2019)",
+          "journal-title": "Materials"
+        },
+        {
+          "key": "57_CR8",
+          "unstructured": "Concrete Compressive Strength Data Set. https://archive.ics.uci.edu/ml/datasets/Concrete+Compressive+Strength"
+        }
+      ],
+      "container-title": [
+        "Lecture Notes in Electrical Engineering",
+        "Advanced Manufacturing and Automation XI"
+      ],
+      "language": "en",
+      "link": [
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1007/978-981-19-0572-8_57",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2022,
+            3,
+            7
+          ]
+        ],
+        "date-time": "2022-03-07T13:10:57Z",
+        "timestamp": 1646658657000
+      },
+      "score": 36.183525,
+      "resource": {
+        "primary": {
+          "URL": "https://link.springer.com/10.1007/978-981-19-0572-8_57"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2022
+          ]
+        ]
+      },
+      "ISBN": [
+        "9789811905711",
+        "9789811905728"
+      ],
+      "references-count": 8,
+      "URL": "https://doi.org/10.1007/978-981-19-0572-8_57",
+      "ISSN": [
+        "1876-1100",
+        "1876-1119"
+      ],
+      "issn-type": [
+        {
+          "type": "print",
+          "value": "1876-1100"
+        },
+        {
+          "type": "electronic",
+          "value": "1876-1119"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2022
+          ]
+        ]
+      },
+      "assertion": [
+        {
+          "value": "8 March 2022",
+          "order": 1,
+          "name": "first_online",
+          "label": "First Online",
+          "group": {
+            "name": "ChapterHistory",
+            "label": "Chapter History"
+          }
+        },
+        {
+          "value": "IWAMA",
+          "order": 1,
+          "name": "conference_acronym",
+          "label": "Conference Acronym",
+          "group": {
+            "name": "ConferenceInfo",
+            "label": "Conference Information"
+          }
+        },
+        {
+          "value": "International Workshop of Advanced Manufacturing and Automation",
+          "order": 2,
+          "name": "conference_name",
+          "label": "Conference Name",
+          "group": {
+            "name": "ConferenceInfo",
+            "label": "Conference Information"
+          }
+        },
+        {
+          "value": "Zhengzhou",
+          "order": 3,
+          "name": "conference_city",
+          "label": "Conference City",
+          "group": {
+            "name": "ConferenceInfo",
+            "label": "Conference Information"
+          }
+        },
+        {
+          "value": "China",
+          "order": 4,
+          "name": "conference_country",
+          "label": "Conference Country",
+          "group": {
+            "name": "ConferenceInfo",
+            "label": "Conference Information"
+          }
+        },
+        {
+          "value": "2021",
+          "order": 5,
+          "name": "conference_year",
+          "label": "Conference Year",
+          "group": {
+            "name": "ConferenceInfo",
+            "label": "Conference Information"
+          }
+        },
+        {
+          "value": "11 October 2021",
+          "order": 7,
+          "name": "conference_start_date",
+          "label": "Conference Start Date",
+          "group": {
+            "name": "ConferenceInfo",
+            "label": "Conference Information"
+          }
+        },
+        {
+          "value": "12 October 2021",
+          "order": 8,
+          "name": "conference_end_date",
+          "label": "Conference End Date",
+          "group": {
+            "name": "ConferenceInfo",
+            "label": "Conference Information"
+          }
+        },
+        {
+          "value": "11",
+          "order": 9,
+          "name": "conference_number",
+          "label": "Conference Number",
+          "group": {
+            "name": "ConferenceInfo",
+            "label": "Conference Information"
+          }
+        },
+        {
+          "value": "iwama2021",
+          "order": 10,
+          "name": "conference_id",
+          "label": "Conference ID",
+          "group": {
+            "name": "ConferenceInfo",
+            "label": "Conference Information"
+          }
+        }
+      ]
+    },
+    {
+      "institution": [
+        {
+          "name": "Research Square"
+        }
+      ],
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            2,
+            12
+          ]
+        ],
+        "date-time": "2026-02-12T18:09:13Z",
+        "timestamp": 1770919753185,
+        "version": "3.50.1"
+      },
+      "posted": {
+        "date-parts": [
+          [
+            2022,
+            6,
+            14
+          ]
+        ]
+      },
+      "group-title": "In Review",
+      "reference-count": 0,
+      "publisher": "Research Square Platform LLC",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                6,
+                14
+              ]
+            ],
+            "date-time": "2022-06-14T00:00:00Z",
+            "timestamp": 1655164800000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "accepted": {
+        "date-parts": [
+          [
+            2022,
+            5,
+            17
+          ]
+        ]
+      },
+      "abstract": "<title>Abstract</title>\n        <p>The most widely utilized construction material is concrete. Concrete's physical qualities differ depending on the kind<bold>. </bold>In this paper, we predicted the compressive strength of four types of lightweight aggregate geopolymer concretes (LWAGC), namely, lightweigh expanded clay Leca, recycled foam masonry aggregate RFA, Porcelanite aggregate PA and recycled brick aggregate RBA. For predictions, we used seven models, specifically, Artificial Neural Network (ANN), Convolutional Neural Network (CNN), Long Short Term Memory (LSTM), Decision Tree (DT), Random Forest (RF), Support Vector Regressor (SVR) and Linear Regression (LR). For evaluation, we employed six metrics, Root Mean Square Error (RMSE), Mean Squared Logarithmic Error (MSLE), Mean Square Error (MSE), Mean Absolute Error (MAE), Root Mean Squared Logarithmic Error (RMSLE) and Coefficient of Determination R\u00b2. The results of predictions demonstrate that RF offers high accuracy for Leca type (MSE= 2,6697; RMSE= 1,6339; MSLE= 0,0072; RMSLE= 0,0851; MAE= 1,3434; R\u00b2=0,8687), Porcelanite type (MSE= 2,9650; RMSE= 1,7219; MSLE= 0,0065; RMSLE= 0,0805; MAE= 1,5693; R\u00b2=0,8437) and RFA type (MSE= 1,7028; RMSE= 1,3049; MSLE= 0,0059; RMSLE= 0,0768; MAE= 1,1300; R\u00b2=0,8099) because the predictions are closer to the real values, and DT offers better predictions than other models for RBA type (MSE= 3,3069; RMSE= 1,8185; MSLE= 0,0066; RMSLE= 0,0812; MAE= 1,5610; R\u00b2=0,8764). \u0130n order to test the models in predicting new value we gave them a 675\u00b0 as new temperature and we found that that LR is more accurate than other models in predicting the CS of Leca, RBA and Porcelanite types. However, CNN outperformed other models in predicting RFA type.</p>",
+      "DOI": "10.21203/rs.3.rs-1665395/v1",
+      "type": "posted-content",
+      "created": {
+        "date-parts": [
+          [
+            2022,
+            6,
+            14
+          ]
+        ],
+        "date-time": "2022-06-14T17:58:14Z",
+        "timestamp": 1655229494000
+      },
+      "source": "Crossref",
+      "is-referenced-by-count": 4,
+      "title": [
+        "Concrete Compressive Strength Prediction Using Machine Learning Algorithms"
+      ],
+      "prefix": "10.21203",
+      "author": [
+        {
+          "given": "Firas Abed.",
+          "family": "Turkey",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Universiti Tenaga Nasional"
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Salmia Bt.",
+          "family": "Beddu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Universiti Tenaga Nasional"
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Ali Najah",
+          "family": "Ahmed",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Universiti Tenaga Nasional"
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Suhair",
+          "family": "Al-Hubboubi",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Building Research Directorate"
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "member": "8761",
+      "link": [
+        {
+          "URL": "https://www.researchsquare.com/article/rs-1665395/v1",
+          "content-type": "text/html",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://www.researchsquare.com/article/rs-1665395/v1.html",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2022,
+            7,
+            21
+          ]
+        ],
+        "date-time": "2022-07-21T07:14:26Z",
+        "timestamp": 1658387666000
+      },
+      "score": 34.855183,
+      "resource": {
+        "primary": {
+          "URL": "https://www.researchsquare.com/article/rs-1665395/v1"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2022,
+            6,
+            14
+          ]
+        ]
+      },
+      "references-count": 0,
+      "URL": "https://doi.org/10.21203/rs.3.rs-1665395/v1",
+      "published": {
+        "date-parts": [
+          [
+            2022,
+            6,
+            14
+          ]
+        ]
+      },
+      "subtype": "preprint"
+    },
+    {
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            5,
+            21
+          ]
+        ],
+        "date-time": "2026-05-21T12:06:15Z",
+        "timestamp": 1779365175637,
+        "version": "3.53.0"
+      },
+      "posted": {
+        "date-parts": [
+          [
+            2024,
+            4,
+            5
+          ]
+        ]
+      },
+      "group-title": "Computer Science and Mathematics",
+      "reference-count": 0,
+      "publisher": "MDPI AG",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                4,
+                5
+              ]
+            ],
+            "date-time": "2024-04-05T00:00:00Z",
+            "timestamp": 1712275200000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "accepted": {
+        "date-parts": [
+          [
+            2024,
+            4,
+            5
+          ]
+        ]
+      },
+      "abstract": "<jats:p>This study explores the prediction of concrete compressive strength using machine learning models, aiming to overcome the time-consuming and complex nature of conventional methods. Four models&amp;mdash;Artificial Neural Network, Multiple Linear Regression, Support Vector Machine, and Regression Tree&amp;mdash;are employed and compared for performance. Evaluation metrics such as Mean Absolute Deviation, Root Mean Square Error, Coefficient of Correlation, and Mean Absolute Percentage Error are used. After preprocessing 1030 samples, the dataset is split into 70% for training and 30% for testing. The ANN model, further divided into training, validation (15%), and testing (15%), outperforms others in accuracy and efficiency. This outcome streamlines compressive strength determination in the construction industry, saving time and simplifying the process.</jats:p>",
+      "DOI": "10.20944/preprints202404.0427.v1",
+      "type": "posted-content",
+      "created": {
+        "date-parts": [
+          [
+            2024,
+            4,
+            10
+          ]
+        ],
+        "date-time": "2024-04-10T09:22:36Z",
+        "timestamp": 1712740956000
+      },
+      "source": "Crossref",
+      "is-referenced-by-count": 3,
+      "title": [
+        "Estimation of Concrete Compressive Strength Using Machine Learning"
+      ],
+      "prefix": "10.20944",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0002-9007-3347",
+          "authenticated-orcid": false,
+          "given": "Yao Ming",
+          "family": "Hong",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-7139-4658",
+          "authenticated-orcid": false,
+          "given": "Amit Kumar",
+          "family": "Sah",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "1968",
+      "deposited": {
+        "date-parts": [
+          [
+            2024,
+            5,
+            7
+          ]
+        ],
+        "date-time": "2024-05-07T08:50:25Z",
+        "timestamp": 1715071825000
+      },
+      "score": 34.793648,
+      "resource": {
+        "primary": {
+          "URL": "https://www.preprints.org/manuscript/202404.0427/v1"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2024,
+            4,
+            5
+          ]
+        ]
+      },
+      "references-count": 0,
+      "URL": "https://doi.org/10.20944/preprints202404.0427.v1",
+      "relation": {
+        "is-preprint-of": [
+          {
+            "id-type": "doi",
+            "id": "10.3390/ma17092075",
+            "asserted-by": "subject"
+          }
+        ]
+      },
+      "published": {
+        "date-parts": [
+          [
+            2024,
+            4,
+            5
+          ]
+        ]
+      },
+      "subtype": "preprint"
+    },
+    {
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            3,
+            30
+          ]
+        ],
+        "date-time": "2026-03-30T17:02:30Z",
+        "timestamp": 1774890150396,
+        "version": "3.50.1"
+      },
+      "reference-count": 0,
+      "publisher": "Softaliza Tecnologias LTDA",
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "short-container-title": [
+        "CILAMCE-2025"
+      ],
+      "abstract": "<jats:p>Due to its strength and durability, concrete is one of the primary building materials. These properties are crucial for the safety of concrete-based constructions. Although the final concrete strength can only be known after 28 days of production, building companies often employ concrete in the construction process before this period. Consequently, they use concrete strength that is much larger or smaller than safe and necessary. If the companies can predict the strength of the concrete before 28 days, the construction process can be faster, safer, and cost-effective. Thus, one of the main challenges of the construction industry is making the construction process faster without jeopardizing structural safety. A promising approach to this challenge is to predict concrete compressive strength using the concrete industry data. The main goal of this study is to support construction companies in defining the construction process schedule. For this, it investigates using Machine Learning to predict concrete strength before 28 days. For the Machine Learning experiments, the authors collected a dataset with 236,407 examples and 69 attributes, obtained from four Brazilian concrete industries. These industries do not share standards for data collection. Data curation reduced the dataset to 23 attributes and 56,508 examples. The predictive features were collected from many diverse sources. More than just giving a number for the 28-day-old concrete compressive strength, this study uses random forest quantile regression (RFQR) to produce 95 % prediction intervals. By using Random Forest, it is possible to explain how an induced model makes inferences. According to the experimental results, the predictions for the central value (quantile = 0.500) presented a high predictive performance, even when using a small number of the collected features.</jats:p>",
+      "DOI": "10.55592/cilamce2025.v5i.14004",
+      "type": "journal-article",
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            3,
+            30
+          ]
+        ],
+        "date-time": "2026-03-30T16:05:36Z",
+        "timestamp": 1774886736000
+      },
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "Estimation of concrete compressive strength using machine learning"
+      ],
+      "prefix": "10.55592",
+      "volume": "5",
+      "author": [
+        {
+          "family": "Dimas Ribeiro",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "family": "Pedro Cesar Rodrigues Alves Abr\u00e3o",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "family": "Carlos Jose Massucato",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "family": "Vanderley Moacyr John",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "family": "Andr\u00e9 Carlos Ponce de Leon Ferreira de Carvalho",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "member": "34433",
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            3,
+            18
+          ]
+        ]
+      },
+      "container-title": [
+        "Ibero-Latin American Congress on Computational Methods in Engineering (CILAMCE)"
+      ],
+      "link": [
+        {
+          "URL": "https://publicacoes.softaliza.com.br/cilamce-2025/article/download/14004/9489",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2026,
+            3,
+            30
+          ]
+        ],
+        "date-time": "2026-03-30T16:05:57Z",
+        "timestamp": 1774886757000
+      },
+      "score": 34.75278,
+      "resource": {
+        "primary": {
+          "URL": "https://publicacoes.softaliza.com.br/cilamce-2025/article/view/14004"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            3,
+            18
+          ]
+        ]
+      },
+      "references-count": 0,
+      "URL": "https://doi.org/10.55592/cilamce2025.v5i.14004",
+      "ISSN": [
+        "2675-6269",
+        "2675-6269"
+      ],
+      "issn-type": [
+        {
+          "value": "2675-6269",
+          "type": "electronic"
+        },
+        {
+          "value": "2675-6269",
+          "type": "print"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            3,
+            18
+          ]
+        ]
+      }
+    }
+  ]
+}

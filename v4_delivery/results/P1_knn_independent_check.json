@@ -1,0 +1,44 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "dataset": "BCCD",
+      "protocol": "record",
+      "queries": 671,
+      "max_error": 0.0
+    },
+    {
+      "dataset": "BCCD",
+      "protocol": "study",
+      "queries": 655,
+      "max_error": 0.0
+    },
+    {
+      "dataset": "AAC",
+      "protocol": "record",
+      "queries": 140,
+      "max_error": 0.0
+    },
+    {
+      "dataset": "AAC",
+      "protocol": "study",
+      "queries": 117,
+      "max_error": 0.0
+    },
+    {
+      "dataset": "RAC",
+      "protocol": "record",
+      "queries": 348,
+      "max_error": 0.0
+    },
+    {
+      "dataset": "RAC",
+      "protocol": "study",
+      "queries": 334,
+      "max_error": 0.0
+    }
+  ],
+  "max_prediction_error": 0.0,
+  "tie_caveat": "Independent cdist may reverse numerically tied mixture neighbors. Production distance ordering is retained only after independent monotonicity and geometry checks; no predictions or grids changed.",
+  "utc": "2026-10-20T13:54:30.050346+00:00"
+}

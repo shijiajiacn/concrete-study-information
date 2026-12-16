@@ -1,0 +1,72 @@
+{
+  "utc": "2026-10-20T17:16:24.610621+00:00",
+  "legacy_files": [
+    {
+      "file": "BCCD_record_QP_r01_f1.npz",
+      "sha256": "d71ec0d9c33d6c1a72b013ef9e86d8d33e74dfc519bfa14a6c7cf173dd0496eb"
+    },
+    {
+      "file": "BCCD_study_QP_r00_f0.npz",
+      "sha256": "e5f5e38af78fa5154f991d04bd6d8e60cfbb106adca185dbcb4ccc4477d22b6e"
+    },
+    {
+      "file": "BCCD_study_QP_r00_f1.npz",
+      "sha256": "150da5ac86208c7ac4bb086fa7ed7250143e5acf8330d9650e959238a172fc28"
+    },
+    {
+      "file": "BCCD_study_QP_r00_f2.npz",
+      "sha256": "1ffb268b62b68d08437582f3fb336ff5e4872a5b965ed7bb9bf003db7cb4f925"
+    },
+    {
+      "file": "BCCD_study_QP_r00_f3.npz",
+      "sha256": "7fcb9616ee288445db7b38148d60a9c8aab17efe0cdb1cb0b26f3fe0f787769d"
+    },
+    {
+      "file": "BCCD_study_QP_r00_f4.npz",
+      "sha256": "1a49415bf1ff58b24d7d1b0b6aa1b06fa62059cf5de5fb6b08b5bd358f3eb461"
+    },
+    {
+      "file": "BCCD_study_QP_r01_f0.npz",
+      "sha256": "9e2800a75ff1785e2ec44900c218d4d75338f2bc25e5fecc43e59cdf37ea1499"
+    },
+    {
+      "file": "BCCD_study_QP_r01_f1.npz",
+      "sha256": "2fb5125f6543ab358b55d638870c1b627d154790292eece296f87d5ce653e764"
+    },
+    {
+      "file": "BCCD_study_QP_r01_f2.npz",
+      "sha256": "cec93b445b8852ade41b8ede47c7b1d80cf0ea6b1b9f39c81620701c0adf7df2"
+    },
+    {
+      "file": "BCCD_study_QP_r01_f3.npz",
+      "sha256": "f5b23a80a1632ff5feef7cde664678ad1c9bd20bf8734e0a13a9704b017fd6f5"
+    },
+    {
+      "file": "BCCD_study_QP_r01_f4.npz",
+      "sha256": "a93fc66b8d610f88b947b1b04d89c4c88250c9dee442ea48dc275619a5252f62"
+    },
+    {
+      "file": "BCCD_study_QP_r02_f0.npz",
+      "sha256": "45739e9f20021f86d4ca54aac4c6ca0354fe213a2a947fc59f265c54a1a472a7"
+    },
+    {
+      "file": "BCCD_study_QP_r02_f1.npz",
+      "sha256": "1c1e017ba21a509150278749a6796a4a57ca329cf6f2132d9e76c2f97f7b7b75"
+    },
+    {
+      "file": "BCCD_study_QP_r02_f2.npz",
+      "sha256": "9026d8852ffb8d20a58282c60706e828149a222c9fe0d69e8b81df024d1c239e"
+    },
+    {
+      "file": "BCCD_study_QP_r02_f3.npz",
+      "sha256": "6e7ea5db6fef16101b4024093ebb902ee453a92129fc3e29571b51513a930df2"
+    },
+    {
+      "file": "BCCD_study_QP_r02_f4.npz",
+      "sha256": "f110046153d751457f95e26a6c5e9bff775bd6226367bebd64267a371d63e4df"
+    }
+  ],
+  "decision": "Preserve originals in archive; recompute all legacy QP cells.",
+  "reason": "Legacy files contain neither weights nor KKT certificates. The requested cached-weight equivalence cannot be established. No legacy QP cache is retained as validated.",
+  "protocol_hash": "4364050b4f8979161b0491bcbd3e856a9f8f1dd67a9e31f246288ccab463da32"
+}

@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+# prediction caches are distributed as a release asset (prediction_caches.zip)
+v5_delivery/results/cells/
+v6_delivery/results/cells/
+v6_delivery/results/variance/
+v7_delivery/results/matched/
+prediction_caches.zip
+.DS_Store
+desktop.ini
+*.tmp

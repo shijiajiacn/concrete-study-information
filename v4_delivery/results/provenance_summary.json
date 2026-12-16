@@ -1,0 +1,20 @@
+[
+  {
+    "dataset": "AAC",
+    "sources": 52,
+    "unresolved_sources": 21,
+    "unresolved_record_fraction": 0.3342857142857143,
+    "operational_30percent": false,
+    "overlap_BCCD": 0,
+    "status": "exploratory; unresolved provenance"
+  },
+  {
+    "dataset": "RAC",
+    "sources": 116,
+    "unresolved_sources": 42,
+    "unresolved_record_fraction": 0.4925115207373272,
+    "operational_30percent": false,
+    "overlap_BCCD": 0,
+    "status": "exploratory; unresolved provenance"
+  }
+]

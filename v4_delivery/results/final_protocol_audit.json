@@ -1,0 +1,10 @@
+{
+  "sha256": "4364050b4f8979161b0491bcbd3e856a9f8f1dd67a9e31f246288ccab463da32",
+  "lock_matches": true,
+  "cells_checked": 3400,
+  "bad_cells": [],
+  "frozen_UTC": "2026-10-20T13:40:42.982012+00:00",
+  "earliest_current_cell_UTC": "2026-10-20T13:43:59.730461+00:00",
+  "precedes_current_cells": true,
+  "limitation": "Local timestamp and cached-file audit, not an external timestamp authority or proof against tampering; initial source outcomes and archived intermediate runs remain disclosed."
+}

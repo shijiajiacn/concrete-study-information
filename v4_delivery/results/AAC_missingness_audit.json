@@ -1,0 +1,27 @@
+{
+  "utc": "2026-10-20T13:38:22.510953+00:00",
+  "raw_rows": 1630,
+  "retained_rows": 700,
+  "studies": 52,
+  "missing": {
+    "OPC (kg/m3)": 657,
+    "FA (kg/m3)": 171,
+    "GGBFS (kg/m3)": 300,
+    "SF (kg/m3)": 693,
+    "MK (kg/m3)": 689,
+    "Other SCM (kg/m3)": 625,
+    "Coarse aggregate (kg/m3)": 25,
+    "Fine aggregate (kg in 1m3 mix)": 25,
+    "Total Na2SiO3 (kg in 1m3 of mix)": 0,
+    "Total NaOH (kg in 1m3 mix)": 0,
+    "Additional water (kg in 1m3 mix)": 0,
+    "Superplasticizer (kg in 1m3 mix)": 0,
+    "Total water (in solutions + additional) (kg in 1m3 mix)": 0,
+    "Initial curing time (day) ": 332,
+    "Initial curing temp (C)": 0,
+    "Final curing temp (C)": 36
+  },
+  "all_precursors_missing": 0,
+  "source_sha256": "73a1470d86a5a52d9c3c8fbded013829f36168b8f2cf6970d5f6db9ad39123c1",
+  "caution": "Zero encoding follows the requested harmonization assumption, not a universal inference that every unreported mass was absent."
+}

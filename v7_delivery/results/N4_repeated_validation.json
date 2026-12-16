@@ -1,0 +1,74 @@
+[
+  {
+    "family": "HGB",
+    "protocol": "record",
+    "study_equal_MSE": 99.61917735829594,
+    "record_weighted_MSE": 70.12331227534067,
+    "study_MSE_CI": [
+      81.612505306247,
+      121.16340835045614
+    ],
+    "studies": 218,
+    "repeats": 20
+  },
+  {
+    "family": "HGB",
+    "protocol": "study",
+    "study_equal_MSE": 217.30923601281776,
+    "record_weighted_MSE": 215.736514652132,
+    "study_MSE_CI": [
+      181.5231986944393,
+      255.60946064891502
+    ],
+    "studies": 218,
+    "repeats": 20
+  },
+  {
+    "family": "RF",
+    "protocol": "record",
+    "study_equal_MSE": 114.21732157061201,
+    "record_weighted_MSE": 81.80925483571923,
+    "study_MSE_CI": [
+      90.99245222160455,
+      139.0892184169919
+    ],
+    "studies": 218,
+    "repeats": 20
+  },
+  {
+    "family": "RF",
+    "protocol": "study",
+    "study_equal_MSE": 231.45797245950342,
+    "record_weighted_MSE": 234.4850726044116,
+    "study_MSE_CI": [
+      196.40764961305408,
+      270.2583189051078
+    ],
+    "studies": 218,
+    "repeats": 20
+  },
+  {
+    "family": "kNN",
+    "protocol": "record",
+    "study_equal_MSE": 227.90847368653226,
+    "record_weighted_MSE": 237.06463165949515,
+    "study_MSE_CI": [
+      192.99487196716572,
+      264.3561115949861
+    ],
+    "studies": 218,
+    "repeats": 20
+  },
+  {
+    "family": "kNN",
+    "protocol": "study",
+    "study_equal_MSE": 287.2295417052987,
+    "record_weighted_MSE": 314.3982816531535,
+    "study_MSE_CI": [
+      242.3797532020387,
+      338.5577088831304
+    ],
+    "studies": 218,
+    "repeats": 20
+  }
+]

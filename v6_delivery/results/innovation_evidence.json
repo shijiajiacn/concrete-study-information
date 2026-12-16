@@ -1,0 +1,178 @@
+{
+  "scope": "Post-result interpretation audit; existing endpoints unchanged; no new empirical hypothesis tests.",
+  "utc": "2026-10-23T01:36:21.173551+00:00",
+  "k3_comparisons": [
+    {
+      "dataset": "AACclean",
+      "family": "HGB",
+      "studies": 16,
+      "base_MSE": 292.38632614902644,
+      "BLUP_MSE": 180.4075769593465,
+      "unshrunk_MSE": 190.1842916690737,
+      "cv_MSE": 182.7172168678676,
+      "ridge_MSE": 167.08507007231802,
+      "gain": 0.3829821683679061,
+      "CI_low": -0.0128174897625215,
+      "CI_high": 0.6603071826394751
+    },
+    {
+      "dataset": "AACclean",
+      "family": "RF",
+      "studies": 16,
+      "base_MSE": 309.32297239301613,
+      "BLUP_MSE": 182.39664959693465,
+      "unshrunk_MSE": 190.50839605418375,
+      "cv_MSE": 187.4790089384365,
+      "ridge_MSE": 167.88003402761657,
+      "gain": 0.4103359081743623,
+      "CI_low": -0.0093844377221689,
+      "CI_high": 0.6783577975050632
+    },
+    {
+      "dataset": "BCCD",
+      "family": "HGB",
+      "studies": 161,
+      "base_MSE": 192.96324538854972,
+      "BLUP_MSE": 84.92567374008814,
+      "unshrunk_MSE": 87.9105323784919,
+      "cv_MSE": 87.10769527012347,
+      "ridge_MSE": 84.52847360119327,
+      "gain": 0.5598867879264662,
+      "CI_low": 0.4736872444930853,
+      "CI_high": 0.6351388736696846
+    },
+    {
+      "dataset": "BCCD",
+      "family": "RF",
+      "studies": 161,
+      "base_MSE": 213.9254556304461,
+      "BLUP_MSE": 93.2934951623863,
+      "unshrunk_MSE": 96.68570108418406,
+      "cv_MSE": 95.53735074518885,
+      "ridge_MSE": 93.46955115515632,
+      "gain": 0.5638971767644623,
+      "CI_low": 0.473444785951245,
+      "CI_high": 0.6400273491710885
+    },
+    {
+      "dataset": "RACclean",
+      "family": "HGB",
+      "studies": 46,
+      "base_MSE": 70.13610701761577,
+      "BLUP_MSE": 36.05753941150226,
+      "unshrunk_MSE": 38.010465641652665,
+      "cv_MSE": 36.082697732643176,
+      "ridge_MSE": 35.71991569895756,
+      "gain": 0.4858919186597303,
+      "CI_low": 0.2689052723513234,
+      "CI_high": 0.6114801315960098
+    },
+    {
+      "dataset": "RACclean",
+      "family": "RF",
+      "studies": 46,
+      "base_MSE": 73.81665127451251,
+      "BLUP_MSE": 38.826477725439375,
+      "unshrunk_MSE": 41.90398561139504,
+      "cv_MSE": 38.56642195366842,
+      "ridge_MSE": 38.577646605793696,
+      "gain": 0.4740146422918886,
+      "CI_low": 0.2462637057145798,
+      "CI_high": 0.6183270055467479
+    },
+    {
+      "dataset": "SCM",
+      "family": "HGB",
+      "studies": 66,
+      "base_MSE": 159.22553386965373,
+      "BLUP_MSE": 65.16287211670578,
+      "unshrunk_MSE": 67.12558354067025,
+      "cv_MSE": 67.37749268692373,
+      "ridge_MSE": 60.73461452017492,
+      "gain": 0.590751115521146,
+      "CI_low": 0.4753180616367379,
+      "CI_high": 0.6748352157902139
+    },
+    {
+      "dataset": "SCM",
+      "family": "RF",
+      "studies": 66,
+      "base_MSE": 184.5071031936469,
+      "BLUP_MSE": 76.7284205303938,
+      "unshrunk_MSE": 79.27656809090601,
+      "cv_MSE": 78.96676789350273,
+      "ridge_MSE": 72.17923570193238,
+      "gain": 0.5841438123394928,
+      "CI_low": 0.4582676085125565,
+      "CI_high": 0.6805678147204204
+    }
+  ],
+  "H7": {
+    "combinations": 16,
+    "median_relative_error": 0.058974124766849045,
+    "maximum_relative_error": 0.0928174072401879,
+    "interpretation": "Aggregate risk prediction; not physical variance identification or individual-study accuracy."
+  },
+  "BCCD_k3_arithmetic": {
+    "total_gain": 108.03757164846158,
+    "unshrunk_gain": 105.05271301005783,
+    "additional_BLUP_gain": 2.9848586384037503,
+    "interpretation": "Arithmetic contrasts on matched records, not a causal variance decomposition."
+  },
+  "interval_support": {
+    "BCCD": {
+      "unavailable_outer_cells": 0,
+      "finite_study_draw_rows": 63461,
+      "total_study_draw_rows": 63461,
+      "min_eligible_calibration_studies": 21,
+      "max_eligible_calibration_studies": 40
+    },
+    "AACclean": {
+      "unavailable_outer_cells": 90,
+      "finite_study_draw_rows": 0,
+      "total_study_draw_rows": 300,
+      "min_eligible_calibration_studies": 8,
+      "max_eligible_calibration_studies": 11
+    },
+    "RACclean": {
+      "unavailable_outer_cells": 0,
+      "finite_study_draw_rows": 0,
+      "total_study_draw_rows": 17005,
+      "min_eligible_calibration_studies": 5,
+      "max_eligible_calibration_studies": 17
+    },
+    "SCM": {
+      "unavailable_outer_cells": 0,
+      "finite_study_draw_rows": 0,
+      "total_study_draw_rows": 26400,
+      "min_eligible_calibration_studies": 7,
+      "max_eligible_calibration_studies": 18
+    }
+  },
+  "important_corrections": [
+    "C3 scale is constant across calibration and target studies within fold/k: s*Q(abs(error)/s)=Q(abs(error)); scale normalization itself cannot explain interval shrinkage.",
+    "At95% coverage, finite augmented-order-statistic intervals in this protocol require at least19 eligible calibration study scores. This is a property of this construction, not an impossibility theorem for every interval procedure.",
+    "RACclean/SCM failures reflect the frozen reservation-plus-eligibility pipeline; do not claim the full corpora lack19 eligible studies.",
+    "AACclean has only16 primary eligible studies;90 of100 C3 outer cells also lack10 proper-training studies after reservation.",
+    "H11 strict monotonicity fails at m1 to m2 (small difference); strata have different populations, so no causal allocation or universal equivalence is established.",
+    "C4 lacks the full training-fraction by local-k factorial; cannot claim three records replace a specific count of literature studies.",
+    "k counts sampled records, not necessarily distinct mixtures or independent physical specimens. Source IDs are publications, not validated laboratory IDs.",
+    "k5/k10 eligible groups and evaluation rows differ; do not interpret cross-k loss differences as a fixed-cohort causal dose curve.",
+    "Leaf sparsity is plausible for RF but contradicted as a universal GBM explanation; stage-average GBM concentration is not a final response-weight risk decomposition."
+  ],
+  "recommended_contribution": "Controlled evidence for the value of target-study labels, training-only prediction of aggregate calibration risk, and separate requirements for point accuracy and study-level interval validity; classical methods and bounded novelty.",
+  "not_claimed": [
+    "new BLUP algorithm",
+    "new universal noise floor",
+    "first concrete few-shot calibration with intervals",
+    "variance identification",
+    "causal decomposition of random-split optimism",
+    "automatic equivalence of publications and laboratories"
+  ],
+  "future_frozen_diagnostics": [
+    "training-only global intercept correction and mismatched-study calibration controls",
+    "fixed evaluation mixtures across k",
+    "training fraction by local k factorial",
+    "eligible-study-first calibration allocation, retaining original H8 failure"
+  ]
+}

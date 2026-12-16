@@ -1,0 +1,33 @@
+{
+  "utc": "2026-10-22T15:51:19.961977+00:00",
+  "checked": 16924,
+  "changed": [],
+  "passed": true,
+  "prereg_hash": "ea2374bb3313cf4dcfffdc79da250aff79b03be69f1666843ebff553f44f9424",
+  "admissions": [
+    {
+      "file": "DATA_ADMISSION_AACclean.md",
+      "passed": true
+    },
+    {
+      "file": "DATA_ADMISSION_FRC.md",
+      "passed": true
+    },
+    {
+      "file": "DATA_ADMISSION_NFRC.md",
+      "passed": true
+    },
+    {
+      "file": "DATA_ADMISSION_NFRC_RESOLUTION.md",
+      "passed": true
+    },
+    {
+      "file": "DATA_ADMISSION_RACclean.md",
+      "passed": true
+    },
+    {
+      "file": "DATA_ADMISSION_SCM.md",
+      "passed": true
+    }
+  ]
+}

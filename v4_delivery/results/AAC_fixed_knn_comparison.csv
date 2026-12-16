@@ -1,0 +1,3 @@
+protocol,old_rule_RMSE,new_rule_RMSE,comparison
+study,17.46616455315667,15.13877501522922,"same 700 records, fixed 10-NN, same 20 partition seeds; old results supplied v3, new results independently rerun"
+record,10.878479558203965,10.084065901000628,"same 700 records, fixed 10-NN, same 20 partition seeds; old results supplied v3, new results independently rerun"

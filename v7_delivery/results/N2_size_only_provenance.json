@@ -1,0 +1,6 @@
+{
+  "prereg_hash": "4a243b53de010ea24914c6ff04e60b12d5fbb852b2a594cdf9a353405214f9d4",
+  "code_hash": "2ee430dc09d3e0d259ae4914a3a8c25449c30d094f2614b90e41b8036b31751d",
+  "random_prediction_or_membership_files_read": false,
+  "cohort": "All studies with n>=2, averaged equally; composition-aware excludes rows without nonidentical possible mates. Comparison with N1 excluded-mate C has a disclosed cohort mismatch."
+}

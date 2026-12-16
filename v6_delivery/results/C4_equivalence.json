@@ -1,0 +1,18 @@
+[
+  {
+    "dataset": "BCCD",
+    "slope": 3797.0775788301444,
+    "intercept": 177.62370189911468,
+    "local_k3_MSE": 84.92567374008814,
+    "equivalent_studies": null,
+    "result": "beyond observed 100% training-study range"
+  },
+  {
+    "dataset": "SCM",
+    "slope": 1929.0273954180109,
+    "intercept": 140.51922396743134,
+    "local_k3_MSE": 65.16287211670578,
+    "equivalent_studies": null,
+    "result": "beyond observed 100% training-study range"
+  }
+]

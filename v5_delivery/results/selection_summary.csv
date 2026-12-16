@@ -1,0 +1,22 @@
+corpus,family,group_zero_pct,random_zero_pct,group_rank,random_rank
+BCCD,RF,29.0,0.0,4.76,6.97
+BCCD,GBM,15.0,30.0,2.77,1.49
+BCCD,kNN,0.0,100.0,3.18,0.00
+AAC resolved,RF,32.0,22.0,4.62,5.15
+AAC resolved,GBM,16.0,3.0,3.55,4.93
+AAC resolved,kNN,0.0,100.0,3.90,0.00
+RAC resolved,RF,38.0,0.0,4.11,6.75
+RAC resolved,GBM,12.0,14.0,4.15,2.58
+RAC resolved,kNN,1.0,100.0,3.14,0.00
+SCM new,RF,16.0,0.0,5.67,6.96
+SCM new,GBM,11.0,43.0,3.33,1.04
+SCM new,kNN,32.0,100.0,2.04,0.00
+AAC full,RF,20.0,12.0,5.50,6.05
+AAC full,GBM,19.0,1.0,2.95,4.56
+AAC full,kNN,1.0,100.0,3.27,0.00
+RAC full,RF,4.0,0.0,6.69,6.92
+RAC full,GBM,13.0,17.0,3.73,2.01
+RAC full,kNN,4.0,100.0,2.78,0.00
+RAC dedup,RF,9.0,0.0,6.26,6.92
+RAC dedup,GBM,6.0,22.0,4.06,1.85
+RAC dedup,kNN,3.0,100.0,2.75,0.00

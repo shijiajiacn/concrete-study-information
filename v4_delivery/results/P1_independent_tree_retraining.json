@@ -1,0 +1,37 @@
+[
+  {
+    "cell": "BCCD_record_clusterRF_r16_f0.npz",
+    "differences": {
+      "baseline": 0.0,
+      "prediction": 0.0
+    }
+  },
+  {
+    "cell": "BCCD_study_RF_r01_f2.npz",
+    "differences": {
+      "baseline": 0.0,
+      "prediction": 0.0
+    }
+  },
+  {
+    "cell": "BCCD_study_RF_r03_f4.npz",
+    "differences": {
+      "baseline": 0.0,
+      "prediction": 0.0
+    }
+  },
+  {
+    "cell": "BCCD_record_clusterRF_r13_f1.npz",
+    "differences": {
+      "baseline": 0.0,
+      "prediction": 0.0
+    }
+  },
+  {
+    "cell": "BCCD_record_RF_r14_f4.npz",
+    "differences": {
+      "baseline": 0.0,
+      "prediction": 0.0
+    }
+  }
+]

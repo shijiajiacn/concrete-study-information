@@ -1,0 +1,13 @@
+{
+  "original_records": 1736,
+  "duplicate_member_records": 112,
+  "sets": 55,
+  "retained_records": 1679,
+  "cross_source_sets": 47,
+  "conflicting_strength_sets": 23,
+  "rule": "first original row per exact 11-feature set; post-interim sensitivity",
+  "methods": [
+    "kNN",
+    "HGB"
+  ]
+}

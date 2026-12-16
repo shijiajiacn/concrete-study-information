@@ -1,0 +1,27 @@
+{
+  "records": 1736,
+  "groups": 116,
+  "features": [
+    "ρ-RCA (kg/m3)",
+    "CV-RCA (%)",
+    "W-RCA (%)",
+    "Cement (kg/m3)",
+    "FA (kg/m3)",
+    "GGBS (kg/m3)",
+    "Water (kg/m3)",
+    "Sand (kg/m3)",
+    "CA (kg/m3)",
+    "RAR (%)",
+    "SP (kg/m3)"
+  ],
+  "source_sha256": "8a7a82824b35738dfcf872669bae91c3332f501fbd63d8287d083435b0173d15",
+  "merged_source_cells": 1736,
+  "removed_records": 0,
+  "retain_outlier_flags": true,
+  "exact_duplicate_feature_rows": 112,
+  "sources_with_doi": 74,
+  "overlap_BCCD": 0,
+  "overlap_AAC": 0,
+  "independence": "Unresolved citations prevent a blanket independence claim.",
+  "utc": "2026-10-20T13:51:31.060186+00:00"
+}

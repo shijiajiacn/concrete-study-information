@@ -1,0 +1,2 @@
+# store every file byte-for-byte so that the SHA-256 locks of the analysis plans stay valid
+* -text

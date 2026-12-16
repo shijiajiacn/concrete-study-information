@@ -1,0 +1,24 @@
+{
+  "dataset": "SCM",
+  "features": [
+    "scm_ratio",
+    "water_binder",
+    "year",
+    "title_flag",
+    "title_unavailable"
+  ],
+  "studies": 110,
+  "missing_by_feature": {
+    "scm_ratio": 0,
+    "water_binder": 0,
+    "offset": 0,
+    "response_mean": 0,
+    "records": 0,
+    "year": 0,
+    "title_flag": 0,
+    "title_unavailable": 0
+  },
+  "prereg_hash": "4a243b53de010ea24914c6ff04e60b12d5fbb852b2a594cdf9a353405214f9d4",
+  "created": "2026-10-23T03:15:21.552971+00:00",
+  "source_note": "Only corpus-recorded descriptors and frozen bibliographic metadata. Missing features are not imported across corpora."
+}

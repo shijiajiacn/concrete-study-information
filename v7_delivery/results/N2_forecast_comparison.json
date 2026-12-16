@@ -1,0 +1,212 @@
+[
+  {
+    "dataset": "AAC",
+    "variant": "all_mates",
+    "C": 83.7690190416026,
+    "theory": 126.31578294685664,
+    "theory_relative_error": 0.5079057197043675,
+    "size_only_forecast": 126.49435127094962,
+    "size_only_relative_error": 0.5100373947094705,
+    "composition_aware_forecast": 127.27181433829315
+  },
+  {
+    "dataset": "AAC",
+    "variant": "excluded_mates",
+    "C": 85.19394445801423,
+    "theory": 127.03430581162202,
+    "theory_relative_error": 0.49111895944937495,
+    "size_only_forecast": 126.49435127094962,
+    "size_only_relative_error": 0.4847810143746695,
+    "composition_aware_forecast": 127.27181433829315
+  },
+  {
+    "dataset": "AAC",
+    "variant": "strict_common_cohort",
+    "C": 86.8006127851288,
+    "theory": 126.55152170568441,
+    "theory_relative_error": 0.4579565471381783,
+    "size_only_forecast": 126.49435127094962,
+    "size_only_relative_error": 0.4572979062265489,
+    "composition_aware_forecast": 127.27181433829315
+  },
+  {
+    "dataset": "AACclean",
+    "variant": "all_mates",
+    "C": 117.75735436679749,
+    "theory": 164.40829178880375,
+    "theory_relative_error": 0.39616156182224677,
+    "size_only_forecast": 164.91756771647937,
+    "size_only_relative_error": 0.40048635266366883,
+    "composition_aware_forecast": 165.67543350415477
+  },
+  {
+    "dataset": "AACclean",
+    "variant": "excluded_mates",
+    "C": 117.75735436679749,
+    "theory": 165.18733325663374,
+    "theory_relative_error": 0.40277721204654937,
+    "size_only_forecast": 164.91756771647937,
+    "size_only_relative_error": 0.40048635266366883,
+    "composition_aware_forecast": 165.67543350415477
+  },
+  {
+    "dataset": "AACclean",
+    "variant": "strict_common_cohort",
+    "C": 128.2146892640659,
+    "theory": 165.85988168208306,
+    "theory_relative_error": 0.2936106044798394,
+    "size_only_forecast": 164.91756771647937,
+    "size_only_relative_error": 0.28626110364641355,
+    "composition_aware_forecast": 165.67543350415477
+  },
+  {
+    "dataset": "BCCD",
+    "variant": "all_mates",
+    "C": 88.1206389650731,
+    "theory": 87.37774044232106,
+    "theory_relative_error": 0.008430471356959781,
+    "size_only_forecast": 87.4352043249065,
+    "size_only_relative_error": 0.007778366659804625,
+    "composition_aware_forecast": 87.66743737387299
+  },
+  {
+    "dataset": "BCCD",
+    "variant": "excluded_mates",
+    "C": 88.457983682906,
+    "theory": 87.61473136384367,
+    "theory_relative_error": 0.009532800590222854,
+    "size_only_forecast": 87.4352043249065,
+    "size_only_relative_error": 0.011562318237614963,
+    "composition_aware_forecast": 87.66743737387299
+  },
+  {
+    "dataset": "BCCD",
+    "variant": "strict_common_cohort",
+    "C": 91.83500510882314,
+    "theory": 87.74722588012523,
+    "theory_relative_error": 0.044512212133640684,
+    "size_only_forecast": 87.4352043249065,
+    "size_only_relative_error": 0.04790984416784152,
+    "composition_aware_forecast": 87.66743737387299
+  },
+  {
+    "dataset": "RAC",
+    "variant": "all_mates",
+    "C": 22.3057627123022,
+    "theory": 30.802893265705737,
+    "theory_relative_error": 0.380938803258996,
+    "size_only_forecast": 30.855228063392182,
+    "size_only_relative_error": 0.3832850488620473,
+    "composition_aware_forecast": 30.67841518876193
+  },
+  {
+    "dataset": "RAC",
+    "variant": "excluded_mates",
+    "C": 22.82295806015672,
+    "theory": 30.654625575340543,
+    "theory_relative_error": 0.34314866173530734,
+    "size_only_forecast": 30.855228063392182,
+    "size_only_relative_error": 0.35193816603719896,
+    "composition_aware_forecast": 30.67841518876193
+  },
+  {
+    "dataset": "RAC",
+    "variant": "strict_common_cohort",
+    "C": 25.132908320606855,
+    "theory": 30.422742148445824,
+    "theory_relative_error": 0.2104744011460764,
+    "size_only_forecast": 30.855228063392182,
+    "size_only_relative_error": 0.22768235453648275,
+    "composition_aware_forecast": 30.67841518876193
+  },
+  {
+    "dataset": "RACclean",
+    "variant": "all_mates",
+    "C": 16.396078471487282,
+    "theory": 31.522689920557198,
+    "theory_relative_error": 0.9225749605538321,
+    "size_only_forecast": 31.498078972653307,
+    "size_only_relative_error": 0.9210739340768798,
+    "composition_aware_forecast": 31.19585347396264
+  },
+  {
+    "dataset": "RACclean",
+    "variant": "excluded_mates",
+    "C": 17.692218164285503,
+    "theory": 31.241555994907234,
+    "theory_relative_error": 0.7658360135968241,
+    "size_only_forecast": 31.498078972653307,
+    "size_only_relative_error": 0.7803352117959456,
+    "composition_aware_forecast": 31.19585347396264
+  },
+  {
+    "dataset": "RACclean",
+    "variant": "strict_common_cohort",
+    "C": 19.11249475445669,
+    "theory": 31.18860724105524,
+    "theory_relative_error": 0.6318438613976659,
+    "size_only_forecast": 31.498078972653307,
+    "size_only_relative_error": 0.6480359773706946,
+    "composition_aware_forecast": 31.19585347396264
+  },
+  {
+    "dataset": "RACdedup",
+    "variant": "all_mates",
+    "C": 22.21511959217029,
+    "theory": 31.897491608144477,
+    "theory_relative_error": 0.43584604511365027,
+    "size_only_forecast": 31.912146031175705,
+    "size_only_relative_error": 0.4365057049894582,
+    "composition_aware_forecast": 31.76821742365719
+  },
+  {
+    "dataset": "RACdedup",
+    "variant": "excluded_mates",
+    "C": 22.799090689558586,
+    "theory": 31.760363891652972,
+    "theory_relative_error": 0.39305397413057463,
+    "size_only_forecast": 31.912146031175705,
+    "size_only_relative_error": 0.3997113510229016,
+    "composition_aware_forecast": 31.76821742365719
+  },
+  {
+    "dataset": "RACdedup",
+    "variant": "strict_common_cohort",
+    "C": 25.654814118250737,
+    "theory": 31.54248007017089,
+    "theory_relative_error": 0.2294955607466939,
+    "size_only_forecast": 31.912146031175705,
+    "size_only_relative_error": 0.24390478465690874,
+    "composition_aware_forecast": 31.76821742365719
+  },
+  {
+    "dataset": "SCM",
+    "variant": "all_mates",
+    "C": 62.52018110070813,
+    "theory": 67.83652750916613,
+    "theory_relative_error": 0.08503408523232489,
+    "size_only_forecast": 67.71386330582314,
+    "size_only_relative_error": 0.083072091501926,
+    "composition_aware_forecast": 67.55138031023112
+  },
+  {
+    "dataset": "SCM",
+    "variant": "excluded_mates",
+    "C": 63.47290520944608,
+    "theory": 67.67226007016883,
+    "theory_relative_error": 0.06615980231038485,
+    "size_only_forecast": 67.71386330582314,
+    "size_only_relative_error": 0.06681525104897694,
+    "composition_aware_forecast": 67.55138031023112
+  },
+  {
+    "dataset": "SCM",
+    "variant": "strict_common_cohort",
+    "C": 65.62898641517863,
+    "theory": 67.74186394898553,
+    "theory_relative_error": 0.03219427343339604,
+    "size_only_forecast": 67.71386330582314,
+    "size_only_relative_error": 0.03176762288320698,
+    "composition_aware_forecast": 67.55138031023112
+  }
+]

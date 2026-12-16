@@ -1,0 +1,15 @@
+{
+  "columns": [
+    "target",
+    "mode",
+    "meta_model",
+    "source",
+    "observed",
+    "predicted",
+    "naive",
+    "provenance",
+    "geometry",
+    "relative_error",
+    "naive_relative_error"
+  ]
+}

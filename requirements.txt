@@ -1,0 +1,14 @@
+# Python 3.11.9; versions used for the reported results
+numpy==2.4.6
+pandas==3.0.6
+scipy==1.17.1
+scikit-learn==1.9.1
+gpboost==1.8.0
+merf==1.0
+lightgbm==4.7.0
+matplotlib==3.11.2
+threadpoolctl
+# only for the v4 quadratic-programming baseline and for reading raw xlsx sources
+osqp
+quadprog
+openpyxl==3.1.5

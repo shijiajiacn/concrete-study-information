@@ -1,0 +1,25 @@
+{
+  "utc": "2026-10-21T15:31:05.784052+00:00",
+  "prereg_sha": "ea2374bb3313cf4dcfffdc79da250aff79b03be69f1666843ebff553f44f9424",
+  "theorem": {
+    "cases": 100,
+    "max_weight_difference": 2.220446049250313e-16,
+    "min_strict_mismatch_penalty": 3.568287971731197e-07,
+    "passed": true,
+    "seconds": 0.0075413000013213605
+  },
+  "zero_limits": {
+    "RF_max_difference_MPa": 1.0658141036401503e-14,
+    "GBM_max_difference_MPa": 0.0,
+    "passed": true,
+    "seconds": 0.9081604999955744
+  },
+  "GPBoost_synthetic": {
+    "version": "1.7.4",
+    "MSE": 4.286283861035859,
+    "mean_baseline_MSE": 112.9348088622756,
+    "response_minus_fixed_max": 0.0,
+    "passed": true,
+    "seconds": 0.44780890000401996
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "H11": false,
+  "status": {
+    "BCCD_HGB": "complete",
+    "BCCD_RF": "complete",
+    "AACclean_HGB": "complete",
+    "AACclean_RF": "complete",
+    "RACclean_HGB": "complete",
+    "RACclean_RF": "complete",
+    "SCM_HGB": "complete",
+    "SCM_RF": "complete",
+    "AAC_HGB": "complete",
+    "AAC_RF": "complete",
+    "RAC_HGB": "complete",
+    "RAC_RF": "complete",
+    "RACdedup_HGB": "complete",
+    "RACdedup_RF": "complete"
+  },
+  "reference_study_MSE": 192.4107128871408,
+  "interpretation": "Unadjusted association; differences do not identify causal mixture-information benefits."
+}

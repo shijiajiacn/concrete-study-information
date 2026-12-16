@@ -1,0 +1,6 @@
+{
+  "cases": 100,
+  "min_fixed_objective_gain": 0.2915564357653173,
+  "max_simplex_residual": 8.881784197001252e-16,
+  "max_source_total_deviation_at_large_penalty": 6.2966378894802055e-06
+}

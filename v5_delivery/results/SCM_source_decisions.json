@@ -1,0 +1,1240 @@
+[
+  {
+    "doi": "10.1002/suco.202000061",
+    "title": "Prediction of compressive strength and ultrasonic pulse velocity of admixtured concrete using tree model M5P",
+    "author": "Kocamaz",
+    "year": "2020",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1002/suco.202000251",
+    "title": "Influence of nano silica on compressive strength, durability, and microstructure of high‐volume slag and high‐volume slag–fly ash blended concretes",
+    "author": "Hosan",
+    "year": "2020",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1007/978-981-15-5101-7_1",
+    "title": "Studies on the Impact of Ternary Blend for Early Prediction of Compressive Strength Using Accelerated Curing",
+    "author": "Murthi",
+    "year": "2020",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1007/s11356-021-15734-0",
+    "title": "Effect of silica fume and fly ash as cementitious material on hardened properties and embodied carbon of roller compacted concrete",
+    "author": "Kumar",
+    "year": "2021",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1007/s11431-012-5027-y",
+    "title": "Effect of ground granulated blast-furnace slag (GGBFS) and silica fume (SF) on chloride migration through concrete subjected to repeated loading",
+    "author": "Zhang",
+    "year": "2012",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1007/s11709-020-0646-z",
+    "title": "Deep learning model for estimating the mechanical properties of concrete containing silica fume exposed to high temperatures",
+    "author": "Tanyildizi",
+    "year": "2020",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1007/s12008-022-00907-z",
+    "title": "Applying ANN – PSO algorithm to maximize the compressive strength and split tensile strength of blended self curing concrete on the impact of supplementary cementitious materials",
+    "author": "Kumar",
+    "year": "2022",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1007/s12046-017-0667-z",
+    "title": "Strength development characteristics of concrete produced with blended cement using ground granulated blast furnace slag (GGBS) under various curing conditions",
+    "author": "Samad",
+    "year": "2017",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1007/s12205-013-1680-3",
+    "title": "Effect of Fly Ash and Silica Fume on compressive strength, sorptivity and carbonation of SCC",
+    "author": "Turk",
+    "year": "2013",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1007/s12205-016-0258-2",
+    "title": "Investigation of the effect on the physical and mechanical properties of the dosage of additive in self-consolidating concrete",
+    "author": "Esen",
+    "year": "2016",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1007/s12649-020-01045-x",
+    "title": "Examining the Influence of Recycled Concrete Aggregate on the Hardened Properties of Self-compacting Concrete",
+    "author": "Mo",
+    "year": "2020",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1007/s40030-014-0051-5",
+    "title": "Investigations on Fresh and Hardened Properties of Recycled Aggregate Self Compacting Concrete",
+    "author": "Revathi",
+    "year": "2013",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1007/s40069-016-0162-7",
+    "title": "Mechanical Properties of Energy Efficient Concretes Made with Binary, Ternary, and Quaternary Cementitious Blends of Fly Ash, Blast Furnace Slag, and Silica Fume",
+    "author": "Kim",
+    "year": "2016",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1007/s41062-021-00714-7",
+    "title": "Influence of silica fume and ground granulated blast furnace slag on the engineering properties of ultra-high-performance concrete",
+    "author": "Prakash",
+    "year": "2021",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.cemconcomp.2003.09.002",
+    "title": "The development of a new method for the proportioning of high-performance concrete mixtures",
+    "author": "Sobolev",
+    "year": "2004",
+    "overlap": [
+      {
+        "dataset": "BCCD",
+        "source": "",
+        "doi": "10.1016/j.cemconcomp.2003.09.002",
+        "similarity": 1.0,
+        "exact": true
+      }
+    ],
+    "keep": false
+  },
+  {
+    "doi": "10.1016/j.cemconcomp.2007.01.001",
+    "title": "An experimental study on optimum usage of GGBS for the compressive strength of concrete",
+    "author": "Oner",
+    "year": "2007",
+    "overlap": [
+      {
+        "dataset": "BCCD",
+        "source": "",
+        "doi": "10.1016/j.cemconcomp.2007.01.001",
+        "similarity": 1.0,
+        "exact": true
+      }
+    ],
+    "keep": false
+  },
+  {
+    "doi": "10.1016/j.cemconcomp.2007.06.003",
+    "title": "Effects of silica fume addition and water to cement ratio on the properties of high-strength concrete after exposure to high temperatures",
+    "author": "Behnood",
+    "year": "2008",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.cemconcomp.2007.09.003",
+    "title": "Evolution of mechanical properties of concrete containing ground granulated blast furnace slag and effects on the scaling resistance test at 28 days",
+    "author": "Chidiac",
+    "year": "2008",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.cemconcomp.2012.01.007",
+    "title": "Mechanical and durability properties of ternary concretes containing silica fume and low reactivity blast furnace slag",
+    "author": "Bagheri",
+    "year": "2012",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.cemconcomp.2016.02.004",
+    "title": "Creep and drying shrinkage of concrete containing GGBFS",
+    "author": "Shariq",
+    "year": "2016",
+    "overlap": [
+      {
+        "dataset": "BCCD",
+        "source": "",
+        "doi": "10.1016/j.cemconcomp.2016.02.004",
+        "similarity": 1.0,
+        "exact": true
+      }
+    ],
+    "keep": false
+  },
+  {
+    "doi": "10.1016/j.cemconcomp.2019.05.012",
+    "title": "Impact of silica fume, fly ash, and metakaolin on the thickness and strength of the ITZ in concrete",
+    "author": "Nežerka",
+    "year": "2019",
+    "overlap": [
+      {
+        "dataset": "BCCD",
+        "source": "",
+        "doi": "10.1016/j.cemconcomp.2019.05.012",
+        "similarity": 1.0,
+        "exact": true
+      }
+    ],
+    "keep": false
+  },
+  {
+    "doi": "10.1016/j.cemconcomp.2023.105362",
+    "title": "Mechanical and durability properties of structural grade heavy weight concrete with fly ash and slag",
+    "author": "Venkitasamy",
+    "year": "2024",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.cemconres.2004.05.024",
+    "title": "Influence of silica fume on the tensile strength of concrete",
+    "author": "Bhanja",
+    "year": "2005",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.cemconres.2004.05.051",
+    "title": "Efficiency of calcined kaolin and silica fume as cement replacement material for strength performance",
+    "author": "Wong",
+    "year": "2005",
+    "overlap": [
+      {
+        "dataset": "BCCD",
+        "source": "",
+        "doi": "10.1016/j.cemconres.2004.05.051",
+        "similarity": 1.0,
+        "exact": true
+      }
+    ],
+    "keep": false
+  },
+  {
+    "doi": "10.1016/j.cemconres.2004.07.037",
+    "title": "Strength properties of high-volume fly ash roller compacted and workable concrete, and influence of curing condition",
+    "author": "Duran Atiş",
+    "year": "2005",
+    "overlap": [
+      {
+        "dataset": "BCCD",
+        "source": "",
+        "doi": "10.1016/j.cemconres.2004.07.037",
+        "similarity": 1.0,
+        "exact": true
+      }
+    ],
+    "keep": false
+  },
+  {
+    "doi": "10.1016/j.cement.2022.100026",
+    "title": "Mechanical properties and electrical resistivity of portland limestone cement concrete systems containing greater than 15% limestone and supplementary cementitious materials",
+    "author": "Garcia",
+    "year": "2022",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.clet.2021.100179",
+    "title": "Assessment of the properties of sustainable concrete produced from quaternary blend of portland cement, glass powder, metakaolin and silica fume",
+    "author": "Chand",
+    "year": "2021",
+    "overlap": [
+      {
+        "dataset": "BCCD",
+        "source": "",
+        "doi": "10.1016/j.clet.2021.100179",
+        "similarity": 1.0,
+        "exact": true
+      }
+    ],
+    "keep": false
+  },
+  {
+    "doi": "10.1016/j.compositesb.2012.05.054",
+    "title": "Using ANN and ANFIS to predict the mechanical and chloride permeability properties of concrete containing GGBFS and CNI",
+    "author": "Boğa",
+    "year": "2013",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2007.01.002",
+    "title": "The effect of silica fume and high-volume Class C fly ash on mechanical properties, chloride penetration and freeze–thaw resistance of self-compacting concrete",
+    "author": "Yazıcı",
+    "year": "2008",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2008.09.015",
+    "title": "Properties of self-compacting concretes made with binary, ternary, and quaternary cementitious blends of fly ash, blast furnace slag, and silica fume",
+    "author": "Gesoğlu",
+    "year": "2009",
+    "overlap": [
+      {
+        "dataset": "BCCD",
+        "source": "",
+        "doi": "10.1016/j.conbuildmat.2008.09.015",
+        "similarity": 1.0,
+        "exact": true
+      }
+    ],
+    "keep": false
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2009.08.045",
+    "title": "Mechanical and durability properties of high performance concretes containing supplementary cementitious materials",
+    "author": "Elahi",
+    "year": "2010",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2009.12.012",
+    "title": "Self-compacting concrete with different levels of pulverized fuel ash",
+    "author": "Liu",
+    "year": "2010",
+    "overlap": [
+      {
+        "dataset": "BCCD",
+        "source": "",
+        "doi": "10.1016/j.conbuildmat.2009.12.012",
+        "similarity": 1.0,
+        "exact": true
+      }
+    ],
+    "keep": false
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2010.04.015",
+    "title": "Strength and drying shrinkage properties of self-compacting concretes incorporating multi-system blended mineral admixtures",
+    "author": "Güneyisi",
+    "year": "2010",
+    "overlap": [
+      {
+        "dataset": "BCCD",
+        "source": "",
+        "doi": "10.1016/j.conbuildmat.2010.04.015",
+        "similarity": 1.0,
+        "exact": true
+      }
+    ],
+    "keep": false
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2010.12.013",
+    "title": "Influence of supplementary cementitious materials on engineering properties of high strength concrete",
+    "author": "Megat Johari",
+    "year": "2011",
+    "overlap": [
+      {
+        "dataset": "BCCD",
+        "source": "",
+        "doi": "10.1016/j.conbuildmat.2010.12.013",
+        "similarity": 1.0,
+        "exact": true
+      }
+    ],
+    "keep": false
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2011.11.013",
+    "title": "Use of nano-silica to reduce setting time and increase early strength of concretes with high volumes of fly ash or slag",
+    "author": "Zhang",
+    "year": "2012",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2011.11.046",
+    "title": "The influence of high volume of fly ash and slag on the compressive strength of self-consolidating concrete",
+    "author": "Hannesson",
+    "year": "2012",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2012.02.026",
+    "title": "Effects of elevated temperatures on properties of self-compacting-concrete containing fly ash and spent foundry sand",
+    "author": "Pathak",
+    "year": "2012",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2012.02.034",
+    "title": "Mechanical properties of self consolidating concrete blended with high volumes of fly ash and slag",
+    "author": "Kuder",
+    "year": "2012",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2012.04.103",
+    "title": "Effects of elevated temperatures on properties of concrete containing ground granulated blast furnace slag as cementitious material",
+    "author": "Li",
+    "year": "2012",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2013.05.062",
+    "title": "The performance of high-strength flowable concrete made with binary, ternary, or quaternary binder in hot climate",
+    "author": "EL-Chabib",
+    "year": "2013",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2013.06.037",
+    "title": "Comparing the performance of fine fly ash and silica fume in enhancing the properties of concretes containing fly ash",
+    "author": "Bagheri",
+    "year": "2013",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2013.08.091",
+    "title": "Effect of silica fume and ground pumice on compressive strength and modulus of elasticity of high strength concrete",
+    "author": "Sarıdemir",
+    "year": "2013",
+    "overlap": [
+      {
+        "dataset": "BCCD",
+        "source": "",
+        "doi": "10.1016/j.conbuildmat.2013.08.091",
+        "similarity": 1.0,
+        "exact": true
+      }
+    ],
+    "keep": false
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2014.04.090",
+    "title": "Effect of surface treatment methods on the properties of self-compacting concrete with recycled aggregates",
+    "author": "Güneyisi",
+    "year": "2014",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2015.01.053",
+    "title": "Permeability properties of self-consolidating concrete containing various supplementary cementitious materials",
+    "author": "Saleh Ahari",
+    "year": "2015",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2016.03.071",
+    "error": "<HTTPError 429: 'Too Many Requests'>",
+    "overlap": [
+      {
+        "dataset": "BCCD",
+        "source": "",
+        "doi": "10.1016/j.conbuildmat.2016.03.071",
+        "similarity": 0,
+        "exact": true
+      }
+    ],
+    "keep": false
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2016.12.090",
+    "title": "Workability retention and compressive strength of self-compacting concrete incorporating pumice powder and silica fume",
+    "author": "Bani Ardalan",
+    "year": "2017",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2017.05.080",
+    "title": "Early-age hydration and mechanical properties of high volume slag and fly ash concrete at different curing temperatures",
+    "author": "Xu",
+    "year": "2017",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2017.10.118",
+    "title": "Development of sustainable concrete using recycled coarse aggregate and ground granulated blast furnace slag",
+    "author": "Majhi",
+    "year": "2018",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2018.03.186",
+    "title": "Strength and durability studies of SCC incorporating silica fume and ultra fine GGBS",
+    "author": "Mohan",
+    "year": "2018",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2018.06.097",
+    "title": "The effect of fly ash and silica fume on mechanical properties and durability of coral aggregate concrete",
+    "author": "Wu",
+    "year": "2018",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2019.04.149",
+    "title": "Effects of silica fume and blast furnace slag on the mechanical properties and chloride ion distribution of coral aggregate concrete",
+    "author": "Wang",
+    "year": "2019",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2019.117115",
+    "title": "Mechanical and durability properties of sustainable self-compacting concrete with recycled concrete aggregate and fly ash, slag and silica fume",
+    "author": "Guo",
+    "year": "2020",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2019.117888",
+    "title": "Impact on fresh, mechanical, and microstructural properties of high strength self-compacting concrete by marble cutting slurry waste, fly ash, and silica fume",
+    "author": "Choudhary",
+    "year": "2020",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2020.120636",
+    "title": "Combined effects of supplementary cementitious materials (silica fume, GGBS, fly ash and rice husk ash) and steel fiber on the hardened properties of recycled aggregate concrete",
+    "author": "Qureshi",
+    "year": "2020",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2020.120953",
+    "title": "Performance evaluation between ternary blended SCC mixes containing induction furnace slag and crushed stone as coarse aggregate",
+    "author": "Chandru",
+    "year": "2021",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2020.121483",
+    "title": "Some durability characteristics of ternary blended SCC containing crushed stone and induction furnace slag as coarse aggregate",
+    "author": "Chandru",
+    "year": "2021",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2020.122124",
+    "title": "Influence of silica fume, metakaolin &amp; SBR latex on strength and durability performance of pervious concrete",
+    "author": "Bilal",
+    "year": "2021",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2021.123845",
+    "title": "Characteristic assessment of self-compacting concrete with supplementary cementitious materials",
+    "author": "Karthik",
+    "year": "2021",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2021.125021",
+    "title": "Predicting the compressive strength of concrete with fly ash admixture using machine learning algorithms",
+    "author": "Song",
+    "year": "2021",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2021.125045",
+    "title": "Microstructure and shrinkage behavior of high-performance concrete containing supplementary cementitious materials",
+    "author": "Weng",
+    "year": "2021",
+    "overlap": [
+      {
+        "dataset": "BCCD",
+        "source": "",
+        "doi": "10.1016/j.conbuildmat.2021.125045",
+        "similarity": 1.0,
+        "exact": true
+      }
+    ],
+    "keep": false
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2021.125776",
+    "title": "A study on engineering properties and environmental impact of sustainable concrete with fly ash or GGBS",
+    "author": "Liu",
+    "year": "2022",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2022.126694",
+    "title": "High-performance concrete strength prediction based on ensemble learning",
+    "author": "Li",
+    "year": "2022",
+    "overlap": [
+      {
+        "dataset": "BCCD",
+        "source": "",
+        "doi": "10.1016/j.conbuildmat.2022.126694",
+        "similarity": 1.0,
+        "exact": true
+      }
+    ],
+    "keep": false
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2022.127082",
+    "title": "Accurate prediction of concrete compressive strength based on explainable features using deep learning",
+    "author": "Zeng",
+    "year": "2022",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2022.128512",
+    "title": "Experimental investigation on the performance of concrete incorporating fine dune sand and ground granulated blast-furnace slag",
+    "author": "Huynh",
+    "year": "2022",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2022.128609",
+    "title": "Performance assessment and life cycle analysis of concrete containing ferrochrome slag and fly ash as replacement materials – A circular approach",
+    "author": "Das",
+    "year": "2022",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2022.129016",
+    "title": "Physical and mechanical properties of quaternary blended concrete with recycled coarse aggregates and crushed waste glass",
+    "author": "Htet",
+    "year": "2022",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2023.130455",
+    "title": "Performance of recycled aggregate concrete with supplementary cementitious materials (fly ash, GBFS, silica fume, and metakaolin): Mechanical properties, pore structure, and water absorption",
+    "author": "Wang",
+    "year": "2023",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2023.132336",
+    "title": "Enhancing the post-fire behavior of steel slag normal-strength concrete by adding SCM",
+    "author": "Lai",
+    "year": "2023",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2023.133669",
+    "title": "Orthogonal experimental design for compressive strength of recycled coarse aggregate concrete with silica fume-slag-fly ash hybrid micro-powders",
+    "author": "Wang",
+    "year": "2023",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2023.134673",
+    "title": "Synergetic effect of binary, ternary and quaternary binders on microstructural, mechanical and durability aspects of EAF aggregate HPC system",
+    "author": "Jagadisha",
+    "year": "2024",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.conbuildmat.2024.136933",
+    "title": "Prediction of compressive strength of high-volume fly ash self-compacting concrete with silica fume using machine learning techniques",
+    "author": "Kumar",
+    "year": "2024",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.cscm.2023.e02164",
+    "title": "Mechanical and GWP assessment of concrete using Blast Furnace Slag, Silica Fume and recycled aggregate",
+    "author": "Shamass",
+    "year": "2023",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.cscm.2023.e02395",
+    "title": "Fresh, mechanical and microstructural behaviour of high-strength self-compacting concrete using supplementary cementitious materials",
+    "author": "Aditto",
+    "year": "2023",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.cscm.2024.e03190",
+    "title": "A comprehensive study on mechanical properties, durability, and environmental impact of fiber-reinforced concrete incorporating ground granulated blast furnace slag",
+    "author": "Yahyaee",
+    "year": "2024",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.fuel.2009.10.003",
+    "title": "Utilization of fly ash with silica fume and properties of Portland cement–fly ash–silica fume concrete",
+    "author": "Nochaiya",
+    "year": "2010",
+    "overlap": [
+      {
+        "dataset": "BCCD",
+        "source": "",
+        "doi": "10.1016/j.fuel.2009.10.003",
+        "similarity": 1.0,
+        "exact": true
+      }
+    ],
+    "keep": false
+  },
+  {
+    "doi": "10.1016/j.ijsbe.2017.10.005",
+    "title": "Mechanical properties of recycled aggregate concrete containing ternary blended cementitious materials",
+    "author": "Shaikh",
+    "year": "2017",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.jare.2011.03.004",
+    "title": "Properties of concrete containing ground granulated blast furnace slag (GGBFS) at elevated temperatures",
+    "author": "Siddique",
+    "year": "2012",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.jclepro.2014.06.019",
+    "title": "Use of waste marble and recycled aggregates in self-compacting concrete for environmental sustainability",
+    "author": "Uygunoğlu",
+    "year": "2014",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.jclepro.2015.02.050",
+    "title": "The properties of the self-compacting concrete with fly ash and ground granulated blast furnace slag mineral admixtures",
+    "author": "Zhao",
+    "year": "2015",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.jclepro.2016.06.082",
+    "title": "Engineering properties of lightweight aggregate concrete containing limestone powder and high volume fly ash",
+    "author": "Shafigh",
+    "year": "2016",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.jksues.2020.12.005",
+    "error": "<HTTPError 429: 'Too Many Requests'>",
+    "overlap": [],
+    "keep": false
+  },
+  {
+    "doi": "10.1016/j.jmrt.2013.03.010",
+    "title": "Enhancing microstructure and durability of concrete from ground granulated blast furnace slag and metakaolin as cement replacement materials",
+    "author": "Duan",
+    "year": "2013",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.jmrt.2020.04.038",
+    "title": "Mechanical and durability properties of recycled aggregate concrete with ternary binder system and optimized mix proportion",
+    "author": "Babalola",
+    "year": "2020",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.jmrt.2023.05.050",
+    "title": "Properties of sustainable high-strength concrete containing large quantities of industrial wastes, nanosilica and recycled aggregates",
+    "author": "Hakeem",
+    "year": "2023",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.jobe.2020.101412",
+    "title": "The influence of type and combination of polycarboxylate ether superplasticizer on the mechanical properties and microstructure of slag-silica fume ternary blended self-consolidating concrete",
+    "author": "Cheah",
+    "year": "2020",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.jobe.2022.105384",
+    "title": "Fresh and hardened properties of recycled plastic fiber reinforced self-compacting concrete made with recycled concrete aggregate and fly ash, slag, silica fume",
+    "author": "Dong",
+    "year": "2022",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.jobe.2023.107386",
+    "title": "Comparative analysis of quaternary blended self-compacting concrete (QBSCC) mixes incorporating induction furnace slag (IFS) and crushed stone aggregate: A performance study",
+    "author": "Birgonda",
+    "year": "2023",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.jobe.2025.111966",
+    "title": "\"Long-term performance and phase characterization of Quaternary Blended Self-Compacting Concrete incorporating IFSS aggregates: A multidisciplinary investigation\"",
+    "author": "Birgonda",
+    "year": "2025",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.jobe.2025.112022",
+    "title": "Shrinkage and creep characteristic of recycled plastic fiber reinforced sustainable self-compacting concrete with recycled concrete aggregates",
+    "author": "Gao",
+    "year": "2025",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.matdes.2010.08.043",
+    "title": "Properties of self-compacting concrete containing class F fly ash",
+    "author": "Siddique",
+    "year": "2011",
+    "overlap": [
+      {
+        "dataset": "BCCD",
+        "source": "",
+        "doi": "10.1016/j.matdes.2010.08.043",
+        "similarity": 1.0,
+        "exact": true
+      }
+    ],
+    "keep": false
+  },
+  {
+    "doi": "10.1016/j.matdes.2013.03.106",
+    "title": "Effects of different curing regimes on the compressive strength properties of self compacting concrete incorporating fly ash and silica fume",
+    "author": "Bingöl",
+    "year": "2013",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.matdes.2014.07.042",
+    "title": "Compressive strength and chloride resistance of self-compacting concrete containing high level fly ash and silica fume",
+    "author": "Wongkeo",
+    "year": "2014",
+    "overlap": [
+      {
+        "dataset": "BCCD",
+        "source": "",
+        "doi": "10.1016/j.matdes.2014.07.042",
+        "similarity": 1.0,
+        "exact": true
+      }
+    ],
+    "keep": false
+  },
+  {
+    "doi": "10.1016/j.matpr.2018.10.166",
+    "title": "Strength Studies of SCC Incorporating Silica Fume and Ultra Fine GGBS",
+    "author": "Mohan",
+    "year": "2018",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.matpr.2020.08.733",
+    "title": "Characterization of mechanical properties by preferential supplant of cement with GGBS and silica fume in concrete",
+    "author": "Mohan",
+    "year": "2021",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.matpr.2020.12.127",
+    "title": "Mechanical properties of ternary blended mix concrete of fly ash and silica fume",
+    "author": "Padavala",
+    "year": "2021",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.matpr.2021.06.343",
+    "title": "Effect of Rice Husk Ash, silica fume &amp; GGBFS on compressive strength of performance based concrete",
+    "author": "Gupta",
+    "year": "2022",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.matpr.2022.02.489",
+    "error": "<HTTPError 429: 'Too Many Requests'>",
+    "overlap": [],
+    "keep": false
+  },
+  {
+    "doi": "10.1016/j.matpr.2023.03.510",
+    "title": "Comparison of the performance of class-C and class-F fly ash concrete mixtures produced with crushed stone sand",
+    "author": "Nassar",
+    "year": "2023",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.matpr.2023.05.364",
+    "title": "Study of patched ternary blended concrete using fiber glass wire mesh",
+    "author": "Khartode",
+    "year": "2023",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.matpr.2023.07.345",
+    "title": "Optimization of ternary concrete made using slag and fly ash in ultra-fine form using desirability function approach",
+    "author": "Agrawal",
+    "year": "2023",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.proeng.2015.06.145",
+    "title": "Effect of Incorporating Blast Furnace Slag and Natural Pozzolana on Compressive Strength and Capillary Water Absorption of Concrete",
+    "author": "Deboucha",
+    "year": "2015",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.rineng.2023.101113",
+    "title": "Long-term mechanical properties and durability of high-strength concrete containing high-volume local fly ash as a partial cement substitution",
+    "author": "Ho",
+    "year": "2023",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/j.scs.2011.06.001",
+    "error": "<HTTPError 429: 'Too Many Requests'>",
+    "overlap": [],
+    "keep": false
+  },
+  {
+    "doi": "10.1016/j.tca.2010.12.007",
+    "title": "Self-compacting concrete containing different powders at elevated temperatures – Mechanical properties and changes in the phase composition of the paste",
+    "author": "Bakhtiyari",
+    "year": "2011",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/s0008-8846(01)00539-7",
+    "title": "A study on creep and drying shrinkage of high performance concrete",
+    "author": "Li",
+    "year": "2001",
+    "overlap": [
+      {
+        "dataset": "BCCD",
+        "source": "",
+        "doi": "10.1016/s0008-8846(01)00539-7",
+        "similarity": 1.0,
+        "exact": true
+      }
+    ],
+    "keep": false
+  },
+  {
+    "doi": "10.1016/s0008-8846(98)00158-6",
+    "title": "Strengthening effects of finely ground fly ash, granulated blast furnace slag, and their combination",
+    "author": "Tan",
+    "year": "1998",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/s0008-8846(98)00165-3",
+    "title": "Modeling of strength of high-performance concrete using artificial neural networks",
+    "author": "Yeh",
+    "year": "1998",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1016/s0958-9465(02)00058-6",
+    "title": "Properties of concrete incorporating fly ash and ground granulated blast-furnace slag",
+    "author": "Li",
+    "year": "2003",
+    "overlap": [
+      {
+        "dataset": "BCCD",
+        "source": "",
+        "doi": "10.1016/s0958-9465(02)00058-6",
+        "similarity": 0,
+        "exact": true
+      }
+    ],
+    "keep": false
+  },
+  {
+    "doi": "10.1016/s0958-9465(03)00017-9",
+    "title": "Effect of silica fume on mechanical properties of high-strength concrete",
+    "author": "Mazloom",
+    "year": "2004",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1051/e3sconf/202123703038",
+    "title": "Study on the influence of fly ash and silica fume with different dosage on concrete strength",
+    "author": "Guo",
+    "year": "2021",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1061/(asce)0899-1561(2002)14:5(417)",
+    "title": "Effect of Source of Fly Ash on Abrasion Resistance of Concrete",
+    "author": "Naik",
+    "year": "2002",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1061/(asce)0899-1561(2003)15:2(153)",
+    "title": "High-Volume Fly Ash Concrete with High Strength and Low Drying Shrinkage",
+    "author": "Atiş",
+    "year": "2003",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1061/(asce)0899-1561(2007)19:10(906)",
+    "title": "Evaluation of Properties of High-Volume Fly-Ash Concrete for Pavements",
+    "author": "Kumar",
+    "year": "2007",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1061/(asce)0899-1561(2007)19:8(648)",
+    "title": "Mechanical Characteristics of Self-Consolidating Concretes Exposed to Elevated Temperatures",
+    "author": "Sideris",
+    "year": "2007",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1061/(asce)0899-1561(2009)21:9(494)",
+    "title": "Compressive Strength and Rapid Chloride Permeability of Concretes with Ground Fly Ash and Slag",
+    "author": "Sengul",
+    "year": "2009",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1061/(asce)mt.1943-5533.0004393",
+    "title": "Shrinkage and Creep of Sustainable Self-Compacting Concrete with Recycled Concrete Aggregates, Fly Ash, Slag, and Silica Fume",
+    "author": "Qin",
+    "year": "2022",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1061/jccee5.cpeng-6029",
+    "title": "ANN-Powered Models for Predicting Shrinkage and Creep Properties of High-Performance Concrete Using Supplementary Cementitious Materials",
+    "author": "Gedam",
+    "year": "2024",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1061/jmcee7.mteng-17547",
+    "title": "Strength and Durability Performance of Recycled Aggregate Structural Concrete with Silica Fume, Furnace Slag, and M-Fine",
+    "author": "Kumar",
+    "year": "2024",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1080/19648189.2020.1715847",
+    "title": "Development of sustainable self-compacting concrete using recycled concrete aggregate and fly ash, slag, silica fume",
+    "author": "Guo",
+    "year": "2020",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1080/19648189.2023.2295536",
+    "title": "Carbonation resistance of sustainable self-compacting concrete with recycled concrete aggregate and fly ash, slag, and silica fume",
+    "author": "Zong",
+    "year": "2023",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1080/24705314.2020.1765269",
+    "title": "Effect of cementing efficiency factor on the mechanical properties of concrete incorporating silica fume",
+    "author": "Biswas",
+    "year": "2020",
+    "overlap": [
+      {
+        "dataset": "BCCD",
+        "source": "",
+        "doi": "10.1080/24705314.2020.1765269",
+        "similarity": 1.0,
+        "exact": true
+      }
+    ],
+    "keep": false
+  },
+  {
+    "doi": "10.1080/24705314.2021.1892571",
+    "title": "Synergetic effect of fly ash and silica fume on the performance of high volume fly ash self-compacting concrete",
+    "author": "Kumar",
+    "year": "2022",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1088/1757-899x/1185/1/012016",
+    "title": "Experimental Investigation on Ternary Concrete Containing of Granulated Blast furnace slag as a partial replacement to Fine aggregate.",
+    "author": "RohithKumar",
+    "year": "2021",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1155/2022/1047648",
+    "title": "Effect of FNS Incorporation on the Properties of Ternary Blended Cement Containing Blast Furnace Slag and Fly Ash",
+    "author": "Kim",
+    "year": "2022",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1617/s11527-007-9242-0",
+    "title": "Effects of mineral admixtures on fresh and hardened properties of self-compacting concretes: binary, ternary and quaternary systems",
+    "author": "Gesoğlu",
+    "year": "2007",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1617/s11527-008-9459-6",
+    "title": "Mechanical characteristics of self-compacting concretes with different filler materials, exposed to elevated temperatures",
+    "author": "Anagnostopoulos",
+    "year": "2008",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1617/s11527-011-9706-0",
+    "title": "Properties of self-compacting portland pozzolana and limestone blended cement concretes containing different replacement levels of slag",
+    "author": "Güneyisi",
+    "year": "2011",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1617/s11527-014-0435-z",
+    "title": "Micromechanical analysis of self compacting concrete",
+    "author": "Hemalatha",
+    "year": "2014",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1680/jmacr.16.00537",
+    "title": "Effect of fly ash and silica fume on transition zone, pore structure and permeability of concrete",
+    "author": "Sadrmomtazi",
+    "year": "2018",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.1680/stco.2010.11.4.191",
+    "title": "Strength properties of HPC using binary, ternary and quaternary cementitious blends",
+    "author": "Chinnaraju",
+    "year": "2010",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.26168/icbbm2019.15",
+    "error": "<HTTPError 404: 'Not Found'>",
+    "overlap": [],
+    "keep": false
+  },
+  {
+    "doi": "10.32732/jcec.2023.12.2.78",
+    "title": "Assessment of the Combined Effect of Silica Fume, Fly Ash, and Steel Slag on the Mechanical Behavior of Concrete",
+    "author": "Dipta",
+    "year": "2023",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.3390/app11020830",
+    "title": "Investigation of Mechanical Properties, Durability and Microstructure of Low-Clinker High-Performance Concretes Incorporating Ground Granulated Blast Furnace Slag, Siliceous Fly Ash and Silica Fume",
+    "author": "Konieczna",
+    "year": "2021",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.3390/ma15093016",
+    "title": "Effect of Various Fly Ash and Ground Granulated Blast Furnace Slag Content on Concrete Properties: Experiments and Modelling",
+    "author": "Qu",
+    "year": "2022",
+    "overlap": [],
+    "keep": true
+  },
+  {
+    "doi": "10.3390/ma15248914",
+    "title": "Chloride Diffusion in Concrete Made with Coal Fly Ash Ternary and Ground Granulated Blast-Furnace Slag Portland Cements",
+    "author": "Sanjuán",
+    "year": "2022",
+    "overlap": [],
+    "keep": true
+  }
+]

@@ -1,0 +1,50 @@
+{
+  "utc": "2026-10-22T14:51:59.226089+00:00",
+  "checks": [
+    {
+      "cell": "RAC_record_MERF_r04_f1.npz",
+      "max_prediction_difference": 0.0,
+      "selected": [
+        3,
+        10
+      ]
+    },
+    {
+      "cell": "SCM_record_MERF_r14_f1.npz",
+      "max_prediction_difference": 0.0,
+      "selected": [
+        3,
+        10
+      ]
+    },
+    {
+      "cell": "RACclean_study_GBM_r11_f1.npz",
+      "max_prediction_difference": 1.4210854715202004e-14,
+      "selected": {
+        "group": Infinity,
+        "random": 0.003,
+        "reml": 2.0407679095951288
+      }
+    },
+    {
+      "cell": "BCCD_record_GPBoost_r10_f4.npz",
+      "max_prediction_difference": 0.0,
+      "selected": [
+        0.1,
+        500,
+        15
+      ]
+    },
+    {
+      "cell": "BCCD_study_RF_r07_f0.npz",
+      "max_prediction_difference": 2.842170943040401e-14,
+      "selected": {
+        "group": Infinity,
+        "random": Infinity,
+        "reml": 2.0724547622243232
+      }
+    }
+  ],
+  "passed": true,
+  "scope": "Final fits, not independent re-selection of nested hyperparameters; five saved cells sampled with fixed seed20261009."
+}

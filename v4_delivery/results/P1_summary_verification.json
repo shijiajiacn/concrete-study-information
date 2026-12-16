@@ -1,0 +1,240 @@
+[
+  {
+    "dataset": "AAC",
+    "protocol": "record",
+    "family": "HGB",
+    "unique_test_rows_per_repeat": true,
+    "source_disjoint": false
+  },
+  {
+    "dataset": "AAC",
+    "protocol": "record",
+    "family": "QP",
+    "unique_test_rows_per_repeat": true,
+    "source_disjoint": false
+  },
+  {
+    "dataset": "AAC",
+    "protocol": "record",
+    "family": "RF",
+    "unique_test_rows_per_repeat": true,
+    "source_disjoint": false
+  },
+  {
+    "dataset": "AAC",
+    "protocol": "record",
+    "family": "clusterRF",
+    "unique_test_rows_per_repeat": true,
+    "source_disjoint": false
+  },
+  {
+    "dataset": "AAC",
+    "protocol": "record",
+    "family": "kNN",
+    "unique_test_rows_per_repeat": true,
+    "source_disjoint": false
+  },
+  {
+    "dataset": "AAC",
+    "protocol": "study",
+    "family": "HGB",
+    "unique_test_rows_per_repeat": true,
+    "source_disjoint": true
+  },
+  {
+    "dataset": "AAC",
+    "protocol": "study",
+    "family": "QP",
+    "unique_test_rows_per_repeat": true,
+    "source_disjoint": true
+  },
+  {
+    "dataset": "AAC",
+    "protocol": "study",
+    "family": "RF",
+    "unique_test_rows_per_repeat": true,
+    "source_disjoint": true
+  },
+  {
+    "dataset": "AAC",
+    "protocol": "study",
+    "family": "clusterRF",
+    "unique_test_rows_per_repeat": true,
+    "source_disjoint": true
+  },
+  {
+    "dataset": "AAC",
+    "protocol": "study",
+    "family": "kNN",
+    "unique_test_rows_per_repeat": true,
+    "source_disjoint": true
+  },
+  {
+    "dataset": "BCCD",
+    "protocol": "record",
+    "family": "HGB",
+    "unique_test_rows_per_repeat": true,
+    "source_disjoint": false
+  },
+  {
+    "dataset": "BCCD",
+    "protocol": "record",
+    "family": "QP",
+    "unique_test_rows_per_repeat": true,
+    "source_disjoint": false
+  },
+  {
+    "dataset": "BCCD",
+    "protocol": "record",
+    "family": "RF",
+    "unique_test_rows_per_repeat": true,
+    "source_disjoint": false
+  },
+  {
+    "dataset": "BCCD",
+    "protocol": "record",
+    "family": "clusterRF",
+    "unique_test_rows_per_repeat": true,
+    "source_disjoint": false
+  },
+  {
+    "dataset": "BCCD",
+    "protocol": "record",
+    "family": "kNN",
+    "unique_test_rows_per_repeat": true,
+    "source_disjoint": false
+  },
+  {
+    "dataset": "BCCD",
+    "protocol": "study",
+    "family": "HGB",
+    "unique_test_rows_per_repeat": true,
+    "source_disjoint": true
+  },
+  {
+    "dataset": "BCCD",
+    "protocol": "study",
+    "family": "QP",
+    "unique_test_rows_per_repeat": true,
+    "source_disjoint": true
+  },
+  {
+    "dataset": "BCCD",
+    "protocol": "study",
+    "family": "RF",
+    "unique_test_rows_per_repeat": true,
+    "source_disjoint": true
+  },
+  {
+    "dataset": "BCCD",
+    "protocol": "study",
+    "family": "clusterRF",
+    "unique_test_rows_per_repeat": true,
+    "source_disjoint": true
+  },
+  {
+    "dataset": "BCCD",
+    "protocol": "study",
+    "family": "kNN",
+    "unique_test_rows_per_repeat": true,
+    "source_disjoint": true
+  },
+  {
+    "dataset": "RAC",
+    "protocol": "record",
+    "family": "HGB",
+    "unique_test_rows_per_repeat": true,
+    "source_disjoint": false
+  },
+  {
+    "dataset": "RAC",
+    "protocol": "record",
+    "family": "QP",
+    "unique_test_rows_per_repeat": true,
+    "source_disjoint": false
+  },
+  {
+    "dataset": "RAC",
+    "protocol": "record",
+    "family": "RF",
+    "unique_test_rows_per_repeat": true,
+    "source_disjoint": false
+  },
+  {
+    "dataset": "RAC",
+    "protocol": "record",
+    "family": "clusterRF",
+    "unique_test_rows_per_repeat": true,
+    "source_disjoint": false
+  },
+  {
+    "dataset": "RAC",
+    "protocol": "record",
+    "family": "kNN",
+    "unique_test_rows_per_repeat": true,
+    "source_disjoint": false
+  },
+  {
+    "dataset": "RAC",
+    "protocol": "study",
+    "family": "HGB",
+    "unique_test_rows_per_repeat": true,
+    "source_disjoint": true
+  },
+  {
+    "dataset": "RAC",
+    "protocol": "study",
+    "family": "QP",
+    "unique_test_rows_per_repeat": true,
+    "source_disjoint": true
+  },
+  {
+    "dataset": "RAC",
+    "protocol": "study",
+    "family": "RF",
+    "unique_test_rows_per_repeat": true,
+    "source_disjoint": true
+  },
+  {
+    "dataset": "RAC",
+    "protocol": "study",
+    "family": "clusterRF",
+    "unique_test_rows_per_repeat": true,
+    "source_disjoint": true
+  },
+  {
+    "dataset": "RAC",
+    "protocol": "study",
+    "family": "kNN",
+    "unique_test_rows_per_repeat": true,
+    "source_disjoint": true
+  },
+  {
+    "dataset": "RACdedup",
+    "protocol": "record",
+    "family": "HGB",
+    "unique_test_rows_per_repeat": true,
+    "source_disjoint": false
+  },
+  {
+    "dataset": "RACdedup",
+    "protocol": "record",
+    "family": "kNN",
+    "unique_test_rows_per_repeat": true,
+    "source_disjoint": false
+  },
+  {
+    "dataset": "RACdedup",
+    "protocol": "study",
+    "family": "HGB",
+    "unique_test_rows_per_repeat": true,
+    "source_disjoint": true
+  },
+  {
+    "dataset": "RACdedup",
+    "protocol": "study",
+    "family": "kNN",
+    "unique_test_rows_per_repeat": true,
+    "source_disjoint": true
+  }
+]

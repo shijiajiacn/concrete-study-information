@@ -1,0 +1,8 @@
+dataset,doi,license,rows,groups,status,reason,url,audit_utc
+BCCD,10.5281/zenodo.18080351,CC BY-NC 4.0,3351.0,241.0,main,Supplied D28 cohort; source already outcome-exposed,https://doi.org/10.5281/zenodo.18080351,2026-10-20T14:02:11.194155+00:00
+AAC,10.5281/zenodo.7805018,CC BY 4.0,700.0,52.0,exploratory_external,Zero mass encoding corrected; only 28/52 citations previously DOI-resolved,https://doi.org/10.5281/zenodo.7805018,2026-10-20T14:02:11.194155+00:00
+RAC,10.17632/3xvfyycp8d.1,CC BY 4.0,1736.0,116.0,exploratory_external,Merged source cells restored; 74/116 citations have DOI; 112 duplicated feature rows,https://doi.org/10.17632/3xvfyycp8d.1,2026-10-20T14:02:11.194155+00:00
+UHPC,10.17632/98583gp5hp.1,not needed for excluded modeling,810.0,,excluded,"Downloaded compressive workbook has 14 feature/target columns, no per-record bibliographic source; metadata says 664 but workbook has 810",https://doi.org/10.17632/98583gp5hp.1,2026-10-20T14:02:11.194155+00:00
+HVFA,10.17632/ky5852n5kc.1,CC BY 4.0,,,pending_extraction,Downloaded 11-page PDF; machine-readable source/mixture extraction not yet verified; not declared ineligible,https://doi.org/10.17632/ky5852n5kc.1,2026-10-20T14:02:11.194155+00:00
+IIT_Bhubaneswar,10.17632/5wkxzmzwnz.2,CC BY 4.0,188.0,1.0,excluded,"Single laboratory collection, fewer than 300 mixes and no 20 study groups",https://doi.org/10.17632/5wkxzmzwnz.2,2026-10-20T14:02:11.194155+00:00
+NDT,10.5281/zenodo.15392443,pending,,,not_admitted,NDT response dataset; required binder/water/aggregate mass features not verified,https://doi.org/10.5281/zenodo.15392443,2026-10-20T14:02:11.194155+00:00

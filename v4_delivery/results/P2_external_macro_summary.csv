@@ -1,0 +1,13 @@
+family,mode,meta_model,external_macro_relative_error,external_macro_naive_error,numeric_pass,confirmatory_pass,reason
+knn,BCCD_to_external,Ridge,0.730830979116027,0.4172417674458127,False,False,Unresolved source provenance
+knn,BCCD_to_external,monotone_HGB,0.8386738162147607,0.4172417674458127,False,False,Unresolved source provenance
+knn,leave_one_corpus_out,Ridge,0.47819855495671637,0.4172417674458127,False,False,Unresolved source provenance
+knn,leave_one_corpus_out,monotone_HGB,0.6269774446211105,0.4172417674458127,False,False,Unresolved source provenance
+RF,BCCD_to_external,Ridge,0.6325471731110679,0.5722002249685505,False,False,Unresolved source provenance
+RF,BCCD_to_external,monotone_HGB,0.8199947025482177,0.5722002249685505,False,False,Unresolved source provenance
+RF,leave_one_corpus_out,Ridge,0.6303030014379974,0.5722002249685505,False,False,Unresolved source provenance
+RF,leave_one_corpus_out,monotone_HGB,0.7570645405124499,0.5722002249685505,False,False,Unresolved source provenance
+HGB,BCCD_to_external,Ridge,0.5283659842349012,0.591931675298836,False,False,Unresolved source provenance
+HGB,BCCD_to_external,monotone_HGB,0.6426628236019041,0.591931675298836,False,False,Unresolved source provenance
+HGB,leave_one_corpus_out,Ridge,0.6820427911277829,0.591931675298836,False,False,Unresolved source provenance
+HGB,leave_one_corpus_out,monotone_HGB,0.6225195885203313,0.591931675298836,False,False,Unresolved source provenance

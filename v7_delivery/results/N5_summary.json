@@ -1,0 +1,572 @@
+[
+  {
+    "dataset": "RAC",
+    "k": 1,
+    "dedup": false,
+    "coverage": 0.9567232416679671,
+    "base_coverage": 0.9596071704004511,
+    "width": 33.50259476558639,
+    "base_width": 47.405027099767516,
+    "finite": 1.0,
+    "coverage_CI": [
+      0.9433800195624361,
+      0.9684670821338375
+    ],
+    "studies": 116,
+    "repeats": 20,
+    "minimum_scores": 21,
+    "maximum_scores": 26,
+    "processed_cells": 1500
+  },
+  {
+    "dataset": "RAC",
+    "k": 1,
+    "dedup": true,
+    "coverage": 0.9672232243654566,
+    "base_coverage": 0.9738391461980305,
+    "width": Infinity,
+    "base_width": Infinity,
+    "finite": 0.6588541666666666,
+    "coverage_CI": [
+      0.9575492232849506,
+      0.9762495336760331
+    ],
+    "studies": 96,
+    "repeats": 20,
+    "minimum_scores": 15,
+    "maximum_scores": 23,
+    "processed_cells": 1500
+  },
+  {
+    "dataset": "RAC",
+    "k": 2,
+    "dedup": false,
+    "coverage": 0.9609703790169889,
+    "base_coverage": 0.964193571138862,
+    "width": 31.123658881324907,
+    "base_width": 49.84471567037002,
+    "finite": 1.0,
+    "coverage_CI": [
+      0.9491516956126274,
+      0.9716627716855875
+    ],
+    "studies": 114,
+    "repeats": 20,
+    "minimum_scores": 21,
+    "maximum_scores": 26,
+    "processed_cells": 1500
+  },
+  {
+    "dataset": "RAC",
+    "k": 2,
+    "dedup": true,
+    "coverage": 0.974063533097638,
+    "base_coverage": 0.9751453041305642,
+    "width": Infinity,
+    "base_width": Infinity,
+    "finite": 0.6091602870813397,
+    "coverage_CI": [
+      0.9647781350887696,
+      0.9817812676950146
+    ],
+    "studies": 95,
+    "repeats": 20,
+    "minimum_scores": 15,
+    "maximum_scores": 24,
+    "processed_cells": 1500
+  },
+  {
+    "dataset": "RAC",
+    "k": 3,
+    "dedup": false,
+    "coverage": 0.9592128730644641,
+    "base_coverage": 0.9623891558931268,
+    "width": 29.383963599181314,
+    "base_width": 49.35767096441833,
+    "finite": 1.0,
+    "coverage_CI": [
+      0.9482585504099481,
+      0.9698935911060682
+    ],
+    "studies": 103,
+    "repeats": 20,
+    "minimum_scores": 21,
+    "maximum_scores": 26,
+    "processed_cells": 1500
+  },
+  {
+    "dataset": "RAC",
+    "k": 3,
+    "dedup": true,
+    "coverage": 0.9738482856173211,
+    "base_coverage": 0.9760876233266402,
+    "width": Infinity,
+    "base_width": Infinity,
+    "finite": 0.5787981384341414,
+    "coverage_CI": [
+      0.9665448991883352,
+      0.9805686759216439
+    ],
+    "studies": 88,
+    "repeats": 20,
+    "minimum_scores": 12,
+    "maximum_scores": 24,
+    "processed_cells": 1500
+  },
+  {
+    "dataset": "RAC",
+    "k": 5,
+    "dedup": false,
+    "coverage": 0.9581794454916621,
+    "base_coverage": 0.9559770351344758,
+    "width": 29.12316203736279,
+    "base_width": 45.20687427238234,
+    "finite": 1.0,
+    "coverage_CI": [
+      0.9452673507443483,
+      0.9697573435074821
+    ],
+    "studies": 78,
+    "repeats": 20,
+    "minimum_scores": 21,
+    "maximum_scores": 26,
+    "processed_cells": 1500
+  },
+  {
+    "dataset": "RAC",
+    "k": 5,
+    "dedup": true,
+    "coverage": 0.9670876865789609,
+    "base_coverage": 0.9695099906057663,
+    "width": Infinity,
+    "base_width": Infinity,
+    "finite": 0.583375129294892,
+    "coverage_CI": [
+      0.9562093133169356,
+      0.9767586333377527
+    ],
+    "studies": 72,
+    "repeats": 20,
+    "minimum_scores": 13,
+    "maximum_scores": 24,
+    "processed_cells": 1500
+  },
+  {
+    "dataset": "RAC",
+    "k": 10,
+    "dedup": false,
+    "coverage": 0.9575553195356694,
+    "base_coverage": 0.9602225017778784,
+    "width": 28.407826941228418,
+    "base_width": 39.77703746855498,
+    "finite": 1.0,
+    "coverage_CI": [
+      0.9431352650592753,
+      0.9702025523288417
+    ],
+    "studies": 55,
+    "repeats": 20,
+    "minimum_scores": 21,
+    "maximum_scores": 26,
+    "processed_cells": 1500
+  },
+  {
+    "dataset": "RAC",
+    "k": 10,
+    "dedup": true,
+    "coverage": 0.9872396568521444,
+    "base_coverage": 0.9858302238425434,
+    "width": Infinity,
+    "base_width": Infinity,
+    "finite": 0.20345902484598305,
+    "coverage_CI": [
+      0.9812900748603153,
+      0.9921448029225902
+    ],
+    "studies": 50,
+    "repeats": 20,
+    "minimum_scores": 11,
+    "maximum_scores": 23,
+    "processed_cells": 1500
+  },
+  {
+    "dataset": "RACclean",
+    "k": 1,
+    "dedup": false,
+    "coverage": 0.947239728250222,
+    "base_coverage": 0.9510200930876668,
+    "width": 29.813615508895182,
+    "base_width": 41.43943786017805,
+    "finite": 1.0,
+    "coverage_CI": [
+      0.9296546572700036,
+      0.9619737976153945
+    ],
+    "studies": 74,
+    "repeats": 20,
+    "minimum_scores": 19,
+    "maximum_scores": 19,
+    "processed_cells": 1500
+  },
+  {
+    "dataset": "RACclean",
+    "k": 1,
+    "dedup": true,
+    "coverage": 1.0,
+    "base_coverage": 1.0,
+    "width": Infinity,
+    "base_width": Infinity,
+    "finite": 0.0,
+    "coverage_CI": [
+      1.0,
+      1.0
+    ],
+    "studies": 59,
+    "repeats": 20,
+    "minimum_scores": 12,
+    "maximum_scores": 18,
+    "processed_cells": 1500
+  },
+  {
+    "dataset": "RACclean",
+    "k": 2,
+    "dedup": false,
+    "coverage": 0.9486448543599502,
+    "base_coverage": 0.9415021881580725,
+    "width": 27.700848643085248,
+    "base_width": 40.50903969135082,
+    "finite": 1.0,
+    "coverage_CI": [
+      0.9317443679119273,
+      0.9647526416228406
+    ],
+    "studies": 72,
+    "repeats": 20,
+    "minimum_scores": 19,
+    "maximum_scores": 19,
+    "processed_cells": 1500
+  },
+  {
+    "dataset": "RACclean",
+    "k": 2,
+    "dedup": true,
+    "coverage": 0.9997621356732348,
+    "base_coverage": 0.9999020935960592,
+    "width": Infinity,
+    "base_width": Infinity,
+    "finite": 0.003922413793103447,
+    "coverage_CI": [
+      0.9995129220545977,
+      0.9999497126436782
+    ],
+    "studies": 58,
+    "repeats": 20,
+    "minimum_scores": 11,
+    "maximum_scores": 19,
+    "processed_cells": 1500
+  },
+  {
+    "dataset": "RACclean",
+    "k": 3,
+    "dedup": false,
+    "coverage": 0.9485702766188946,
+    "base_coverage": 0.9473399263095124,
+    "width": 25.955683413832155,
+    "base_width": 42.72370918249794,
+    "finite": 1.0,
+    "coverage_CI": [
+      0.9313699953486266,
+      0.9646235004292949
+    ],
+    "studies": 65,
+    "repeats": 20,
+    "minimum_scores": 19,
+    "maximum_scores": 19,
+    "processed_cells": 1500
+  },
+  {
+    "dataset": "RACclean",
+    "k": 3,
+    "dedup": true,
+    "coverage": 1.0,
+    "base_coverage": 1.0,
+    "width": Infinity,
+    "base_width": Infinity,
+    "finite": 0.0,
+    "coverage_CI": [
+      1.0,
+      1.0
+    ],
+    "studies": 53,
+    "repeats": 20,
+    "minimum_scores": 9,
+    "maximum_scores": 18,
+    "processed_cells": 1500
+  },
+  {
+    "dataset": "RACclean",
+    "k": 5,
+    "dedup": false,
+    "coverage": 0.9504511674470555,
+    "base_coverage": 0.9461327604947688,
+    "width": 26.525733987020015,
+    "base_width": 42.569685790565565,
+    "finite": 1.0,
+    "coverage_CI": [
+      0.9335863717999539,
+      0.966459367047076
+    ],
+    "studies": 48,
+    "repeats": 20,
+    "minimum_scores": 19,
+    "maximum_scores": 19,
+    "processed_cells": 1500
+  },
+  {
+    "dataset": "RACclean",
+    "k": 5,
+    "dedup": true,
+    "coverage": 0.9999329639658587,
+    "base_coverage": 0.9999786931818182,
+    "width": Infinity,
+    "base_width": Infinity,
+    "finite": 0.0025907939239982586,
+    "coverage_CI": [
+      0.9998677572427571,
+      0.9999886363636363
+    ],
+    "studies": 44,
+    "repeats": 20,
+    "minimum_scores": 10,
+    "maximum_scores": 19,
+    "processed_cells": 1500
+  },
+  {
+    "dataset": "RACclean",
+    "k": 10,
+    "dedup": false,
+    "coverage": 0.9467902250059149,
+    "base_coverage": 0.9521735785792447,
+    "width": 26.909823491813096,
+    "base_width": 47.200522216594585,
+    "finite": 1.0,
+    "coverage_CI": [
+      0.9270255986880046,
+      0.9657014804101788
+    ],
+    "studies": 34,
+    "repeats": 20,
+    "minimum_scores": 19,
+    "maximum_scores": 19,
+    "processed_cells": 1500
+  },
+  {
+    "dataset": "RACclean",
+    "k": 10,
+    "dedup": true,
+    "coverage": 1.0,
+    "base_coverage": 1.0,
+    "width": Infinity,
+    "base_width": Infinity,
+    "finite": 0.0,
+    "coverage_CI": [
+      1.0,
+      1.0
+    ],
+    "studies": 31,
+    "repeats": 20,
+    "minimum_scores": 8,
+    "maximum_scores": 17,
+    "processed_cells": 1500
+  },
+  {
+    "dataset": "SCM",
+    "k": 1,
+    "dedup": false,
+    "coverage": 0.9580070922546828,
+    "base_coverage": 0.9583979958815316,
+    "width": 45.511243847049016,
+    "base_width": 62.292945844762336,
+    "finite": 1.0,
+    "coverage_CI": [
+      0.9448450875489873,
+      0.9695898262585476
+    ],
+    "studies": 94,
+    "repeats": 20,
+    "minimum_scores": 19,
+    "maximum_scores": 26,
+    "processed_cells": 1500
+  },
+  {
+    "dataset": "SCM",
+    "k": 1,
+    "dedup": true,
+    "coverage": 0.9577545819911165,
+    "base_coverage": 0.9580380813916545,
+    "width": 45.653400312469934,
+    "base_width": 62.37488047632302,
+    "finite": 1.0,
+    "coverage_CI": [
+      0.9438621834968305,
+      0.9696413841879186
+    ],
+    "studies": 93,
+    "repeats": 20,
+    "minimum_scores": 19,
+    "maximum_scores": 26,
+    "processed_cells": 1500
+  },
+  {
+    "dataset": "SCM",
+    "k": 2,
+    "dedup": false,
+    "coverage": 0.9578251738597653,
+    "base_coverage": 0.9591391752585203,
+    "width": 42.521037738114394,
+    "base_width": 62.651845665560856,
+    "finite": 1.0,
+    "coverage_CI": [
+      0.9448959983441713,
+      0.9700611282104838
+    ],
+    "studies": 79,
+    "repeats": 20,
+    "minimum_scores": 19,
+    "maximum_scores": 26,
+    "processed_cells": 1500
+  },
+  {
+    "dataset": "SCM",
+    "k": 2,
+    "dedup": true,
+    "coverage": 0.9576806568364086,
+    "base_coverage": 0.9589323962101998,
+    "width": Infinity,
+    "base_width": Infinity,
+    "finite": 0.9846153846153846,
+    "coverage_CI": [
+      0.944123946924059,
+      0.9698654696727276
+    ],
+    "studies": 78,
+    "repeats": 20,
+    "minimum_scores": 18,
+    "maximum_scores": 26,
+    "processed_cells": 1500
+  },
+  {
+    "dataset": "SCM",
+    "k": 3,
+    "dedup": false,
+    "coverage": 0.9579728534391547,
+    "base_coverage": 0.9615244259662087,
+    "width": 41.52118867011762,
+    "base_width": 66.21205590676107,
+    "finite": 1.0,
+    "coverage_CI": [
+      0.9420926484664799,
+      0.9720531656876631
+    ],
+    "studies": 71,
+    "repeats": 20,
+    "minimum_scores": 19,
+    "maximum_scores": 26,
+    "processed_cells": 1500
+  },
+  {
+    "dataset": "SCM",
+    "k": 3,
+    "dedup": true,
+    "coverage": 0.9577255214303733,
+    "base_coverage": 0.9605916051972034,
+    "width": 41.81161644072617,
+    "base_width": 66.40357331631662,
+    "finite": 1.0,
+    "coverage_CI": [
+      0.9413703081119454,
+      0.9718818207040161
+    ],
+    "studies": 70,
+    "repeats": 20,
+    "minimum_scores": 19,
+    "maximum_scores": 26,
+    "processed_cells": 1500
+  },
+  {
+    "dataset": "SCM",
+    "k": 5,
+    "dedup": false,
+    "coverage": 0.9570668021699951,
+    "base_coverage": 0.9580711648029756,
+    "width": 42.0787344224255,
+    "base_width": 71.19056938912826,
+    "finite": 1.0,
+    "coverage_CI": [
+      0.937994355951453,
+      0.9743100182501431
+    ],
+    "studies": 50,
+    "repeats": 20,
+    "minimum_scores": 19,
+    "maximum_scores": 26,
+    "processed_cells": 1500
+  },
+  {
+    "dataset": "SCM",
+    "k": 5,
+    "dedup": true,
+    "coverage": 0.957321144325719,
+    "base_coverage": 0.9581820822463994,
+    "width": Infinity,
+    "base_width": Infinity,
+    "finite": 0.9903,
+    "coverage_CI": [
+      0.9378681317018601,
+      0.9744006701966617
+    ],
+    "studies": 50,
+    "repeats": 20,
+    "minimum_scores": 18,
+    "maximum_scores": 26,
+    "processed_cells": 1500
+  },
+  {
+    "dataset": "SCM",
+    "k": 10,
+    "dedup": false,
+    "coverage": 0.9563203741720038,
+    "base_coverage": 0.9625873115927154,
+    "width": 43.113717580026396,
+    "base_width": 76.169191371812,
+    "finite": 1.0,
+    "coverage_CI": [
+      0.9265454758523651,
+      0.9803774518284948
+    ],
+    "studies": 28,
+    "repeats": 20,
+    "minimum_scores": 19,
+    "maximum_scores": 25,
+    "processed_cells": 1500
+  },
+  {
+    "dataset": "SCM",
+    "k": 10,
+    "dedup": true,
+    "coverage": 0.9547207773690268,
+    "base_coverage": 0.9629112242221974,
+    "width": Infinity,
+    "base_width": Infinity,
+    "finite": 0.9730611055611055,
+    "coverage_CI": [
+      0.9202358750658829,
+      0.9822218292183106
+    ],
+    "studies": 28,
+    "repeats": 20,
+    "minimum_scores": 17,
+    "maximum_scores": 25,
+    "processed_cells": 1500
+  }
+]

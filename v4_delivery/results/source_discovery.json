@@ -1,0 +1,46 @@
+[
+  {
+    "key": "RAC_files",
+    "url": "https://data.mendeley.com/public-api/datasets/3xvfyycp8d/versions/1/files",
+    "utc": "2026-10-20T13:41:19.372570+00:00",
+    "status": "failed",
+    "error": "<HTTPError 404: 'Not Found'>"
+  },
+  {
+    "key": "RAC_page",
+    "url": "https://data.mendeley.com/datasets/3xvfyycp8d/1",
+    "utc": "2026-10-20T13:41:19.372570+00:00",
+    "status": "downloaded",
+    "sha256": "a3f15821b66f46bb6c64c07afa05b173aebe5c824095f962a6c37c138d39447f",
+    "bytes": 130448
+  },
+  {
+    "key": "RAC_datacite",
+    "url": "https://api.datacite.org/dois/10.17632/3xvfyycp8d.1",
+    "utc": "2026-10-20T13:41:19.372570+00:00",
+    "status": "downloaded",
+    "sha256": "ef9111d752a1432bf0cbcaf292e7278ce8888f5b63ce547c6c9d4b1cf6293bc3",
+    "bytes": 10810
+  },
+  {
+    "key": "HVFA_files",
+    "url": "https://data.mendeley.com/public-api/datasets/ky5852n5kc/versions/1/files",
+    "utc": "2026-10-20T13:41:19.372570+00:00",
+    "status": "failed",
+    "error": "<HTTPError 404: 'Not Found'>"
+  },
+  {
+    "key": "AAC_metadata",
+    "url": "https://zenodo.org/api/records/7805018",
+    "utc": "2026-10-20T13:41:20.899794+00:00",
+    "status": "failed",
+    "error": "<HTTPError 403: 'Forbidden'>"
+  },
+  {
+    "key": "BCCD_metadata",
+    "url": "https://zenodo.org/api/records/18080351",
+    "utc": "2026-10-20T13:41:21.514703+00:00",
+    "status": "failed",
+    "error": "<HTTPError 403: 'Forbidden'>"
+  }
+]

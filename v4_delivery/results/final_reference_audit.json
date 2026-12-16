@@ -1,0 +1,631 @@
+[
+  {
+    "doi": "10.3390/technologies14080474",
+    "expected_title": "Compressive Strength Prediction of Self-Compacting Concrete with Recycled Coarse Aggregate Using Machine Learning: Robust Multi-Split Evaluation and Data-Leakage Analysis of a Stacking Ensemble",
+    "UTC": "2026-10-21T01:01:27.344371+00:00",
+    "title": "Compressive Strength Prediction of Self-Compacting Concrete with Recycled Coarse Aggregate Using Machine Learning: Robust Multi-Split Evaluation and Data-Leakage Analysis of a Stacking Ensemble",
+    "authors": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-0447-7426",
+        "authenticated-orcid": false,
+        "given": "Nenad",
+        "family": "Kojić",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Department School of Information and Communication Technologies, Academy of Technical and Art Applied Studies Belgrade, 24 Starine Novaka Street, 11000 Belgrade, Serbia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-0182-7993",
+        "authenticated-orcid": false,
+        "given": "Bojan",
+        "family": "Milošević",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Faculty of Mechanical and Civil Engineering in Kraljevo, University of Kragujevac, Dositejeva 19, 36000 Kraljevo, Serbia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          8,
+          1
+        ]
+      ]
+    },
+    "matched": true,
+    "status": "resolved"
+  },
+  {
+    "doi": "10.3390/buildings16132489",
+    "expected_title": "Concrete Compressive Strength Prediction, External Benchmark Validation, and Scenario-Based Candidate Mixture Screening Using TabPFN and NSGA-II",
+    "UTC": "2026-10-21T01:01:28.544837+00:00",
+    "title": "Concrete Compressive Strength Prediction, External Benchmark Validation, and Scenario-Based Candidate Mixture Screening Using TabPFN and NSGA-II",
+    "authors": [
+      {
+        "given": "Wei",
+        "family": "Chen",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "School of Ecology and Environment, Xinjiang University, Urumqi 830046, China"
+          },
+          {
+            "name": "Xinjiang Traffic Detection and Certification Co., Ltd., Urumqi 830016, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0007-6336-3529",
+        "authenticated-orcid": false,
+        "given": "Yinggang",
+        "family": "Liu",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "School of Ecology and Environment, Xinjiang University, Urumqi 830046, China"
+          },
+          {
+            "name": "Xinjiang Road and Bridge Construction Group Co., Ltd., Urumqi 830063, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Liukui",
+        "family": "Zhu",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Xinjiang Traffic Detection and Certification Co., Ltd., Urumqi 830016, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Yinbo",
+        "family": "Zhang",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "School of Ecology and Environment, Xinjiang University, Urumqi 830046, China"
+          },
+          {
+            "name": "Xinjiang Traffic Detection and Certification Co., Ltd., Urumqi 830016, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Weifei",
+        "family": "Zhao",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Xinjiang Traffic Detection and Certification Co., Ltd., Urumqi 830016, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Xiaofang",
+        "family": "Zhao",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Xinjiang Road and Bridge Construction Group Co., Ltd., Urumqi 830063, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Baoyu",
+        "family": "Dong",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Xinjiang Road and Bridge Construction Group Co., Ltd., Urumqi 830063, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          6,
+          24
+        ]
+      ]
+    },
+    "matched": true,
+    "status": "resolved"
+  },
+  {
+    "doi": "10.3390/app152312383",
+    "expected_title": "AI-Based Inference System for Concrete Compressive Strength: Multi-Dataset Analysis of Optimized Machine Learning Algorithms",
+    "UTC": "2026-10-21T01:01:29.716274+00:00",
+    "title": "AI-Based Inference System for Concrete Compressive Strength: Multi-Dataset Analysis of Optimized Machine Learning Algorithms",
+    "authors": [
+      {
+        "ORCID": "https://orcid.org/0009-0007-3292-2500",
+        "authenticated-orcid": false,
+        "given": "Carlos Eduardo",
+        "family": "Olvera-Mayorga",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Laboratorio de Invenciones Aplicadas a la Industria (LIAI), Unidad Académica de Ingeniería Eléctrica, Universidad Autónoma de Zacatecas, Zacatecas 98600, Zacatecas, Mexico"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-3063-7718",
+        "authenticated-orcid": false,
+        "given": "Manuel de Jesús",
+        "family": "López-Martínez",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Laboratorio de Invenciones Aplicadas a la Industria (LIAI), Unidad Académica de Ingeniería Eléctrica, Universidad Autónoma de Zacatecas, Zacatecas 98600, Zacatecas, Mexico"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-2016-5040",
+        "authenticated-orcid": false,
+        "given": "José A.",
+        "family": "Rodríguez-Rodríguez",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Laboratorio de Resistencia de Materiales y Mecánica de Suelos, Unidad Académica de Ingeniería I, Universidad Autónoma de Zacatecas, Zacatecas 98600, Zacatecas, Mexico"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-9435-5499",
+        "authenticated-orcid": false,
+        "given": "Sodel",
+        "family": "Vázquez-Reyes",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Unidad Académica de Ingeniería Eléctrica, Universidad Autónoma de Zacatecas, Zacatecas 98600, Zacatecas, Mexico"
+          },
+          {
+            "name": "Posgrados de Ingeniería y Tecnología Aplicada, Unidad Académica de Ingeniería Eléctrica, Universidad Autónoma de Zacatecas, Zacatecas 98600, Zacatecas, Mexico"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-2545-4116",
+        "authenticated-orcid": false,
+        "given": "Luis O.",
+        "family": "Solís-Sánchez",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Posgrados de Ingeniería y Tecnología Aplicada, Unidad Académica de Ingeniería Eléctrica, Universidad Autónoma de Zacatecas, Zacatecas 98600, Zacatecas, Mexico"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-7337-8974",
+        "authenticated-orcid": false,
+        "given": "José I.",
+        "family": "de la Rosa-Vargas",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Unidad Académica de Ingeniería Eléctrica, Universidad Autónoma de Zacatecas, Zacatecas 98600, Zacatecas, Mexico"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-8409-9738",
+        "authenticated-orcid": false,
+        "given": "David",
+        "family": "Duarte-Correa",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Tlachia Systems, Av. Felipe Carrillo Puerto 1001, Querétaro 76120, Querétaro, Mexico"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0007-1254-0388",
+        "authenticated-orcid": false,
+        "given": "José Vidal",
+        "family": "González-Aviña",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Escuela de Ingeniería y Ciencias, Tecnologico de Monterrey, Av. General Ramon Corona 2514, Zapopan 45138, Jalisco, Mexico"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-1519-7718",
+        "authenticated-orcid": false,
+        "given": "Carlos A.",
+        "family": "Olvera-Olvera",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Laboratorio de Invenciones Aplicadas a la Industria (LIAI), Unidad Académica de Ingeniería Eléctrica, Universidad Autónoma de Zacatecas, Zacatecas 98600, Zacatecas, Mexico"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2025,
+          11,
+          21
+        ]
+      ]
+    },
+    "matched": true,
+    "status": "resolved"
+  },
+  {
+    "doi": "10.1080/01621459.2022.2060112",
+    "expected_title": "Distribution-Free Prediction Sets for Two-Layer Hierarchical Models",
+    "UTC": "2026-10-21T01:01:30.905179+00:00",
+    "title": "Distribution-Free Prediction Sets for Two-Layer Hierarchical Models",
+    "authors": [
+      {
+        "ORCID": "https://orcid.org/0000-0003-1620-0413",
+        "authenticated-orcid": false,
+        "given": "Robin",
+        "family": "Dunn",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Advanced Methodology and Data Science, Novartis Pharmaceuticals Corporation, East Hanover, NJ"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-1874-5601",
+        "authenticated-orcid": false,
+        "given": "Larry",
+        "family": "Wasserman",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Statistics &amp; Data Science, Carnegie Mellon University, Pittsburgh, PA"
+          },
+          {
+            "name": "Machine Learning Department, Carnegie Mellon University, Pittsburgh, PA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-0497-311X",
+        "authenticated-orcid": false,
+        "given": "Aaditya",
+        "family": "Ramdas",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Statistics &amp; Data Science, Carnegie Mellon University, Pittsburgh, PA"
+          },
+          {
+            "name": "Machine Learning Department, Carnegie Mellon University, Pittsburgh, PA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2022,
+          5,
+          9
+        ]
+      ]
+    },
+    "matched": true,
+    "status": "resolved"
+  },
+  {
+    "doi": "10.1162/rest_a_00793",
+    "expected_title": "Optimized Regression Discontinuity Designs",
+    "UTC": "2026-10-21T01:01:31.923633+00:00",
+    "title": "Optimized Regression Discontinuity Designs",
+    "authors": [
+      {
+        "given": "Guido",
+        "family": "Imbens",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Stanford University"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Stefan",
+        "family": "Wager",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Stanford University"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2019,
+          5
+        ]
+      ]
+    },
+    "matched": true,
+    "status": "resolved"
+  },
+  {
+    "doi": "10.3389/fmats.2026.1883946",
+    "expected_title": "Dominant-learner adaptive mixing for concrete compressive strength prediction",
+    "UTC": "2026-10-21T01:01:32.925640+00:00",
+    "title": "Dominant-learner adaptive mixing for concrete compressive strength prediction",
+    "authors": [
+      {
+        "given": "Jinjin",
+        "family": "Wang",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Renmin University of China",
+            "place": [
+              "Beijing, China"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Zhihao",
+        "family": "Zhao",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "School of Statistics and Data Science, Capital University of Economics and Business",
+            "place": [
+              "Beijing, China"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Mingjie",
+        "family": "Han",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Beijing Building Construction Research Institute Co., Ltd.",
+            "place": [
+              "Beijing, China"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          8,
+          24
+        ]
+      ]
+    },
+    "matched": true,
+    "status": "resolved"
+  },
+  {
+    "doi": "10.55248/gengpi.07.0926.2923",
+    "expected_title": "Study-Disjoint Machine Learning for Concrete Compressive Strength",
+    "UTC": "2026-10-21T01:01:34.124799+00:00",
+    "title": "Study-Disjoint Machine Learning for Concrete Compressive Strength",
+    "authors": [
+      {
+        "given": "Muhammad Safi",
+        "family": "Ullah",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Laiba",
+        "family": "Qamar",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          20
+        ]
+      ]
+    },
+    "matched": true,
+    "status": "resolved"
+  }
+]

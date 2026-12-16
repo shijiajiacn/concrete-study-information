@@ -1,0 +1,368 @@
+[
+  {
+    "family": "HGB",
+    "variant": "all_mates",
+    "studies": 204,
+    "unique_rows": 2367,
+    "row_repeats": 47173,
+    "repeats": 20,
+    "rho": 1.0757855088289467,
+    "rho_CI": [
+      0.9969751062436382,
+      1.1601228172721767
+    ],
+    "D": -9.405164993533177,
+    "D_CI": [
+      -20.046285650273617,
+      0.30775328793247614
+    ],
+    "denominator": 124.10241929972769,
+    "denominator_CI": [
+      96.50122018765049,
+      156.963944221571
+    ],
+    "nonpositive_denominator_bootstraps": 0,
+    "A": 211.06401870354208,
+    "B": 77.55643441028121,
+    "B1": 81.65460840829458,
+    "C": 86.96159940381439,
+    "theory": 95.19356078150282,
+    "size_theory": NaN,
+    "composition_theory": NaN,
+    "local": NaN,
+    "record_weighted": {
+      "A": 215.10878035488332,
+      "B": 79.4731890186568,
+      "B1": 80.36626106705613,
+      "C": 68.46767323002992,
+      "theory": 86.7528632120292,
+      "size_theory": NaN,
+      "composition_theory": NaN,
+      "local": NaN,
+      "rho": 0.9249493132968741,
+      "D": 11.00551578862688,
+      "rho_CI": [
+        0.8575319296216375,
+        0.9857528436460271
+      ],
+      "D_CI": [
+        2.0369883874640893,
+        20.13846085800737
+      ]
+    },
+    "theory_relative_error": 0.09466202822998397,
+    "size_theory_relative_error": NaN,
+    "composition_theory_relative_error": NaN,
+    "local_minus_B": NaN,
+    "local_minus_B_CI": [
+      null,
+      null
+    ],
+    "local_minus_C": NaN
+  },
+  {
+    "family": "HGB",
+    "variant": "excluded_mates",
+    "studies": 203,
+    "unique_rows": 2307,
+    "row_repeats": 45972,
+    "repeats": 20,
+    "rho": 1.0687058794176307,
+    "rho_CI": [
+      0.9904655415963186,
+      1.1500078664306468
+    ],
+    "D": -8.54900122890649,
+    "D_CI": [
+      -18.621235281289213,
+      1.1635732351654837
+    ],
+    "denominator": 124.42896155860434,
+    "denominator_CI": [
+      97.25936922375749,
+      157.49067893944778
+    ],
+    "nonpositive_denominator_bootstraps": 0,
+    "A": 211.75024104863644,
+    "B": 78.7722782611256,
+    "B1": 82.8869939747489,
+    "C": 87.3212794900321,
+    "theory": 95.43200743442448,
+    "size_theory": NaN,
+    "composition_theory": NaN,
+    "local": NaN,
+    "record_weighted": {
+      "A": 218.88974051119092,
+      "B": 82.91352109955909,
+      "B1": 83.92931559429543,
+      "C": 69.9174358686237,
+      "theory": 87.00221163988067,
+      "size_theory": NaN,
+      "composition_theory": NaN,
+      "local": NaN,
+      "rho": 0.9127617360682094,
+      "D": 12.996085230935392,
+      "rho_CI": [
+        0.8467447381869784,
+        0.9773949453176911
+      ],
+      "D_CI": [
+        3.272425960699522,
+        23.043411330657772
+      ]
+    },
+    "theory_relative_error": 0.09288375057901249,
+    "size_theory_relative_error": NaN,
+    "composition_theory_relative_error": NaN,
+    "local_minus_B": NaN,
+    "local_minus_B_CI": [
+      null,
+      null
+    ],
+    "local_minus_C": NaN
+  },
+  {
+    "family": "HGB",
+    "variant": "strict_common_cohort",
+    "studies": 202,
+    "unique_rows": 2205,
+    "row_repeats": 39805,
+    "repeats": 20,
+    "rho": 1.1005081108461658,
+    "rho_CI": [
+      1.0164478696641308,
+      1.1896554891826399
+    ],
+    "D": -12.251577893089888,
+    "D_CI": [
+      -23.86260443034479,
+      -1.9593931121977657
+    ],
+    "denominator": 121.89641005034633,
+    "denominator_CI": [
+      94.15656967898373,
+      154.63236465677522
+    ],
+    "nonpositive_denominator_bootstraps": 0,
+    "A": 211.98610809832,
+    "B": 77.83812015488377,
+    "B1": 81.84551514835532,
+    "C": 90.08969804797366,
+    "theory": 95.43808187842686,
+    "size_theory": NaN,
+    "composition_theory": NaN,
+    "local": NaN,
+    "record_weighted": {
+      "A": 210.76170848146526,
+      "B": 83.88033509316132,
+      "B1": 84.98631866359783,
+      "C": 73.28805523703525,
+      "theory": 87.42542785601542,
+      "size_theory": NaN,
+      "composition_theory": NaN,
+      "local": NaN,
+      "rho": 0.9229504737370087,
+      "D": 10.59227985612607,
+      "rho_CI": [
+        0.8420862675166456,
+        0.9963917069417773
+      ],
+      "D_CI": [
+        0.520767494096215,
+        20.568239240365838
+      ]
+    },
+    "theory_relative_error": 0.05936731886486215,
+    "size_theory_relative_error": NaN,
+    "composition_theory_relative_error": NaN,
+    "local_minus_B": NaN,
+    "local_minus_B_CI": [
+      null,
+      null
+    ],
+    "local_minus_C": NaN
+  },
+  {
+    "family": "RF",
+    "variant": "all_mates",
+    "studies": 204,
+    "unique_rows": 2367,
+    "row_repeats": 47173,
+    "repeats": 20,
+    "rho": 1.148651095522858,
+    "rho_CI": [
+      1.0338586737139572,
+      1.2769265769397755
+    ],
+    "D": -18.56455443926872,
+    "D_CI": [
+      -35.56841075263036,
+      -4.259003461844189
+    ],
+    "denominator": 124.88676503843246,
+    "denominator_CI": [
+      98.98460026780961,
+      152.75769966631032
+    ],
+    "nonpositive_denominator_bootstraps": 0,
+    "A": 226.26577070021074,
+    "B": 82.81445122250956,
+    "B1": 86.14331545084481,
+    "C": 101.37900566177828,
+    "theory": 103.97877192066265,
+    "size_theory": NaN,
+    "composition_theory": NaN,
+    "local": NaN,
+    "record_weighted": {
+      "A": 234.0809279479024,
+      "B": 88.59533472328701,
+      "B1": 89.33713862320499,
+      "C": 80.14327271897001,
+      "theory": 94.78554431265812,
+      "size_theory": NaN,
+      "composition_theory": NaN,
+      "local": NaN,
+      "rho": 0.945094252658667,
+      "D": 8.452062004317,
+      "rho_CI": [
+        0.8675390499798422,
+        1.0268573939167327
+      ],
+      "D_CI": [
+        -3.946325583696759,
+        20.129094288362598
+      ]
+    },
+    "theory_relative_error": 0.02564402996373569,
+    "size_theory_relative_error": NaN,
+    "composition_theory_relative_error": NaN,
+    "local_minus_B": NaN,
+    "local_minus_B_CI": [
+      null,
+      null
+    ],
+    "local_minus_C": NaN
+  },
+  {
+    "family": "RF",
+    "variant": "excluded_mates",
+    "studies": 203,
+    "unique_rows": 2307,
+    "row_repeats": 45972,
+    "repeats": 20,
+    "rho": 1.1403281627622663,
+    "rho_CI": [
+      1.0244022785115006,
+      1.2687500446507902
+    ],
+    "D": -17.55607537501632,
+    "D_CI": [
+      -33.733434555565495,
+      -2.9811349472094673
+    ],
+    "denominator": 125.10728444979733,
+    "denominator_CI": [
+      98.74898167793897,
+      154.04397938839628
+    ],
+    "nonpositive_denominator_bootstraps": 0,
+    "A": 226.92558297199417,
+    "B": 84.26222314718052,
+    "B1": 87.55730857511723,
+    "C": 101.81829852219684,
+    "theory": 104.23951071714073,
+    "size_theory": NaN,
+    "composition_theory": NaN,
+    "local": NaN,
+    "record_weighted": {
+      "A": 237.81903992101718,
+      "B": 92.4897906498828,
+      "B1": 93.34793651252626,
+      "C": 81.9053729199823,
+      "theory": 95.06759480885161,
+      "size_theory": NaN,
+      "composition_theory": NaN,
+      "local": NaN,
+      "rho": 0.9321135989327334,
+      "D": 10.584417729900508,
+      "rho_CI": [
+        0.8483662594691908,
+        1.019161034257449
+      ],
+      "D_CI": [
+        -2.854351654709128,
+        23.51200778463798
+      ]
+    },
+    "theory_relative_error": 0.02377973537257702,
+    "size_theory_relative_error": NaN,
+    "composition_theory_relative_error": NaN,
+    "local_minus_B": NaN,
+    "local_minus_B_CI": [
+      null,
+      null
+    ],
+    "local_minus_C": NaN
+  },
+  {
+    "family": "RF",
+    "variant": "strict_common_cohort",
+    "studies": 202,
+    "unique_rows": 2205,
+    "row_repeats": 39805,
+    "repeats": 20,
+    "rho": 1.1926558666699545,
+    "rho_CI": [
+      1.0662934267450634,
+      1.3207975447073372
+    ],
+    "D": -23.384098214933346,
+    "D_CI": [
+      -39.30296683153789,
+      -7.477638966014858
+    ],
+    "denominator": 121.37755584154344,
+    "denominator_CI": [
+      96.79607112002863,
+      149.32752577663658
+    ],
+    "nonpositive_denominator_bootstraps": 0,
+    "A": 228.11599186297624,
+    "B": 83.35433780649946,
+    "B1": 86.54500457914632,
+    "C": 106.7384360214328,
+    "theory": 104.23245005856823,
+    "size_theory": NaN,
+    "composition_theory": NaN,
+    "local": NaN,
+    "record_weighted": {
+      "A": 229.74294434365788,
+      "B": 94.02047857833497,
+      "B1": 94.94178114689953,
+      "C": 87.55016336327033,
+      "theory": 95.48290311416795,
+      "size_theory": NaN,
+      "composition_theory": NaN,
+      "local": NaN,
+      "rho": 0.9544961764552794,
+      "D": 6.470315215064645,
+      "rho_CI": [
+        0.852644597691257,
+        1.0542172127496077
+      ],
+      "D_CI": [
+        -7.547539890302578,
+        20.715201160300612
+      ]
+    },
+    "theory_relative_error": 0.023477821638321322,
+    "size_theory_relative_error": NaN,
+    "composition_theory_relative_error": NaN,
+    "local_minus_B": NaN,
+    "local_minus_B_CI": [
+      null,
+      null
+    ],
+    "local_minus_C": NaN
+  }
+]

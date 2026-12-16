@@ -1,0 +1,502 @@
+[
+  {
+    "group": Infinity,
+    "random": Infinity,
+    "reml": 1.146745193965239
+  },
+  {
+    "group": Infinity,
+    "random": Infinity,
+    "reml": 0.6553914327314716
+  },
+  {
+    "group": Infinity,
+    "random": 0.1,
+    "reml": 1.2619474547541918
+  },
+  {
+    "group": 0,
+    "random": 0,
+    "reml": 1.7451875963805934
+  },
+  {
+    "group": 0,
+    "random": 0,
+    "reml": 1.3002767129140902
+  },
+  {
+    "group": Infinity,
+    "random": Infinity,
+    "reml": 0.8141941538193513
+  },
+  {
+    "group": Infinity,
+    "random": Infinity,
+    "reml": 1.1442795053690098
+  },
+  {
+    "group": 0,
+    "random": 0,
+    "reml": 1.3320885629444343
+  },
+  {
+    "group": Infinity,
+    "random": Infinity,
+    "reml": 1.436247479912946
+  },
+  {
+    "group": Infinity,
+    "random": Infinity,
+    "reml": 1.063716641619696
+  },
+  {
+    "group": Infinity,
+    "random": Infinity,
+    "reml": 1.1802075174197277
+  },
+  {
+    "group": Infinity,
+    "random": 0.3,
+    "reml": 1.5953558709449238
+  },
+  {
+    "group": 1,
+    "random": Infinity,
+    "reml": 1.3436788698694464
+  },
+  {
+    "group": 0,
+    "random": Infinity,
+    "reml": 1.6407930375603286
+  },
+  {
+    "group": Infinity,
+    "random": 0,
+    "reml": 1.3802826591651023
+  },
+  {
+    "group": Infinity,
+    "random": 0.03,
+    "reml": 1.4660083323024669
+  },
+  {
+    "group": Infinity,
+    "random": Infinity,
+    "reml": 1.5485140590739852
+  },
+  {
+    "group": 0,
+    "random": 0,
+    "reml": 1.2064394624593993
+  },
+  {
+    "group": 0,
+    "random": 0,
+    "reml": 1.1007455375769353
+  },
+  {
+    "group": Infinity,
+    "random": Infinity,
+    "reml": 1.4834747771796182
+  },
+  {
+    "group": 0,
+    "random": Infinity,
+    "reml": 1.4146249409910836
+  },
+  {
+    "group": Infinity,
+    "random": Infinity,
+    "reml": 1.1220785185648743
+  },
+  {
+    "group": Infinity,
+    "random": 0.3,
+    "reml": 1.2773467331043271
+  },
+  {
+    "group": 0,
+    "random": 0,
+    "reml": 1.2424338408442783
+  },
+  {
+    "group": Infinity,
+    "random": Infinity,
+    "reml": 1.1112005191000023
+  },
+  {
+    "group": Infinity,
+    "random": Infinity,
+    "reml": 1.2211419942000106
+  },
+  {
+    "group": 1,
+    "random": 0.1,
+    "reml": 1.6765981859724204
+  },
+  {
+    "group": Infinity,
+    "random": 0,
+    "reml": 1.1672282577586532
+  },
+  {
+    "group": Infinity,
+    "random": Infinity,
+    "reml": 1.2282330310480187
+  },
+  {
+    "group": Infinity,
+    "random": Infinity,
+    "reml": 1.4475765198445534
+  },
+  {
+    "group": 0,
+    "random": 1,
+    "reml": 0.9826852539883906
+  },
+  {
+    "group": 1,
+    "random": 0,
+    "reml": 1.596597227675328
+  },
+  {
+    "group": Infinity,
+    "random": Infinity,
+    "reml": 1.3287528392032453
+  },
+  {
+    "group": Infinity,
+    "random": 0,
+    "reml": 1.2732337743282156
+  },
+  {
+    "group": 0,
+    "random": Infinity,
+    "reml": 1.6346221511968189
+  },
+  {
+    "group": 0,
+    "random": 0,
+    "reml": 0.8831477152934144
+  },
+  {
+    "group": Infinity,
+    "random": 0.01,
+    "reml": 1.3350987202033995
+  },
+  {
+    "group": 0,
+    "random": Infinity,
+    "reml": 1.823726992571224
+  },
+  {
+    "group": Infinity,
+    "random": Infinity,
+    "reml": 1.2730675865084211
+  },
+  {
+    "group": 0.01,
+    "random": Infinity,
+    "reml": 0.9208140053254932
+  },
+  {
+    "group": Infinity,
+    "random": Infinity,
+    "reml": 1.0132324300149418
+  },
+  {
+    "group": Infinity,
+    "random": 0,
+    "reml": 1.7056820928959557
+  },
+  {
+    "group": Infinity,
+    "random": Infinity,
+    "reml": 1.4612373467516315
+  },
+  {
+    "group": Infinity,
+    "random": Infinity,
+    "reml": 1.282161550712046
+  },
+  {
+    "group": 0.3,
+    "random": Infinity,
+    "reml": 1.1594634115825415
+  },
+  {
+    "group": Infinity,
+    "random": 0,
+    "reml": 1.1269949628717177
+  },
+  {
+    "group": Infinity,
+    "random": Infinity,
+    "reml": 1.6678896789534159
+  },
+  {
+    "group": Infinity,
+    "random": Infinity,
+    "reml": 1.0610644680670478
+  },
+  {
+    "group": 0,
+    "random": Infinity,
+    "reml": 1.8325071491477627
+  },
+  {
+    "group": Infinity,
+    "random": 1,
+    "reml": 1.119582448377543
+  },
+  {
+    "group": 0,
+    "random": Infinity,
+    "reml": 1.4015423358183554
+  },
+  {
+    "group": 0,
+    "random": Infinity,
+    "reml": 1.003675563475364
+  },
+  {
+    "group": Infinity,
+    "random": 1,
+    "reml": 1.53673534510169
+  },
+  {
+    "group": 0,
+    "random": 0,
+    "reml": 1.360198471978809
+  },
+  {
+    "group": Infinity,
+    "random": Infinity,
+    "reml": 1.0031791084748867
+  },
+  {
+    "group": 0,
+    "random": Infinity,
+    "reml": 1.3726980733774399
+  },
+  {
+    "group": Infinity,
+    "random": 0,
+    "reml": 0.8311164459077265
+  },
+  {
+    "group": Infinity,
+    "random": Infinity,
+    "reml": 1.599108809937321
+  },
+  {
+    "group": Infinity,
+    "random": 0,
+    "reml": 1.1541049340278646
+  },
+  {
+    "group": Infinity,
+    "random": Infinity,
+    "reml": 1.9310791543850456
+  },
+  {
+    "group": Infinity,
+    "random": Infinity,
+    "reml": 1.0833381738391559
+  },
+  {
+    "group": Infinity,
+    "random": 0,
+    "reml": 1.4675199233407659
+  },
+  {
+    "group": Infinity,
+    "random": Infinity,
+    "reml": 1.0042334948120657
+  },
+  {
+    "group": Infinity,
+    "random": Infinity,
+    "reml": 1.1815342855072113
+  },
+  {
+    "group": 0,
+    "random": Infinity,
+    "reml": 1.3959057512078474
+  },
+  {
+    "group": Infinity,
+    "random": Infinity,
+    "reml": 0.9009326688478494
+  },
+  {
+    "group": 0,
+    "random": Infinity,
+    "reml": 1.5907980266495785
+  },
+  {
+    "group": Infinity,
+    "random": Infinity,
+    "reml": 1.0067891554591162
+  },
+  {
+    "group": Infinity,
+    "random": 0,
+    "reml": 1.2231557270132338
+  },
+  {
+    "group": Infinity,
+    "random": 0,
+    "reml": 1.4938501239531954
+  },
+  {
+    "group": Infinity,
+    "random": 0,
+    "reml": 1.2864373969097618
+  },
+  {
+    "group": Infinity,
+    "random": Infinity,
+    "reml": 1.0724105768887395
+  },
+  {
+    "group": Infinity,
+    "random": Infinity,
+    "reml": 1.1303883721914234
+  },
+  {
+    "group": Infinity,
+    "random": 0.03,
+    "reml": 1.4077950660449945
+  },
+  {
+    "group": 0,
+    "random": Infinity,
+    "reml": 1.5873147650312802
+  },
+  {
+    "group": 0,
+    "random": 0.3,
+    "reml": 1.1867639486990411
+  },
+  {
+    "group": Infinity,
+    "random": Infinity,
+    "reml": 1.5631004225463196
+  },
+  {
+    "group": Infinity,
+    "random": Infinity,
+    "reml": 1.4917232120042119
+  },
+  {
+    "group": 0,
+    "random": Infinity,
+    "reml": 1.253206526427078
+  },
+  {
+    "group": Infinity,
+    "random": Infinity,
+    "reml": 0.925982348418442
+  },
+  {
+    "group": 0,
+    "random": Infinity,
+    "reml": 1.6046135435947009
+  },
+  {
+    "group": 0,
+    "random": Infinity,
+    "reml": 1.2761624020764635
+  },
+  {
+    "group": 0,
+    "random": Infinity,
+    "reml": 1.8218185235936288
+  },
+  {
+    "group": Infinity,
+    "random": Infinity,
+    "reml": 1.5228133458219695
+  },
+  {
+    "group": 0,
+    "random": Infinity,
+    "reml": 1.2374644307069476
+  },
+  {
+    "group": Infinity,
+    "random": 0.1,
+    "reml": 1.3207169635875613
+  },
+  {
+    "group": Infinity,
+    "random": Infinity,
+    "reml": 1.1725673836455575
+  },
+  {
+    "group": 0,
+    "random": Infinity,
+    "reml": 1.0571217275638327
+  },
+  {
+    "group": Infinity,
+    "random": Infinity,
+    "reml": 1.4279965487394612
+  },
+  {
+    "group": Infinity,
+    "random": Infinity,
+    "reml": 1.0930444054169843
+  },
+  {
+    "group": Infinity,
+    "random": Infinity,
+    "reml": 1.6395957047919363
+  },
+  {
+    "group": Infinity,
+    "random": 0,
+    "reml": 1.0179038073813889
+  },
+  {
+    "group": 0,
+    "random": Infinity,
+    "reml": 1.4514256818354503
+  },
+  {
+    "group": 0,
+    "random": Infinity,
+    "reml": 1.6734886234937942
+  },
+  {
+    "group": 0,
+    "random": 0,
+    "reml": 1.2476509659184698
+  },
+  {
+    "group": Infinity,
+    "random": Infinity,
+    "reml": 1.3497713854794897
+  },
+  {
+    "group": Infinity,
+    "random": Infinity,
+    "reml": 1.3251975022378644
+  },
+  {
+    "group": Infinity,
+    "random": Infinity,
+    "reml": 0.8192119626461825
+  },
+  {
+    "group": 0,
+    "random": Infinity,
+    "reml": 1.468770350613482
+  },
+  {
+    "group": Infinity,
+    "random": 0,
+    "reml": 1.5661626849030554
+  }
+]
